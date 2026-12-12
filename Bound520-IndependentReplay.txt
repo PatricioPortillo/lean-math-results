@@ -1,0 +1,2450 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+f18a4d5b5683f795fde35f9123c8ef4537372ca65879e04f0b71b158c891e1a3 Wiring.lean
++ lean -j1 -DwarningAsError=true -o Wiring.olean Wiring.lean
+6ef47622c1a05006ffb2c31792c42b4e061b851bc72085c1ab25520ae4036634 Triangle.lean
++ lean -j1 -DwarningAsError=true -o Triangle.olean Triangle.lean
+d21e52001c6fd9e63aae2b0746324956f465004ca59f0b96823ee4c22318795e ContactWords.lean
++ lean -j1 -DwarningAsError=true -o ContactWords.olean ContactWords.lean
+ed1f37e4707a31303264206fd24d496c52a39d5f382dec6a20932c010c47871e ContactIff.lean
++ lean -j1 -DwarningAsError=true -o ContactIff.olean ContactIff.lean
+d5e611f2adca3c05499575eb4fd4634f54f7753090e2b5ea0cb2f242295813ae PureFlow.lean
++ lean -j1 -DwarningAsError=true -o PureFlow.olean PureFlow.lean
+56d9391f96f81f0c0ef9350ba8d43b4574ecc066193f8496ccb310b3d59ade5c LimitWords.lean
++ lean -j1 -DwarningAsError=true -o LimitWords.olean LimitWords.lean
+'Piles.Triangle.Entropy.Limit.of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+c81c66860338dd1ecffea8322448b649edfd183da4a3ea844c88d83f531a6fae LimitCode.lean
++ lean -j1 -DwarningAsError=true -o LimitCode.olean LimitCode.lean
+'Piles.Triangle.Entropy.Limit.ways_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+fbb4252f1499a742f94c7d69a06fcffd0b6df45f48f1b344f9df215fd42fdd7a LimitSep.lean
++ lean -j1 -DwarningAsError=true -o LimitSep.olean LimitSep.lean
+76700b0abf9285097c939cc55ae3125d92a50d8007ca711662e3abfa30a0ffcf LimitGrouped.lean
++ lean -j1 -DwarningAsError=true -o LimitGrouped.olean LimitGrouped.lean
+b86be69088a340714110fed9fa1131906366b2896535b4d92ddace0e1e88ccd9 BraidPeak.lean
++ lean -j1 -DwarningAsError=true -o BraidPeak.olean BraidPeak.lean
+00f488f4c2943a14235070c1c5f0e80069be6fb981a7f8606c3eac55bd96771a BraidPaths.lean
++ lean -j1 -DwarningAsError=true -o BraidPaths.olean BraidPaths.lean
+9158eeb980e9397c73767823328400e86a6b181d6365442a5f5eff95de3424d2 WeakOrder.lean
++ lean -j1 -DwarningAsError=true -o WeakOrder.olean WeakOrder.lean
+'Piles.Triangle.Entropy.Limit.flow_iff_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+58c998a51963b62e4ab183f38544dddf5641b2ae2a018d8991b306baf9bc7e40 GridCuts.lean
++ lean -j1 -DwarningAsError=true -o GridCuts.olean GridCuts.lean
+352425d291104f8cabee99c0cf9ff6c1845ce50de5bbe5694ee09a605ff44c10 GridGreedy.lean
++ lean -j1 -DwarningAsError=true -o GridGreedy.olean GridGreedy.lean
+'Piles.Triangle.Entropy.Limit.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+52b0946c2539b286008e30e2f8008f656150ded231c46ca0a400e2ec66bc2a2c GridTrace.lean
++ lean -j1 -DwarningAsError=true -o GridTrace.olean GridTrace.lean
+'Piles.Triangle.Entropy.Limit.trace_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+38293689e62cf2997638d221cec3013a148a48d281b34d2bee748abfdf990a21 GridCommutation.lean
++ lean -j1 -DwarningAsError=true -o GridCommutation.olean GridCommutation.lean
+f0565f7e7c5ccbba285c37862c361a0059b3d4b912900858bca2b334bacb6a23 GridClasses.lean
++ lean -j1 -DwarningAsError=true -o GridClasses.olean GridClasses.lean
+'Piles.Triangle.Entropy.Limit.count_grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+dee4535fc7e84d31aad7f7d70bda3067367e18da6ceff405a33ffe1230764811 LimitEvents.lean
++ lean -j1 -DwarningAsError=true -o LimitEvents.olean LimitEvents.lean
+aa3e5eb4555722a614571e4c287fb2c3487b31f332e83254b34b1a3bae4a8600 LimitCorners.lean
++ lean -j1 -DwarningAsError=true -o LimitCorners.olean LimitCorners.lean
+'Piles.Triangle.Entropy.Limit.Square.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+3d54bbc038758ae7af94767b3e41a9a7a9b70e3f30bd8f745233e0f5084ecab7 LimitPlane.lean
++ lean -j1 -DwarningAsError=true -o LimitPlane.olean LimitPlane.lean
+'Piles.Triangle.Entropy.Limit.compact_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+6bb9b008cf97db94bb5c8343e45e25db390d1f929c73ba743b9f46cd5ae778a3 LimitMoment.lean
++ lean -j1 -DwarningAsError=true -o LimitMoment.olean LimitMoment.lean
+'Piles.Triangle.Entropy.Limit.Sep.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+8c1e279a5b7b36ab47ba538c7be3eb10b173be0f4a4c7e44335dbf97e15f2dc1 LimitConcentration.lean
++ lean -j1 -DwarningAsError=true -o LimitConcentration.olean LimitConcentration.lean
+'Piles.Triangle.Entropy.Limit.Retains.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+5792e9b9697ba53135651408d041d1dd3641022e64bab07e8b18e8977628aa1e LimitShape.lean
++ lean -j1 -DwarningAsError=true -o LimitShape.olean LimitShape.lean
+'Piles.Triangle.Entropy.Limit.Samples.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+eb6849390c73ad2e21cf34b4d8efd4919bfa6a0e62e69a40d8f6d8668b9a524e LimitUniform.lean
++ lean -j1 -DwarningAsError=true -o LimitUniform.olean LimitUniform.lean
+'Piles.Triangle.Entropy.Limit.Samples.concentrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+6c11992ebc65ee86e6b750f25eba4e982a14915a7a77e2efe76b446744d417f4 LimitTangent.lean
++ lean -j1 -DwarningAsError=true -o LimitTangent.olean LimitTangent.lean
+'Piles.Triangle.Entropy.Limit.Shape.ae_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+401275708bf4df7abada090e31e3942e6383d4ab8271f0a313c01b82db91aeaf LimitPatches.lean
++ lean -j1 -DwarningAsError=true -o LimitPatches.olean LimitPatches.lean
+4af5aad3455fd553ec027f81755496084fbc10dd234bceaa3b7b4010dd162801 LimitMargins.lean
++ lean -j1 -DwarningAsError=true -o LimitMargins.olean LimitMargins.lean
+'Piles.Triangle.Entropy.Limit.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+2ac1e72d1dd1e62ae0748eeeda724896b008f7ea1915ef75ec3726e14c57879a LimitAim.lean
++ lean -j1 -DwarningAsError=true -o LimitAim.olean LimitAim.lean
+'Piles.Triangle.Entropy.Limit.reached_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+e4468af015409697e2d4b31eecf712dfb6f49fd6647d8ccf0c4131e7c8963225 LimitCoordinates.lean
++ lean -j1 -DwarningAsError=true -o LimitCoordinates.olean LimitCoordinates.lean
+4d3dcc9e352d08cea1f6673548706ac201f52777e1e7c233fcf4d792529c3786 LimitTally.lean
++ lean -j1 -DwarningAsError=true -o LimitTally.olean LimitTally.lean
+'Piles.Triangle.Entropy.Limit.SameTotals.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+3cfa3f8bfe33a91d1902a962285ce566c30f943be31374d02c5c67c019e5fc51 GridEvents.lean
++ lean -j1 -DwarningAsError=true -o GridEvents.olean GridEvents.lean
+'Piles.Triangle.Entropy.Limit.event_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+b2870d1ddb5343c6a8e3953f2b725951a7d4d3087ab52ddc54bfbe4bbeedc872 LimitSparse.lean
++ lean -j1 -DwarningAsError=true -o LimitSparse.olean LimitSparse.lean
+f220bce3ddc4b10250b9b0bdd1bed5db6d498eea695b64b90fac875a9259e672 LimitConflict.lean
++ lean -j1 -DwarningAsError=true -o LimitConflict.olean LimitConflict.lean
+'Piles.Triangle.Entropy.Limit.minimal_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+5a42d90c8cb8308b62e61d04726a1723ae099f09ccce62be9e3a3efe8f2a9fc0 LimitHidden.lean
++ lean -j1 -DwarningAsError=true -o LimitHidden.olean LimitHidden.lean
+'Piles.Triangle.Entropy.Limit.Clear.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+4084cad88baee2b7879ae5743a815add46c163fff105c3986ddeb8fb3eefa574 LimitCoreConflict.lean
++ lean -j1 -DwarningAsError=true -o LimitCoreConflict.olean LimitCoreConflict.lean
+'Piles.Triangle.Entropy.Limit.witness_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+3f7cb109c4240728fe72f64814d05dee0f00d47a88173c1110d3bac34c6c2356 SparseMesh.lean
++ lean -j1 -DwarningAsError=true -o SparseMesh.olean SparseMesh.lean
+fd2ec904615a65ed5afd145cc1986b5cd3438bec1e305a20cc8ac2dffe5fb89c GridDensity.lean
++ lean -j1 -DwarningAsError=true -o GridDensity.olean GridDensity.lean
+'Piles.Triangle.Entropy.Limit.Sampling.integer_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+f6679eab8157747e6992626be395094f2a9a97e6ba44ccef0f9ab2731f57ef11 GridSamples.lean
++ lean -j1 -DwarningAsError=true -o GridSamples.olean GridSamples.lean
+'Piles.Triangle.Entropy.Limit.Shape.of_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+7cd8cdbdfd144a0ad699ffe006787b49460b949d6f0d20dead4fe4453bc9293d SparsePacking.lean
++ lean -j1 -DwarningAsError=true -o SparsePacking.olean SparsePacking.lean
+'Piles.Triangle.Entropy.Limit.Packing.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+d1f6876811e3f950c921494ee91f5e008076700a28a1ab4664b02d09b5ecee05 SparseCost.lean
++ lean -j1 -DwarningAsError=true -o SparseCost.olean SparseCost.lean
+66a18c1aec3fb891d1931cbeac15fa54ba19cd458aebd8d5d41c334a5149e052 Sparse.lean
++ lean -j1 -DwarningAsError=true -o Sparse.olean Sparse.lean
+'Piles.Triangle.Entropy.Limit.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+3aca51551d14946e8fab5fa547bde78363bfcad1776f10b071913dfbc9d0b7d2 LimitExtract.lean
++ lean -j1 -DwarningAsError=true -o LimitExtract.olean LimitExtract.lean
+'Piles.Triangle.Entropy.Limit.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+620179b8eb2073f96586af6013f8d86879e0a9b5d3ecb7c3f1e50897cfeff61e LimitPhases.lean
++ lean -j1 -DwarningAsError=true -o LimitPhases.olean LimitPhases.lean
+654d9d0eda4b90997ac86074125d516e9abd90376624c4951d1ad7c54adf40ba LimitDigits.lean
++ lean -j1 -DwarningAsError=true -o LimitDigits.olean LimitDigits.lean
+'Piles.Triangle.Entropy.Limit.Rounding.near_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+3fdf75b1d0b076fd569fffe3d5fdfbc4c85a87e7970144a13e1cface74f065f8 LimitDigitCount.lean
++ lean -j1 -DwarningAsError=true -o LimitDigitCount.olean LimitDigitCount.lean
+'Piles.Triangle.Entropy.Limit.Rounding.single_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.pair_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+921429de165e97a44bed4d538aefe04bd6231ead13b7308c0aea3ee2dfad313a LimitUnion.lean
++ lean -j1 -DwarningAsError=true -o LimitUnion.olean LimitUnion.lean
+'Piles.Triangle.Entropy.Limit.Rounding.bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+4df7a9802194623d0db24aa358a62e801a7e5b7606240cda42f04fa45f36de6d LimitAverages.lean
++ lean -j1 -DwarningAsError=true -o LimitAverages.olean LimitAverages.lean
+'Piles.Triangle.Entropy.Limit.Rounding.averaging' depends on axioms: [propext, Classical.choice, Quot.sound]
+1e7902a0c0e2e4ebf921f16537dc462923116ea21bca5812a30b9a50a1a60b14 LimitPhaseChoice.lean
++ lean -j1 -DwarningAsError=true -o LimitPhaseChoice.olean LimitPhaseChoice.lean
+'Piles.Triangle.Entropy.Limit.phaseChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+564e47df60c0136617c65dcf813b0a742e595f936f54e547b7caae680d471ef0 LimitSquares.lean
++ lean -j1 -DwarningAsError=true -o LimitSquares.olean LimitSquares.lean
+'Piles.Triangle.Entropy.Limit.area_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+a21bef8a747db07773fd0acffc3a5242bc45e9b7227d32e5d28467b98288ad09 LimitDensity.lean
++ lean -j1 -DwarningAsError=true -o LimitDensity.olean LimitDensity.lean
+'Piles.Triangle.Entropy.Limit.density_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.area_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+041734364405c75f0abee442cd31030d7bad552b11a449f43442f0118aac5504 LimitVitali.lean
++ lean -j1 -DwarningAsError=true -o LimitVitali.olean LimitVitali.lean
+'Piles.Triangle.Entropy.Limit.select_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+f081dc4bb8115d1dd51d7b67fe2f9673a03eb021b261f356187af60a6b63eaea LimitCoreArea.lean
++ lean -j1 -DwarningAsError=true -o LimitCoreArea.olean LimitCoreArea.lean
+'Piles.Triangle.Entropy.Limit.core_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+097026a46929a8a3db99ae347cb8d0aa979ebd9717c39e262f91034063d45ec7 LimitQuadrants.lean
++ lean -j1 -DwarningAsError=true -o LimitQuadrants.olean LimitQuadrants.lean
+'Piles.Triangle.Entropy.Limit.Margin.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.surrounds.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+3e9a0fcac61a1461d16b002e3a175a0b7977cdcf846879ad0c7b2d7661e914cc LimitDisplace.lean
++ lean -j1 -DwarningAsError=true -o LimitDisplace.olean LimitDisplace.lean
+'Piles.Triangle.Entropy.Limit.AffineFit.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+92260849b6826537a91d398ae8944b8a2570faf134eb8dd7786d2b0bc808508b LimitInverse.lean
++ lean -j1 -DwarningAsError=true -o LimitInverse.olean LimitInverse.lean
+'Piles.Triangle.Entropy.Limit.inscribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Inscribed.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+d7dc0e3fddbcc9cf64f858d5e29621325afe65aa8a9c0503c734cccb18f5dbd8 LimitDivide.lean
++ lean -j1 -DwarningAsError=true -o LimitDivide.olean LimitDivide.lean
+'Piles.Triangle.Entropy.Limit.many_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+3ff8c626ab2e5385fba51e9c0684b1f785e8a01b860f9ab459b09843bfdafe8b LimitFlat.lean
++ lean -j1 -DwarningAsError=true -o LimitFlat.olean LimitFlat.lean
+'Piles.Triangle.Entropy.Limit.eventual_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.FitNear.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ffcbef90834f32bcfa0de3f3afc69aa0ec8ced2cc760793c033d347448e91087 LimitPatterns.lean
++ lean -j1 -DwarningAsError=true -o LimitPatterns.olean LimitPatterns.lean
+'Piles.Triangle.Entropy.Limit.Shape.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+6a6a0cbfedfa989924ae2d6a927e9f3d60d1e9e3df061a9477824066c40a2ead LimitRefine.lean
++ lean -j1 -DwarningAsError=true -o LimitRefine.olean LimitRefine.lean
+'Piles.Triangle.Entropy.Limit.refine_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+e35a7bd767e4e0e455e7045f104c19b949ac8d4cc5f56534008fffd7fef0b0f0 LimitAtlas.lean
++ lean -j1 -DwarningAsError=true -o LimitAtlas.olean LimitAtlas.lean
+'Piles.Triangle.Entropy.Limit.Shape.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+ec29aca80cef17a706534543a27b62eaae8fe7f3088821b9c3b4b098ebc99667 LimitPacking.lean
++ lean -j1 -DwarningAsError=true -o LimitPacking.olean LimitPacking.lean
+'Piles.Triangle.Entropy.Limit.compact_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+a16681b737bf5abea1d2b43436439ca86a0c4535a35d40166b4e9f23b2481f6c LimitSpacing.lean
++ lean -j1 -DwarningAsError=true -o LimitSpacing.olean LimitSpacing.lean
+'Piles.Triangle.Entropy.Limit.point_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.nat_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ab2eb6fba145a4806797f2d719aa84350fc0a65a096bb86d93eb727c8068bf5c LimitTied.lean
++ lean -j1 -DwarningAsError=true -o LimitTied.olean LimitTied.lean
+'Piles.Triangle.Entropy.Limit.Regular.tied_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+eab9b55df900a6b720b570859ae9dd8ce650bc99cc36ec6b5b41731e29e44e2d LimitBadBases.lean
++ lean -j1 -DwarningAsError=true -o LimitBadBases.olean LimitBadBases.lean
+'Piles.Triangle.Entropy.Limit.count_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+0ec0f04082d769885bc33564532bfa3c94040ba85f72149ff5ea2cc0145b92fb LimitRecord.lean
++ lean -j1 -DwarningAsError=true -o LimitRecord.olean LimitRecord.lean
+'Piles.Triangle.Entropy.Limit.keep_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+8af0bafcddd41adbf4ce1d36e7bef999d222ddf0962d71b1a336b247ab601999 LimitFewBad.lean
++ lean -j1 -DwarningAsError=true -o LimitFewBad.olean LimitFewBad.lean
+'Piles.Triangle.Entropy.Limit.few_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.fewBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+9e3bb7e1378571b9fdf6141efc74db7615f35540759d83d838eec45f97a8c00d LimitUpperRate.lean
++ lean -j1 -DwarningAsError=true -o LimitUpperRate.olean LimitUpperRate.lean
+'Piles.Triangle.Entropy.Limit.gridRate_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+3f46ad2e29893ae1fcc6a19e6d2276f8763ed00306574be912f57372ca651a53 LimitSandwich.lean
++ lean -j1 -DwarningAsError=true -o LimitSandwich.olean LimitSandwich.lean
+'Piles.Triangle.Entropy.Limit.grid_limit_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.fixed_limit_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+bc113cd387e3aecf92f463db59bf93ea828ecaf8b86fb1db036d202625bbd990 LimitRounded.lean
++ lean -j1 -DwarningAsError=true -o LimitRounded.olean LimitRounded.lean
+'Piles.Triangle.Entropy.Limit.NearRead.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+3cada41126e802af32d12a19d7f60622810c0a73a5f2c340218e0cd9114cb1a0 LimitCoupling.lean
++ lean -j1 -DwarningAsError=true -o LimitCoupling.olean LimitCoupling.lean
+'Piles.Triangle.Entropy.Limit.Coupling.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+80c817f710e098a12190bcbb877e4d5d8512bd6de8d6803a1c23d4668713a47a GridRamp.lean
++ lean -j1 -DwarningAsError=true -o GridRamp.olean GridRamp.lean
+'Piles.Triangle.Entropy.Limit.Interpolation.signed_ramp' depends on axioms: [propext, Classical.choice, Quot.sound]
+31de1c5d0b254947489063437bcab0fa0a08e6fd6bb123d78459b0ca1beee717 GridRoll.lean
++ lean -j1 -DwarningAsError=true -o GridRoll.olean GridRoll.lean
+'Piles.Triangle.Entropy.Limit.roll' depends on axioms: [propext, Classical.choice, Quot.sound]
+3ec629cac2c5529a710cf66dd61a8ad25f4d30888999c8db0d41f4bf25751a25 LimitDemand.lean
++ lean -j1 -DwarningAsError=true -o LimitDemand.olean LimitDemand.lean
+'Piles.Triangle.Entropy.Limit.Coupling.jump_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Coupling.jump_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+b45860ab9f0a708e5e804f6840103d26cad95edb7569dbbe67cb51f4e478f10a LimitCopy.lean
++ lean -j1 -DwarningAsError=true -o LimitCopy.olean LimitCopy.lean
+'Piles.Triangle.Entropy.Limit.Installed.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Installed.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Installed.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+394dc8ea8f3ef53847479d0e3e9b880bb7de4fa74f3cad8060446c89137a3ddf LimitAssembly.lean
++ lean -j1 -DwarningAsError=true -o LimitAssembly.olean LimitAssembly.lean
+'Piles.Triangle.Entropy.Limit.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+80b323c141215872c248ce1b500c71578b3c25c597c5f1f1d3b2ebcb66e4297e LimitGrowth.lean
++ lean -j1 -DwarningAsError=true -o LimitGrowth.olean LimitGrowth.lean
+'Piles.Triangle.Entropy.Limit.proliferate' depends on axioms: [propext, Classical.choice, Quot.sound]
+5bc2cb27eb9f695b59f6b3f5be26019be1e4984ede5d991c5dbc5e7c2c7efe96 LimitFixed.lean
++ lean -j1 -DwarningAsError=true -o LimitFixed.olean LimitFixed.lean
+'Piles.Triangle.Entropy.Limit.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.fixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+70f87633ab90569dcf974366817d34a98d26dcc8084d58d3bf4e9cdd1ec68b61 LimitErase.lean
++ lean -j1 -DwarningAsError=true -o LimitErase.olean LimitErase.lean
+'Piles.Triangle.Entropy.Limit.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+cbf5f1593904c5dc51af815efe2aa4f426b7b29acb603f9e30013330d7c27b77 ColorMap.lean
++ lean -j1 -DwarningAsError=true -o ColorMap.olean ColorMap.lean
+'Piles.Triangle.Entropy.Limit.Color.common_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+58e6fc4160d52f2b4a3441ac46cf90b60489058f19d8823b5ff8607301ba60c7 ColorSizes.lean
++ lean -j1 -DwarningAsError=true -o ColorSizes.olean ColorSizes.lean
+'Piles.Triangle.Entropy.Limit.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+c23f6b4d1f2ca0ad65806ec589dc32027c5839428accb76646fdaed7b184032d ColorBounds.lean
++ lean -j1 -DwarningAsError=true -o ColorBounds.olean ColorBounds.lean
+'Piles.Triangle.Entropy.Limit.full_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grouped_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d0889cb378d3827698d628b8a089a757677cefb2804ae11da6da0e4003d241c LimitLoss.lean
++ lean -j1 -DwarningAsError=true -o LimitLoss.olean LimitLoss.lean
+'Piles.Triangle.Entropy.Limit.fullRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.tileRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+3e0cbd5de5993cd0870618ac2fbc39e177cc104c2d7ef7ee21842cae8db23b4d LimitCompare.lean
++ lean -j1 -DwarningAsError=true -o LimitCompare.olean LimitCompare.lean
+'Piles.Triangle.Entropy.Limit.at_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.ratio_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+0369fffffd6a3428758e1bc9c88c001c0fdb6a4b728fefb394ceb78f26345e99 LimitFull.lean
++ lean -j1 -DwarningAsError=true -o LimitFull.olean LimitFull.lean
+'Piles.Triangle.Entropy.Limit.gamma_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.gamma_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.direction_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.entropy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+e5d44914c3078b463ca2f88c203b36cdc9ba1060670f7dd1ee5766f96b7582b0 LimitBoundary.lean
++ lean -j1 -DwarningAsError=true -o LimitBoundary.olean LimitBoundary.lean
+'Piles.Triangle.Entropy.Limit.boundary_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.crossing_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.boundary_per_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+237fe6ba7571adcf8bd50b29f09145b83d279e67c21bad20359218ac63c594c0 LimitUnit.lean
++ lean -j1 -DwarningAsError=true -o LimitUnit.olean LimitUnit.lean
+'Piles.Triangle.Entropy.Limit.every_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_per_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+f5386384b0b95c604492db6c107f6cd2a01b57d065bdf1383ccca1f29cf3dd4e LimitQuotient.lean
++ lean -j1 -DwarningAsError=true -o LimitQuotient.olean LimitQuotient.lean
+'Piles.Triangle.Entropy.Limit.full_eq_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.quotient_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.commutation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_limit_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+121a41519d02691592416845312976672d9c16641db850552974e5ecdef77bad PermTrace.lean
++ lean -j1 -DwarningAsError=true -o PermTrace.olean PermTrace.lean
+'Piles.Triangle.Entropy.Limit.reach_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+8110f9da8ef30c0d67b73ad46d508cc5bb36783cb13f53aac74d7ed056ad9f4d PermCut.lean
++ lean -j1 -DwarningAsError=true -o PermCut.olean PermCut.lean
+'Piles.Triangle.Entropy.Limit.reach_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+171c9eb03219b577fa2e4f3190ce3fa594a7c813116b4ed4c0688530cdf5c861 CellDef.lean
++ lean -j1 -DwarningAsError=true -o CellDef.olean CellDef.lean
+bbd360163d2fb7d92a457b4df097e63276051322e97dc9a40daf900ba86d0469 PatternRows.lean
++ lean -j1 -DwarningAsError=true -o PatternRows.olean PatternRows.lean
+'Piles.Triangle.Entropy.Limit.Pattern.row_reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+95d3c7ca6d3033941ea52d770c0e27af1acd71451703295a22d562d23c7859da PatternSigns.lean
++ lean -j1 -DwarningAsError=true -o PatternSigns.olean PatternSigns.lean
+'Piles.Triangle.Entropy.Limit.Pattern.reorder_of_dirs' depends on axioms: [propext, Classical.choice, Quot.sound]
+cb06f5ea66a32b094ca33b404100b9827cbe5ae2ef141752e404facebf139a3f PatternBits.lean
++ lean -j1 -DwarningAsError=true -o PatternBits.olean PatternBits.lean
+'Piles.Triangle.Entropy.Limit.Pattern.script_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+5bd6ee90e53bbeaedee1857aa6012a3e81522faf35dcc8575005625f6ab0b94d PatternErase.lean
++ lean -j1 -DwarningAsError=true -o PatternErase.olean PatternErase.lean
+'Piles.Triangle.Entropy.Limit.pattern_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+b0c062fd93c945a3490652e36166d3c26a7cee32edc17d346e549157bd5cd4d4 PatternOrder.lean
++ lean -j1 -DwarningAsError=true -o PatternOrder.olean PatternOrder.lean
+'Piles.Triangle.Entropy.Limit.Pattern.Locked.expose' depends on axioms: [propext]
+53b097ea38368cc726f817684b6d68f0ef0877d232687188ee65398edb7613a1 PatternLift.lean
++ lean -j1 -DwarningAsError=true -o PatternLift.olean PatternLift.lean
+'Piles.Triangle.Entropy.Limit.Pattern.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+d5658fa95af04b1908e9e728bfb36715f7aeb540e5812b4ac48927696bcde576 PatternSize.lean
++ lean -j1 -DwarningAsError=true -o PatternSize.olean PatternSize.lean
+'Piles.Triangle.Entropy.Limit.pattern_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+c18e445291460deac65a9dcaadc20e8d0c2d0e77f4f70bf6bacc4cd53d8a59f9 PatternBounds.lean
++ lean -j1 -DwarningAsError=true -o PatternBounds.olean PatternBounds.lean
+'Piles.Triangle.Entropy.Limit.pattern_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+451af69fd6d02626fdc9442aebb727f2a34b75b3844a1c1bfbb58f1c61cf3b8c PermCancel.lean
++ lean -j1 -DwarningAsError=true -o PermCancel.olean PermCancel.lean
+'Piles.Triangle.Entropy.Limit.ways_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+9b7b61aeaa213e14d3a34c0558ff494f5c5fdd35dd872051385cd809c1906fe1 PatternSubword.lean
++ lean -j1 -DwarningAsError=true -o PatternSubword.olean PatternSubword.lean
+'Piles.Triangle.Entropy.Limit.Pattern.interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+41466693cfbfdb6f029ac432c556b9611bb340933f32b8f70564621f766194e4 PatternCompress.lean
++ lean -j1 -DwarningAsError=true -o PatternCompress.olean PatternCompress.lean
+'Piles.Triangle.Entropy.Limit.Pattern.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+846838e8b271a04b0f555e19704c0457c98b6f4473eebe0d7ef9db3b68d9cf4c PatternTable.lean
++ lean -j1 -DwarningAsError=true -o PatternTable.olean PatternTable.lean
+'Piles.Triangle.Entropy.Limit.Pattern.table_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+e0804b0cfd9ec796577d0a55e06a4712003f1818de84ec8f70b88865611e3573 PatternColors.lean
++ lean -j1 -DwarningAsError=true -o PatternColors.olean PatternColors.lean
+'Piles.Triangle.Entropy.Limit.Pattern.table_compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+dfa5853e6ff7385cdc1ffada1d656a0b5475e31da596cbf703f6cc3aeb448bb9 PatternAligned.lean
++ lean -j1 -DwarningAsError=true -o PatternAligned.olean PatternAligned.lean
+'Piles.Triangle.Entropy.Limit.Pattern.cols_ok' depends on axioms: [propext, Quot.sound]
+64e3e3e9a1e88840d861fcac11375ed0b5a33f8070675a771c5529700dd80279 CellWidth.lean
++ lean -j1 -DwarningAsError=true -o CellWidth.olean CellWidth.lean
+'Piles.Triangle.Entropy.Limit.Pattern.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.width_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+8329da1c0bd75617dbad0a7674bd4553a4f99942482f4f6b5c28a1f03913996b PermProfile.lean
++ lean -j1 -DwarningAsError=true -o PermProfile.olean PermProfile.lean
+'Piles.Triangle.Entropy.Limit.profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+e0b7e3bbf3b60ae31f68153466e9d5234c326747244dc5a3c943d7fef4f665e7 PatternKey.lean
++ lean -j1 -DwarningAsError=true -o PatternKey.olean PatternKey.lean
+4cdaabdac988f1473da9b2d8ff86625cd622a5171e979126d933b09a809344d4 PatternCells.lean
++ lean -j1 -DwarningAsError=true -o PatternCells.olean PatternCells.lean
+'Piles.Triangle.Entropy.Limit.cell_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+729175ab1d8d85910ecc547e942567ec5d211b531ff5f264996124d0f1807032 ScanDef.lean
++ lean -j1 -DwarningAsError=true -o ScanDef.olean ScanDef.lean
+5fcfadeb597e13981d811beef4d19b7b68c735f2e761a237cb9a6449ccf40ccc PairRows.lean
++ lean -j1 -DwarningAsError=true -o PairRows.olean PairRows.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+98b4506f897fbf2355b64cd2e216bd601a278bdc28b65609a8d7ffb5edf7344a PairSchur.lean
++ lean -j1 -DwarningAsError=true -o PairSchur.olean PairSchur.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+f4a37cfc2a14b289199d5fe3f6c931e516437aea957b80646cafddd87a82c47c PairBank.lean
++ lean -j1 -DwarningAsError=true -o PairBank.olean PairBank.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.bank_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+be42dc8145fd13ce53d66f0540ec4f7e2a2cfed9266598607ba86c496ab0db08 PairShort.lean
++ lean -j1 -DwarningAsError=true -o PairShort.olean PairShort.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.small_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+65fc941dd381c0aa91d3e73c35d7aa848aec6b1211665a12c97cf7e4d1fab2a1 PairLong.lean
++ lean -j1 -DwarningAsError=true -o PairLong.olean PairLong.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.long_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+43287e2f7cd25b75b1b4c99f64ba1f651253ec6536bcaf6bc14b2d9d101282a6 NormPower.lean
++ lean -j1 -DwarningAsError=true -o NormPower.olean NormPower.lean
+'Piles.Triangle.Entropy.Limit.Binary.E_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+300083585bd87597fb3269ea6b8887b3fb2ca958ddbeba0e5fc662f7f4fd633b ScanPositive.lean
++ lean -j1 -DwarningAsError=true -o ScanPositive.olean ScanPositive.lean
+'Piles.Triangle.Entropy.Limit.Binary.F_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ad35ded9142a41a570f25f4b0117999ca1baea82c09233ded34f92c16a86c6d7 ScanRelabel.lean
++ lean -j1 -DwarningAsError=true -o ScanRelabel.olean ScanRelabel.lean
+'Piles.Triangle.Entropy.Limit.Binary.F_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+3d3a1f0ba78e2f0a6262f6acaa75a319a848bc6d971d64ac67251f6b4ba424a7 NormSlice.lean
++ lean -j1 -DwarningAsError=true -o NormSlice.olean NormSlice.lean
+'Piles.Triangle.Entropy.Limit.Binary.E_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.E_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+ec53645ab4a232cced4ec4192f541740c240d6b5c25d9e6ae4c0bb8bf1023cf4 NormUniform.lean
++ lean -j1 -DwarningAsError=true -o NormUniform.olean NormUniform.lean
+'Piles.Triangle.Entropy.Limit.Binary.Uniform.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Uniform.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.OnLast.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.S_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+74d175c5d0c4fc1a662f522e10798897b3b74c6dcc82f7fa1be90f4f4f0434ee SBlocks.lean
++ lean -j1 -DwarningAsError=true -o SBlocks.olean SBlocks.lean
+e652826fad3adb0e5d41e09b97a8bbcf30dee814d6e5b6cc5c2a1185eea580ce SUniform.lean
++ lean -j1 -DwarningAsError=true -o SUniform.olean SUniform.lean
+c3e62be0ad1b36e5c6339a99b54741c6a0b93cf027b84ebc0df2b96367d49733 SSchur.lean
++ lean -j1 -DwarningAsError=true -o SSchur.olean SSchur.lean
+aeb7caa6f59ee649b24e392b38e9df7dc5a81d53a53e6ca74eb288de4f23eda6 SSlices.lean
++ lean -j1 -DwarningAsError=true -o SSlices.olean SSlices.lean
+c5db27adf381487ad84a9551db971853cc58e078b4712e282c04044873668e47 SPosition.lean
++ lean -j1 -DwarningAsError=true -o SPosition.olean SPosition.lean
+f7e63d13c5452686cfa3d476524bda1ed643a99d8406f2fa8eadd2c5757f532b SRecurrence.lean
++ lean -j1 -DwarningAsError=true -o SRecurrence.olean SRecurrence.lean
+'Piles.Triangle.Entropy.Limit.Binary.MaxFactor.majorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+bc0debfd8d8cfa16da7c8be1bc64fd32c39deb804059058bac5851a049320499 ScanSuffix.lean
++ lean -j1 -DwarningAsError=true -o ScanSuffix.olean ScanSuffix.lean
+8324fa5354951bfaa88af0c08a1d2dfaf2ea7ecfd81cfe2ec1dbc62a9a6ba20a ScanFixed.lean
++ lean -j1 -DwarningAsError=true -o ScanFixed.olean ScanFixed.lean
+6652704d444c159834a870cc4ab7652d51f76ecca83c7d0ffaf9abfafabd8207 ScanMaximum.lean
++ lean -j1 -DwarningAsError=true -o ScanMaximum.olean ScanMaximum.lean
+'Piles.Triangle.Entropy.Limit.Binary.maxFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+c4e04e3e08c2ac8c09cea008929ab5d93f4a661ccc014235ee8f3d59dc9b271c SResult.lean
++ lean -j1 -DwarningAsError=true -o SResult.olean SResult.lean
+'Piles.Triangle.Entropy.Limit.Binary.S_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+ac133f3cc3b3eb95a2c74323a85ee8032f8f1e06a0fc06b9bb0d1cdbc1757b0f PairCert.lean
++ lean -j1 -DwarningAsError=true -o PairCert.olean PairCert.lean
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+f7bd02ecd88f4d5929155ac0bc17df4b738cefacd74f89627c5a00e98a98f7b4 ScanFactor.lean
++ lean -j1 -DwarningAsError=true -o ScanFactor.olean ScanFactor.lean
+'Piles.Triangle.Entropy.Limit.Binary.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+8d4d257815eebc437fa62cbb79929f71153c48133facb8561f926c1d37110329 ScanPiece.lean
++ lean -j1 -DwarningAsError=true -o ScanPiece.olean ScanPiece.lean
+'Piles.Triangle.Entropy.Limit.Binary.Piece.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+fa9dd2b561fb366ce8ca106d7125e003f761e879b19bc1616173b378e1569411 ScanFibers.lean
++ lean -j1 -DwarningAsError=true -o ScanFibers.olean ScanFibers.lean
+'Piles.Triangle.Entropy.Limit.Binary.contribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+8cebe9224e9d8ecb0a9d6f4d1786a5b3c1801d9424f2507bed3d1a976aa65dd7 ScanCount.lean
++ lean -j1 -DwarningAsError=true -o ScanCount.olean ScanCount.lean
+'Piles.Triangle.Entropy.Limit.Binary.count_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+86efdfafdb9474b01ae3f7d33d8c76bc159ed24fb3016358cfc691735b234c6d PairResult.lean
++ lean -j1 -DwarningAsError=true -o PairResult.olean PairResult.lean
+'Piles.Triangle.Entropy.Limit.Binary.Budget.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+8831020c331ebc409a2776af86becd688104ff9dfdc01d01d79609d1a668dfff Price520.lean
++ lean -j1 -DwarningAsError=true -o Price520.olean Price520.lean
+'Piles.Triangle.Entropy.Limit.Binary.Price520.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+8953022ac07075960f2aeb253db1939c54b558c839b49b323b6bf7d56c661ae4 Point520.lean
++ lean -j1 -DwarningAsError=true -o Point520.olean Point520.lean
+'Piles.Triangle.Entropy.Limit.Binary.At520.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.below_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+4abd2501f31fde5a7f3e932c380f8621cdf6850fa3ad0355ef9e3c9c3c109c02 Ends.lean
++ lean -j1 -DwarningAsError=true -o Ends.olean Ends.lean
+'Piles.Triangle.Entropy.Limit.Binary.NormBound.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.col_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.row_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.ends_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+c7f42ec606aaf5d9bffaace13b26d61a603d7eb284019e12dc2f821690c7a2b7 ScanMallows.lean
++ lean -j1 -DwarningAsError=true -o ScanMallows.olean ScanMallows.lean
+f56da830a925f2c1629ea81c0ec2f4b3337e28220a8de68f154d388d5f37b8ef ScanLength.lean
++ lean -j1 -DwarningAsError=true -o ScanLength.olean ScanLength.lean
+8c3666cf6f5d1c00df3f4b1755acceffab5e6a0d2df98a33e8535f952ce95122 ScanAggregate.lean
++ lean -j1 -DwarningAsError=true -o ScanAggregate.olean ScanAggregate.lean
+'Piles.Triangle.Entropy.Limit.Binary.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.classes_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+7022bb420fe4f7f06a0b071199958ebe176f0dc8a724e219e753b10ab0baaf18 ScanTuples.lean
++ lean -j1 -DwarningAsError=true -o ScanTuples.olean ScanTuples.lean
+'Piles.Triangle.Entropy.Limit.Binary.tuples_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+All source modules checked.
++ lean -DwarningAsError=true ReleaseAudit.lean
+'Piles.Triangle.Entropy.Limit.of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.ways_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.flow_iff_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.trace_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.count_grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Square.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.compact_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Sep.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Retains.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Samples.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Samples.concentrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.ae_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.reached_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.SameTotals.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.event_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.minimal_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Clear.coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.witness_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Sampling.integer_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.of_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Packing.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.near_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.single_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.pair_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Rounding.averaging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.phaseChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.area_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.density_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.area_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.select_panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.core_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Margin.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.surrounds.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.AffineFit.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.inscribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Inscribed.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.many_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.eventual_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.FitNear.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.refine_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.compact_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.point_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.nat_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Regular.tied_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.count_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.keep_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.few_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Shape.fewBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.gridRate_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_limit_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.fixed_limit_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.NearRead.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Coupling.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Interpolation.signed_ramp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.roll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Coupling.jump_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Coupling.jump_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Installed.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Installed.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Installed.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.proliferate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.fixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Color.common_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grouped_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.fullRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.tileRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.at_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.ratio_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.gamma_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.gamma_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.direction_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.entropy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.boundary_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.crossing_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.boundary_per_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.every_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.grid_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_per_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_eq_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.quotient_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.commutation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.full_limit_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.reach_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.reach_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.row_reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.reorder_of_dirs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.script_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.Locked.expose' depends on axioms: [propext]
+'Piles.Triangle.Entropy.Limit.Pattern.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.pattern_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.ways_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.table_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.table_compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.cols_ok' depends on axioms: [propext, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Pattern.width_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.cell_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.bank_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.small_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.long_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.E_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.F_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.F_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.E_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.E_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Uniform.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Uniform.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.OnLast.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.S_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.MaxFactor.majorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.maxFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.S_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Piece.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.contribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.count_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Budget.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.Price520.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.At520.below_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.NormBound.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.col_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.row_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.ends_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.classes_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Piles.Triangle.Entropy.Limit.Binary.tuples_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 163 targets. Axioms used: Classical.choice, Quot.sound, propext
+Term mode. Replaying the target closures, skipping separate module replays.
++ leanexport Wiring Triangle ContactWords ContactIff PureFlow LimitWords LimitCode LimitSep LimitGrouped BraidPeak BraidPaths WeakOrder GridCuts GridGreedy GridTrace GridCommutation GridClasses LimitEvents LimitCorners LimitPlane LimitMoment LimitConcentration LimitShape LimitUniform LimitTangent LimitPatches LimitMargins LimitAim LimitCoordinates LimitTally GridEvents LimitSparse LimitConflict LimitHidden LimitCoreConflict SparseMesh GridDensity GridSamples SparsePacking SparseCost Sparse LimitExtract LimitPhases LimitDigits LimitDigitCount LimitUnion LimitAverages LimitPhaseChoice LimitSquares LimitDensity LimitVitali LimitCoreArea LimitQuadrants LimitDisplace LimitInverse LimitDivide LimitFlat LimitPatterns LimitRefine LimitAtlas LimitPacking LimitSpacing LimitTied LimitBadBases LimitRecord LimitFewBad LimitUpperRate LimitSandwich LimitRounded LimitCoupling GridRamp GridRoll LimitDemand LimitCopy LimitAssembly LimitGrowth LimitFixed LimitErase ColorMap ColorSizes ColorBounds LimitLoss LimitCompare LimitFull LimitBoundary LimitUnit LimitQuotient PermTrace PermCut CellDef PatternRows PatternSigns PatternBits PatternErase PatternOrder PatternLift PatternSize PatternBounds PermCancel PatternSubword PatternCompress PatternTable PatternColors PatternAligned CellWidth PermProfile PatternKey PatternCells ScanDef PairRows PairSchur PairBank PairShort PairLong NormPower ScanPositive ScanRelabel NormSlice NormUniform SBlocks SUniform SSchur SSlices SPosition SRecurrence ScanSuffix ScanFixed ScanMaximum SResult PairCert ScanFactor ScanPiece ScanFibers ScanCount PairResult Price520 Point520 Ends ScanMallows ScanLength ScanAggregate ScanTuples -- Piles.Triangle.Entropy.Limit.of_code Piles.Triangle.Entropy.Limit.ways_le Piles.Triangle.Entropy.Limit.flow_iff_dominates Piles.Triangle.Entropy.Limit.available Piles.Triangle.Entropy.Limit.trace_all Piles.Triangle.Entropy.Limit.count_grids Piles.Triangle.Entropy.Limit.Square.unique Piles.Triangle.Entropy.Limit.compact_zone Piles.Triangle.Entropy.Limit.Sep.bound Piles.Triangle.Entropy.Limit.Retains.localize Piles.Triangle.Entropy.Limit.Samples.limit Piles.Triangle.Entropy.Limit.Shape.lip Piles.Triangle.Entropy.Limit.Samples.concentrate Piles.Triangle.Entropy.Limit.Shape.ae_tangent Piles.Triangle.Entropy.Limit.margins Piles.Triangle.Entropy.Limit.reached_three Piles.Triangle.Entropy.Limit.SameTotals.transfer Piles.Triangle.Entropy.Limit.event_exists Piles.Triangle.Entropy.Limit.minimal_panel Piles.Triangle.Entropy.Limit.Clear.coherent Piles.Triangle.Entropy.Limit.witness_of_data Piles.Triangle.Entropy.Limit.Sampling.integer_sample Piles.Triangle.Entropy.Limit.Shape.of_peak Piles.Triangle.Entropy.Limit.Packing.pack Piles.Triangle.Entropy.Limit.sparse Piles.Triangle.Entropy.Limit.extract Piles.Triangle.Entropy.Limit.Rounding.near_unique Piles.Triangle.Entropy.Limit.Rounding.mesh Piles.Triangle.Entropy.Limit.Rounding.detects Piles.Triangle.Entropy.Limit.Rounding.single_size Piles.Triangle.Entropy.Limit.Rounding.pair_size Piles.Triangle.Entropy.Limit.Rounding.bad_bound Piles.Triangle.Entropy.Limit.Rounding.averaging Piles.Triangle.Entropy.Limit.phaseChoice Piles.Triangle.Entropy.Limit.area_zone Piles.Triangle.Entropy.Limit.density_labels Piles.Triangle.Entropy.Limit.area_exhaustion Piles.Triangle.Entropy.Limit.select_panels Piles.Triangle.Entropy.Limit.core_area Piles.Triangle.Entropy.Limit.Margin.transfer Piles.Triangle.Entropy.Limit.surrounds.bound Piles.Triangle.Entropy.Limit.AffineFit.force Piles.Triangle.Entropy.Limit.inscribed Piles.Triangle.Entropy.Limit.Inscribed.regular Piles.Triangle.Entropy.Limit.many_children Piles.Triangle.Entropy.Limit.eventual_area Piles.Triangle.Entropy.Limit.FitNear.recenter Piles.Triangle.Entropy.Limit.Shape.eligible Piles.Triangle.Entropy.Limit.pattern_density Piles.Triangle.Entropy.Limit.refine_panel Piles.Triangle.Entropy.Limit.Shape.atlas Piles.Triangle.Entropy.Limit.compact_packing Piles.Triangle.Entropy.Limit.point_spacing Piles.Triangle.Entropy.Limit.nat_fibers Piles.Triangle.Entropy.Limit.Regular.tied_count Piles.Triangle.Entropy.Limit.count_bases Piles.Triangle.Entropy.Limit.keep_bad Piles.Triangle.Entropy.Limit.few_bad Piles.Triangle.Entropy.Limit.Shape.fewBad Piles.Triangle.Entropy.Limit.gridRate_upper Piles.Triangle.Entropy.Limit.grid_surface Piles.Triangle.Entropy.Limit.grid_limit_of Piles.Triangle.Entropy.Limit.fixed_limit_of Piles.Triangle.Entropy.Limit.NearRead.sep Piles.Triangle.Entropy.Limit.Coupling.step_bound Piles.Triangle.Entropy.Limit.Interpolation.signed_ramp Piles.Triangle.Entropy.Limit.roll Piles.Triangle.Entropy.Limit.Coupling.jump_time Piles.Triangle.Entropy.Limit.Coupling.jump_eq Piles.Triangle.Entropy.Limit.Installed.compatible Piles.Triangle.Entropy.Limit.Installed.detect Piles.Triangle.Entropy.Limit.Installed.separate Piles.Triangle.Entropy.Limit.assembly Piles.Triangle.Entropy.Limit.proliferate Piles.Triangle.Entropy.Limit.grid_limit Piles.Triangle.Entropy.Limit.fixed_limit Piles.Triangle.Entropy.Limit.erase Piles.Triangle.Entropy.Limit.Color.common_end Piles.Triangle.Entropy.Limit.size_bounds Piles.Triangle.Entropy.Limit.full_mono Piles.Triangle.Entropy.Limit.grouped_bounds Piles.Triangle.Entropy.Limit.fullRate_le Piles.Triangle.Entropy.Limit.tileRate_le Piles.Triangle.Entropy.Limit.at_multiple Piles.Triangle.Entropy.Limit.ratio_high Piles.Triangle.Entropy.Limit.gamma_upper Piles.Triangle.Entropy.Limit.gamma_lower Piles.Triangle.Entropy.Limit.direction_limit Piles.Triangle.Entropy.Limit.full_limit Piles.Triangle.Entropy.Limit.entropy_unique Piles.Triangle.Entropy.Limit.boundary_limit Piles.Triangle.Entropy.Limit.crossing_limit Piles.Triangle.Entropy.Limit.boundary_per_crossing Piles.Triangle.Entropy.Limit.every_multiplicity Piles.Triangle.Entropy.Limit.grid_entropy Piles.Triangle.Entropy.Limit.full_per_crossing Piles.Triangle.Entropy.Limit.full_eq_quotient Piles.Triangle.Entropy.Limit.quotient_finite Piles.Triangle.Entropy.Limit.commutation_limit Piles.Triangle.Entropy.Limit.full_limit_bits Piles.Triangle.Entropy.Limit.reach_before Piles.Triangle.Entropy.Limit.reach_front Piles.Triangle.Entropy.Limit.Pattern.row_reorder Piles.Triangle.Entropy.Limit.Pattern.reorder_of_dirs Piles.Triangle.Entropy.Limit.Pattern.script_card Piles.Triangle.Entropy.Limit.pattern_inclusion Piles.Triangle.Entropy.Limit.pattern_upper Piles.Triangle.Entropy.Limit.Pattern.Locked.expose Piles.Triangle.Entropy.Limit.Pattern.lift Piles.Triangle.Entropy.Limit.pattern_size Piles.Triangle.Entropy.Limit.pattern_lower Piles.Triangle.Entropy.Limit.ways_mono Piles.Triangle.Entropy.Limit.Pattern.interval_bound Piles.Triangle.Entropy.Limit.Pattern.compress Piles.Triangle.Entropy.Limit.Pattern.table_colors Piles.Triangle.Entropy.Limit.Pattern.table_compress Piles.Triangle.Entropy.Limit.Pattern.cols_ok Piles.Triangle.Entropy.Limit.Pattern.width Piles.Triangle.Entropy.Limit.Pattern.width_end Piles.Triangle.Entropy.Limit.profile_iff Piles.Triangle.Entropy.Limit.cell_comparison Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.lift Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.weights Piles.Triangle.Entropy.Limit.Binary.Elim.bank_sound Piles.Triangle.Entropy.Limit.Binary.Elim.small_sound Piles.Triangle.Entropy.Limit.Binary.Elim.long_sound Piles.Triangle.Entropy.Limit.Binary.E_room Piles.Triangle.Entropy.Limit.Binary.F_nonneg Piles.Triangle.Entropy.Limit.Binary.F_transfer Piles.Triangle.Entropy.Limit.Binary.E_back Piles.Triangle.Entropy.Limit.Binary.E_front Piles.Triangle.Entropy.Limit.Binary.Uniform.back Piles.Triangle.Entropy.Limit.Binary.Uniform.front Piles.Triangle.Entropy.Limit.Binary.OnLast.back Piles.Triangle.Entropy.Limit.Binary.S_succ Piles.Triangle.Entropy.Limit.Binary.MaxFactor.majorize Piles.Triangle.Entropy.Limit.Binary.maxFactor Piles.Triangle.Entropy.Limit.Binary.S_schur Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.uniform Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.simple Piles.Triangle.Entropy.Limit.Binary.factor Piles.Triangle.Entropy.Limit.Binary.Piece.determine Piles.Triangle.Entropy.Limit.Binary.contribution Piles.Triangle.Entropy.Limit.Binary.count_general Piles.Triangle.Entropy.Limit.Binary.count_bound Piles.Triangle.Entropy.Limit.Binary.Budget.general Piles.Triangle.Entropy.Limit.Binary.Budget.full Piles.Triangle.Entropy.Limit.Binary.Budget.upper Piles.Triangle.Entropy.Limit.Binary.Budget.bits Piles.Triangle.Entropy.Limit.Binary.Price520.valid Piles.Triangle.Entropy.Limit.Binary.At520.budget Piles.Triangle.Entropy.Limit.Binary.At520.finite Piles.Triangle.Entropy.Limit.Binary.At520.upper Piles.Triangle.Entropy.Limit.Binary.At520.log_bound Piles.Triangle.Entropy.Limit.Binary.At520.bound Piles.Triangle.Entropy.Limit.Binary.At520.below_half Piles.Triangle.Entropy.Limit.Binary.NormBound.tr Piles.Triangle.Entropy.Limit.Binary.col_slice Piles.Triangle.Entropy.Limit.Binary.row_slice Piles.Triangle.Entropy.Limit.Binary.ends_meet Piles.Triangle.Entropy.Limit.Binary.mass_bound Piles.Triangle.Entropy.Limit.Binary.classes_bound Piles.Triangle.Entropy.Limit.Binary.tuples_bound
+Export size 392151761 bytes
++ leanchecker --from-export proofs.jsonl
+Lean default kernel accepts the solution
++ leanchecker-paranoid --from-export proofs.jsonl
+Lean default kernel accepts the solution
++ nanoda_bin nanoda.json
+theorem Piles.Triangle.Entropy.Limit.of_code :
+  forall {n : Nat} {w v : List Nat},
+  Piles.Triangle.Entropy.Limit.fits n w → Piles.Triangle.Entropy.Limit.fits n v → Eq
+      (Piles.Triangle.Entropy.Limit.code n w) (Piles.Triangle.Entropy.Limit.code n v) →
+  Piles.Triangle.Reorder w v :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.ways_le (A B : List Nat) :
+  LE.le (Piles.Triangle.Entropy.Limit.ways A B) (HPow.hPow (OfNat.ofNat 3) (Piles.Triangle.Entropy.Limit.size A B)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.flow_iff_dominates :
+  forall {A B : List Nat},
+  Iff (Exists (fun (w : List Nat) => Piles.Triangle.Pure.Flow w A B))
+    (And (List.Perm A B) (Piles.Triangle.Entropy.Limit.Dominates A B)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.available :
+  forall {k : Nat} {A : List Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Set.Nonempty S → LE.le S (Piles.Triangle.Entropy.Limit.board (Piles.Triangle.Entropy.Limit.counts k A)) →
+  Piles.Triangle.Entropy.Limit.Compatible S → (forall (t : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem S t → Not (Piles.Triangle.Entropy.Limit.Seen A t)) →
+  (forall (t : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem S t → Piles.Triangle.Entropy.Limit.Admits A t) →
+  Exists
+    (fun (i : Nat) =>
+    Exists
+      (fun (B : List Nat) =>
+      And (Piles.Wiring.Exchange.Rise i A B)
+        (forall (t : Piles.Triangle.Entropy.Limit.Level k),
+        Membership.mem S t → Piles.Triangle.Entropy.Limit.Admits B t))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.trace_all :
+  forall {k m : Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S → Exists
+    (fun (w : List Nat) =>
+    And
+      (Piles.Triangle.Pure.Flow w (Piles.Triangle.Entropy.Limit.grouped k m)
+        (List.reverse (Piles.Triangle.Entropy.Limit.grouped k m)))
+      (Eq (Piles.Triangle.Entropy.Limit.trace k (Piles.Triangle.Entropy.Limit.grouped k m) w) S)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.count_grids (k m : Nat) :
+  Eq (Nat.card (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)))
+    (Piles.Triangle.Entropy.Limit.ways (Piles.Triangle.Entropy.Limit.grouped k m)
+      (List.reverse (Piles.Triangle.Entropy.Limit.grouped k m))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Square.unique :
+  forall {k : Nat} {i j : Fin k} {x y : Piles.Triangle.Entropy.Limit.Level k}
+    {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Piles.Triangle.Entropy.Limit.Square S i j x → Piles.Triangle.Entropy.Limit.Square S i j y →
+  Piles.Triangle.Entropy.Limit.Compatible S → Ne i j → Eq (x i) (y i) → Eq (x j) (y j) → Eq x y :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.compact_zone (k : Nat) : IsCompact (Piles.Triangle.Entropy.Limit.zone k) := _
+
+theorem Piles.Triangle.Entropy.Limit.Sep.bound :
+  forall {k : Nat} {x y : Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Sep x y → LE.le (Norm.norm (HSub.hSub x y))
+    (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (Nat.cast k)) (OfNat.ofNat 1))
+      (Norm.norm (HSub.hSub (Piles.Triangle.Entropy.Limit.project x) (Piles.Triangle.Entropy.Limit.project y)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Retains.localize.{u_1 u_2} :
+  forall {X : Type u_1} {W : Nat → Type u_2} {f : (forall (m : Nat), W m → X)} {U : Set X} {L : Real}
+    [inst._@.LimitConcentration.3535741261._hygCtx._hyg.22 : TopologicalSpace X],
+  Piles.Triangle.Entropy.Limit.Retains f L U → IsCompact U → Exists
+    (fun (x : X) =>
+    And (Membership.mem U x)
+      (forall (V : Set X), Membership.mem (nhds x) V → Piles.Triangle.Entropy.Limit.Retains f L V)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Samples.limit.{u_1} :
+  forall {k : Nat} {L C : Real} {W : Nat → Type u_1}
+    {f : (forall (m : Nat), W m → Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k)}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Samples C f → (forall (U :
+        Set (Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k)),
+    Membership.mem (nhds H) U → Piles.Triangle.Entropy.Limit.Retains f L U) →
+  Piles.Triangle.Entropy.Limit.Shape H :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.lip :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Shape H → LipschitzOnWith
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (Nat.cast k)) (OfNat.ofNat 1)) H (Piles.Triangle.Entropy.Limit.zone k) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Samples.concentrate.{u_1} :
+  forall {k : Nat} {L C : Real} {W : Nat → Type u_1}
+    {f : (forall (m : Nat), W m → Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k)}
+    [inst._@.LimitUniform.2001744923._hygCtx._hyg.30 : (forall (m : Nat), Finite (W m))],
+  Piles.Triangle.Entropy.Limit.Samples C f → Piles.Triangle.Entropy.Limit.Peak W L → Exists
+    (fun (H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k) =>
+    And (Piles.Triangle.Entropy.Limit.Shape H) (Piles.Triangle.Entropy.Limit.Concentrated f L H)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.ae_tangent :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Shape H → Filter.Eventually
+    (fun (x : Piles.Triangle.Entropy.Limit.Plane) =>
+    And (Membership.mem (interior (Piles.Triangle.Entropy.Limit.zone k)) x)
+      (And (HasFDerivAt H (fderiv Real H x) x) (Piles.Triangle.Entropy.Limit.Tangent (fderiv Real H x))))
+    (MeasureTheory.ae
+      (MeasureTheory.Measure.restrict MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.zone k))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.margins :
+  forall {k : Nat} (D : Piles.Triangle.Entropy.Limit.Slope k),
+  Filter.Eventually
+    (fun (b : Real) =>
+    Exists (fun (u : Piles.Triangle.Entropy.Limit.Plane) => Piles.Triangle.Entropy.Limit.Margin D u b))
+    (nhds (OfNat.ofNat 0)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.reached_three :
+  forall {k : Nat} {g : Piles.Triangle.Entropy.Limit.Slope k} {i j l : Fin k}
+    {x y : Piles.Triangle.Entropy.Limit.Level k},
+  (forall (v : Piles.Triangle.Entropy.Limit.Plane),
+    Piles.Triangle.Entropy.Limit.Sep (DFunLike.coe g v) (OfNat.ofNat 0)) →
+  Not (Piles.Triangle.Entropy.Limit.Tied g i j) → Not (Piles.Triangle.Entropy.Limit.Tied g j l) → Not
+      (Piles.Triangle.Entropy.Limit.Tied g i l) →
+  Piles.Triangle.Entropy.Limit.Sep x y → Ne (x i) (y i) → Ne (x j) (y j) → Ne (x l) (y l) →
+  Piles.Triangle.Entropy.Limit.Reached g i j l x y :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.SameTotals.transfer :
+  forall {k : Nat} {P : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {x y a b : Piles.Triangle.Entropy.Limit.Level k} {ρ c e : Real},
+  Piles.Triangle.Entropy.Limit.SameTotals P x y a b → Piles.Triangle.Entropy.Limit.Regular H ρ c e P → LT.lt
+      (OfNat.ofNat 0) c →
+  Piles.Triangle.Entropy.Limit.Coherent P a b → Piles.Triangle.Entropy.Limit.Sep x y →
+  Piles.Triangle.Entropy.Limit.Sep a b :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.event_exists :
+  forall {k m : Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)}
+    (h : Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S) {i j : Fin k} (d : Ne i j) {p q : Nat},
+  LT.lt p m → LT.lt q m → Exists
+    (fun (x : Piles.Triangle.Entropy.Limit.Level k) =>
+    And (Piles.Triangle.Entropy.Limit.Square S i j x) (And (Eq (x i) p) (Eq (x j) q))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.minimal_panel :
+  forall {k m : Nat} {S T D : Set (Piles.Triangle.Entropy.Limit.Level k)}
+    {r : Finset (Piles.Triangle.Entropy.Limit.Panel k)} {ρ : Real},
+  Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S → Membership.mem (Piles.Triangle.Entropy.Limit.grids k m)
+      T →
+  Ne S T → Piles.Triangle.Entropy.Limit.Recorded r ρ m S D → Piles.Triangle.Entropy.Limit.Recorded r ρ m T D →
+  Exists
+    (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+    And (Membership.mem r P)
+      (And
+        (Exists
+          (fun (i : Fin k) =>
+          Exists
+            (fun (j : Fin k) =>
+            Exists
+              (fun (x : Piles.Triangle.Entropy.Limit.Level k) =>
+              Exists
+                (fun (y : Piles.Triangle.Entropy.Limit.Level k) =>
+                And (Piles.Triangle.Entropy.Limit.Dispute S T i j x y)
+                  (And
+                    (Membership.mem (Piles.Triangle.Entropy.Limit.Panel.core P ρ)
+                      (Piles.Triangle.Entropy.Limit.place m x))
+                    (Not (Piles.Triangle.Entropy.Limit.Tied (Piles.Triangle.Entropy.Limit.Panel.g P) i j))))))))
+        (forall (i j : Fin k) (x y : Piles.Triangle.Entropy.Limit.Level k),
+        Piles.Triangle.Entropy.Limit.Dispute S T i j x y → Exists
+          (fun (Q : Piles.Triangle.Entropy.Limit.Panel k) =>
+          And (Membership.mem r Q)
+            (And (LE.le (Piles.Triangle.Entropy.Limit.Panel.r P) (Piles.Triangle.Entropy.Limit.Panel.r Q))
+              (And
+                (Membership.mem (Piles.Triangle.Entropy.Limit.Panel.core Q ρ) (Piles.Triangle.Entropy.Limit.place m x))
+                (Not (Piles.Triangle.Entropy.Limit.Tied (Piles.Triangle.Entropy.Limit.Panel.g Q) i j)))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Clear.coherent :
+  forall {k : Nat} {P : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k} {i j : Fin k}
+    {x y u v : Piles.Triangle.Entropy.Limit.Level k} {ρ c e : Real},
+  Piles.Triangle.Entropy.Limit.Clear (Piles.Triangle.Entropy.Limit.Panel.g P) i j x y →
+  Piles.Triangle.Entropy.Limit.Regular H ρ c e P → LT.lt (OfNat.ofNat 0) c → Piles.Triangle.Entropy.Limit.Corner i
+      j x u →
+  Piles.Triangle.Entropy.Limit.Corner i j y v → Piles.Triangle.Entropy.Limit.Coherent P u v :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.witness_of_data :
+  forall {k m : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {ρ c e δ d : Real} {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)}
+    {S T D : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Piles.Triangle.Entropy.Limit.Window k ρ c e d → Piles.Triangle.Entropy.Limit.Shape H →
+  Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s → LT.lt (OfNat.ofNat 0) m → (forall (R :
+        Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s R → LE.le (HPow.hPow (HAdd.hAdd (Nat.cast k) (OfNat.ofNat 1)) (OfNat.ofNat 2))
+      (HMul.hMul (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r R)) (Nat.cast m))) →
+  Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S → Membership.mem (Piles.Triangle.Entropy.Limit.grids k m)
+      T →
+  (forall (R : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s R → Piles.Triangle.Entropy.Limit.Accurate H m S
+      (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r R))) →
+  (forall (R : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s R → Piles.Triangle.Entropy.Limit.Accurate H m T
+      (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r R))) →
+  Piles.Triangle.Entropy.Limit.Recorded s ρ m S D → Piles.Triangle.Entropy.Limit.Recorded s ρ m T D → Ne S T →
+  Exists
+    (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+    And (Membership.mem s P) (Piles.Triangle.Entropy.Limit.Witness H ρ e m S T P)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Sampling.integer_sample :
+  forall {k m : Nat} {x : Piles.Triangle.Entropy.Limit.Level k} (S : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)),
+  Membership.mem (Piles.Triangle.Entropy.Limit.board (fun (x._@.GridDensity.75557928._hygCtx._hyg.46 : Fin k) => m))
+      x →
+  Exists
+    (fun (y : Piles.Triangle.Entropy.Limit.Level k) =>
+    And (Membership.mem (Subtype.val S) y)
+      (And
+        (Eq (Prod.fst (Piles.Triangle.Entropy.Limit.Packing.lattice y))
+          (Prod.fst (Piles.Triangle.Entropy.Limit.Packing.lattice x)))
+        (And
+          (LE.le (Prod.snd (Piles.Triangle.Entropy.Limit.Packing.lattice y))
+            (Prod.snd (Piles.Triangle.Entropy.Limit.Packing.lattice x)))
+          (LE.le (Prod.snd (Piles.Triangle.Entropy.Limit.Packing.lattice x))
+            (HAdd.hAdd (Prod.snd (Piles.Triangle.Entropy.Limit.Packing.lattice y)) k))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.of_peak :
+  forall {k : Nat} {L : Real},
+  Piles.Triangle.Entropy.Limit.Peak (fun (m : Nat) => Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)) L → Exists
+    (fun (H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k) =>
+    And (Piles.Triangle.Entropy.Limit.Shape H)
+      (forall (ε : Real) (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) ε) (η : Real),
+      LT.lt (OfNat.ofNat 0) η → (forall (N : Nat),
+      Exists
+        (fun (m : Nat) =>
+        And (GE.ge m N)
+          (Exists
+            (fun (t : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))) =>
+            And (Finset.Nonempty t)
+              (And
+                (LE.le (HMul.hMul (HSub.hSub L ε) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))
+                  (Real.log (Nat.cast (Finset.card t))))
+                (forall (S : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)),
+                Membership.mem t S → Piles.Triangle.Entropy.Limit.Accurate H m (Subtype.val S) η)))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Packing.pack :
+  forall {k m d b r : Nat},
+  LT.lt (OfNat.ofNat 0) d → LT.lt (OfNat.ofNat 0) b → (forall (C :
+      Finset (Finset (Piles.Triangle.Entropy.Limit.Level k))),
+  (forall (A : Finset (Piles.Triangle.Entropy.Limit.Level k)),
+    Membership.mem C A → And (LE.le (Finset.card A) r)
+      (Exists
+        (fun (S : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)) => LE.le (SetLike.coe A) (Subtype.val S)))) →
+  LE.le (HMul.hMul (Finset.card C) (HPow.hPow b (Piles.Triangle.Entropy.Limit.Packing.volume k m)))
+    (HMul.hMul
+      (HPow.hPow (Piles.Triangle.Entropy.Limit.Packing.alphabet k d)
+        (Piles.Triangle.Entropy.Limit.Packing.coarse k m d))
+      (HMul.hMul
+        (HPow.hPow (HAdd.hAdd b (Piles.Triangle.Entropy.Limit.Packing.alphabet k d))
+          (Piles.Triangle.Entropy.Limit.Packing.volume k m)) (HPow.hPow b r)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.sparse (k : Nat) (ε : Real) (he : LT.lt (OfNat.ofNat 0) ε) :
+  Exists
+    (fun (δ : Real) =>
+    And (LT.lt (OfNat.ofNat 0) δ)
+      (Filter.Eventually
+        (fun (m : Nat) =>
+        forall (D : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m) → Finset (Piles.Triangle.Entropy.Limit.Level k))
+          (t : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))),
+        Finset.Nonempty t → (forall (S : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)),
+          Membership.mem t S → And
+            (LE.le (Nat.cast (Finset.card (D S))) (HMul.hMul δ (HPow.hPow (Nat.cast m) (OfNat.ofNat 2))))
+            (LE.le (SetLike.coe (D S)) (Subtype.val S))) →
+        Exists
+          (fun (u : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))) =>
+          And (Finset.Nonempty u)
+            (And (LE.le u t)
+              (And
+                (LE.le (Real.log (Nat.cast (Finset.card t)))
+                  (HAdd.hAdd (Real.log (Nat.cast (Finset.card u)))
+                    (HMul.hMul ε (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))))
+                (forall (S : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))
+                  (a._@._internal._hyg.0 : Membership.mem u S) (T : Set.Elem (Piles.Triangle.Entropy.Limit.grids k m)),
+                Membership.mem u T → Eq (D S) (D T)))))) Filter.atTop)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.extract :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k} {L ε : Real},
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.ConcentratedGrids H L →
+  Piles.Triangle.Entropy.Limit.HasAtlas H → Piles.Triangle.Entropy.Limit.FewBad H → LT.lt (OfNat.ofNat 0) ε →
+  Exists
+    (fun (δ : Real) =>
+    Exists
+      (fun (ρ : Real) =>
+      Exists
+        (fun (c : Real) =>
+        Exists
+          (fun (e : Real) =>
+          Exists
+            (fun (d : Real) =>
+            And (LT.lt (OfNat.ofNat 0) δ)
+              (And (LT.lt δ ε)
+                (And (LT.lt δ (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)))
+                  (And (Piles.Triangle.Entropy.Limit.StrongWindow k ρ c e d)
+                    (Exists
+                      (fun (s : Finset (Piles.Triangle.Entropy.Limit.Panel k)) =>
+                      And (Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s)
+                        (Exists
+                          (fun (m : Nat) =>
+                          Exists
+                            (fun (t : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))) =>
+                            And (Piles.Triangle.Entropy.Limit.Bank H s ρ e m t)
+                              (LE.le (HMul.hMul (HSub.hSub L ε) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))
+                                (Real.log (Nat.cast (Finset.card t))))))))))))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.near_unique :
+  forall {k D : Nat} {i : Fin k} (p : LT.lt (OfNat.ofNat 0) D) {x y : Piles.Triangle.Entropy.Limit.Rounding.Code k D}
+    {s : Real},
+  Piles.Triangle.Entropy.Limit.Rounding.Near D s i x → Piles.Triangle.Entropy.Limit.Rounding.Near D s i y → Eq (x i)
+    (y i) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.mesh :
+  forall {D C : Nat} {W B : Real},
+  LT.lt (OfNat.ofNat 0) B → LT.lt (OfNat.ofNat 0) D → LT.lt (HMul.hMul (HMul.hMul (OfNat.ofNat 10) W) B)
+      (Nat.cast C) →
+  (forall {s : Real},
+  LE.le (abs s) W → Exists
+    (fun (n : Nat) =>
+    And (Membership.mem (Finset.range (HMul.hMul C D)) n)
+      (LE.le (abs (HSub.hSub (Piles.Triangle.Entropy.Limit.Rounding.time B W D n) s))
+        (HDiv.hDiv (Piles.Triangle.Entropy.Limit.Rounding.gap D) B)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.detects :
+  forall {k D : Nat} {a b : Piles.Triangle.Entropy.Limit.Heights k} {B hb n s t : Real}
+    (u : LE.le (abs (HSub.hSub t s)) (HDiv.hDiv (Piles.Triangle.Entropy.Limit.Rounding.gap D) B)) (i : Fin k)
+    {x : Piles.Triangle.Entropy.Limit.Rounding.Code k D} {z : Int},
+  LT.lt
+      (abs
+        (HSub.hSub (HAdd.hAdd (HAdd.hAdd (a i) (Piles.Triangle.Entropy.Limit.Rounding.phase x i)) (HMul.hMul (b i) s))
+          (Int.cast z))) (Piles.Triangle.Entropy.Limit.Rounding.gap D) →
+  Piles.Triangle.Entropy.Limit.Rounding.Near D (HAdd.hAdd (a i) (HMul.hMul (b i) t)) i x :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.single_size :
+  forall {k D : Nat} (a : Piles.Triangle.Entropy.Limit.Heights k),
+  LT.lt (OfNat.ofNat 0) D → (forall (i : Fin k),
+  LE.le (HMul.hMul (Finset.card (Piles.Triangle.Entropy.Limit.Rounding.singleSet a D i)) D) (HPow.hPow D k)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.pair_size :
+  forall {k D : Nat} (a b : Piles.Triangle.Entropy.Limit.Heights k) (p : LT.lt (OfNat.ofNat 0) D)
+    (v : Prod (Fin k) (Fin k)) (s : Real),
+  LE.le (HMul.hMul (Finset.card (Piles.Triangle.Entropy.Limit.Rounding.pairSet a b D v s)) (HMul.hMul D D))
+    (HPow.hPow D k) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.bad_bound :
+  forall {k D C : Nat} {W B : Real},
+  LT.lt (OfNat.ofNat 0) B → LT.lt (OfNat.ofNat 0) D → LT.lt (HMul.hMul (HMul.hMul (OfNat.ofNat 10) W) B)
+      (Nat.cast C) →
+  (forall (a b : Piles.Triangle.Entropy.Limit.Heights k),
+  LE.le (Norm.norm b) B → LE.le (HMul.hMul (Finset.card (Piles.Triangle.Entropy.Limit.Rounding.bad a b D W)) D)
+    (HMul.hMul (HAdd.hAdd k (HMul.hMul (HMul.hMul k k) C)) (HPow.hPow D k))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Rounding.averaging.{u_1 u_2 u_3} :
+  forall {δ : Real} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} (s : Finset X) (t : Finset Z) (u : Z → Finset Y)
+    (Good : X → Y → Sort 0) {r : Real},
+  Finset.Nonempty s → LE.le (OfNat.ofNat 0) r → LE.le (HMul.hMul (Nat.cast (Finset.card t)) r)
+      (HMul.hMul (Nat.cast (Finset.card s)) δ) →
+  (forall (z : Z) (a._@._internal._hyg.0 : Membership.mem t z) (y : Y),
+    Membership.mem (u z) y → LE.le (Nat.cast (Finset.card (Finset.filter (fun (x : X) => Not (Good x y)) s))) r) →
+  Exists
+    (fun (x : X) =>
+    And (Membership.mem s x)
+      (forall (z : Z),
+      Membership.mem t z → LE.le (HMul.hMul (HSub.hSub (OfNat.ofNat 1) δ) (Nat.cast (Finset.card (u z))))
+        (Nat.cast (Finset.card (Finset.filter (Good x) (u z)))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.phaseChoice (k : Nat) : Piles.Triangle.Entropy.Limit.PhaseChoice k := _
+
+theorem Piles.Triangle.Entropy.Limit.area_zone (k : Nat) :
+  LE.le (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.zone k))
+    (HMul.hMul (OfNat.ofNat 4) (HPow.hPow (Nat.cast k) (OfNat.ofNat 4))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.density_labels.{u_1} :
+  forall {X : Type u_1} [inst._@.LimitDensity.3802375644._hygCtx._hyg.8 : TopologicalSpace X]
+    [inst._@.LimitDensity.3802375644._hygCtx._hyg.11 : SecondCountableTopology X]
+    (A : Set Piles.Triangle.Entropy.Limit.Plane) (f : Piles.Triangle.Entropy.Limit.Plane → X),
+  Filter.Eventually
+    (fun (x : Piles.Triangle.Entropy.Limit.Plane) =>
+    Membership.mem A x → (forall (U : Set X),
+    Membership.mem (nhds (f x)) U → Piles.Triangle.Entropy.Limit.DensityAt (Min.min A (Set.preimage f U)) x))
+    (MeasureTheory.ae MeasureTheory.MeasureSpace.volume) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.area_exhaustion.{u_1} :
+  forall {ι : Type u_1} [inst._@.LimitDensity.2454550932._hygCtx._hyg.8 : Preorder ι]
+    [inst._@.LimitDensity.2454550932._hygCtx._hyg.11 : Filter.IsCountablyGenerated Filter.atTop]
+    {A : ι → Set Piles.Triangle.Entropy.Limit.Plane},
+  Monotone A → Ne (DFunLike.coe MeasureTheory.MeasureSpace.volume (Set.iUnion (fun (h : ι) => A h))) Top.top →
+  Filter.Tendsto (fun (n : ι) => MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (A n)) Filter.atTop
+    (nhds (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Set.iUnion (fun (x : ι) => A x)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.select_panels :
+  forall {k : Nat} {A : Set Piles.Triangle.Entropy.Limit.Plane} {S : Set (Piles.Triangle.Entropy.Limit.Panel k)},
+  (forall (P : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem S P → LT.lt (OfNat.ofNat 0) (Piles.Triangle.Entropy.Limit.Panel.r P)) →
+  (forall (P : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem S P → LE.le
+      (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))
+      (Piles.Triangle.Entropy.Limit.zone k)) →
+  (forall (x : Piles.Triangle.Entropy.Limit.Plane) (a._@._internal._hyg.0 : Membership.mem A x) (ε : Real),
+    LT.lt (OfNat.ofNat 0) ε → Exists
+      (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+      And (Membership.mem S P)
+        (And (LE.le (Piles.Triangle.Entropy.Limit.Panel.r P) ε) (Eq (Piles.Triangle.Entropy.Limit.Panel.q P) x)))) →
+  (forall {a : Real},
+  LT.lt a (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume A) → Exists
+    (fun (s : Finset (Piles.Triangle.Entropy.Limit.Panel k)) =>
+    And (LE.le (SetLike.coe s) S)
+      (And
+        (Set.PairwiseDisjoint (SetLike.coe s)
+          (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+          Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P)))
+        (LT.lt a
+          (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume
+            (Set.iUnion
+              (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+              Set.iUnion
+                (fun (h._@.LimitVitali.33596890._hygCtx._hyg.214 : Membership.mem s P) =>
+                Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P)
+                  (Piles.Triangle.Entropy.Limit.Panel.r P))))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.core_area :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {δ ρ c e : Real} {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)},
+  LT.lt (OfNat.ofNat 0) ρ → LT.lt ρ (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)) → LT.lt
+      (HMul.hMul (HMul.hMul (OfNat.ofNat 4) ρ)
+        (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.zone k)))
+      (HDiv.hDiv δ (OfNat.ofNat 2)) →
+  (forall (P : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → Piles.Triangle.Entropy.Limit.Regular H ρ c e P) →
+  Set.PairwiseDisjoint (SetLike.coe s)
+      (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+      Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P)) →
+  LT.lt
+      (HSub.hSub (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.zone k))
+        (HDiv.hDiv δ (OfNat.ofNat 2)))
+      (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume
+        (Set.iUnion
+          (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+          Set.iUnion
+            (fun (h._@.LimitCoreArea.1062004134._hygCtx._hyg.120 : Membership.mem s P) =>
+            Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))))) →
+  And
+    (LE.le
+      (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume
+        (SDiff.sdiff (Piles.Triangle.Entropy.Limit.zone k)
+          (Set.iUnion
+            (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+            Set.iUnion
+              (fun (h._@.LimitCoreArea.1062004134._hygCtx._hyg.174 : Membership.mem s P) =>
+              Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q P)
+                (HMul.hMul (HSub.hSub (OfNat.ofNat 1) (HMul.hMul (OfNat.ofNat 2) ρ))
+                  (Piles.Triangle.Entropy.Limit.Panel.r P))))))) δ)
+    (LE.le
+      (Finset.sum s
+        (fun (P : Piles.Triangle.Entropy.Limit.Panel k) =>
+        HPow.hPow (Piles.Triangle.Entropy.Limit.Panel.r P) (OfNat.ofNat 2)))
+      (HAdd.hAdd (HPow.hPow (Nat.cast k) (OfNat.ofNat 4)) (OfNat.ofNat 1))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Margin.transfer :
+  forall {k : Nat} {D E : Piles.Triangle.Entropy.Limit.Slope k} {u : Piles.Triangle.Entropy.Limit.Plane} {b : Real},
+  Piles.Triangle.Entropy.Limit.Margin D u (HMul.hMul (OfNat.ofNat 2) b) → LE.le (Norm.norm (HSub.hSub E D)) b →
+  (forall (i : Fin k), Iff (Piles.Triangle.Entropy.Limit.Active E i) (Piles.Triangle.Entropy.Limit.Active D i)) →
+  (forall (i j : Fin k), Iff (Piles.Triangle.Entropy.Limit.Tied E i j) (Piles.Triangle.Entropy.Limit.Tied D i j)) →
+  Piles.Triangle.Entropy.Limit.Margin E u b :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.surrounds.bound :
+  forall {k : Nat} {i j : Fin k} {a d : Piles.Triangle.Entropy.Limit.Heights k} {B : Real},
+  Piles.Triangle.Entropy.Limit.surrounds a d i j B → Ne i j → LE.le (Norm.norm (HSub.hSub a d)) B :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.AffineFit.force :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {P : Piles.Triangle.Entropy.Limit.Panel k} {a b ρ t : Real} {x y : Piles.Triangle.Entropy.Limit.Plane}
+    {i j : Fin k},
+  Piles.Triangle.Entropy.Limit.AffineFit H P a → Piles.Triangle.Entropy.Limit.Shape H →
+  Piles.Triangle.Entropy.Limit.Margin (Piles.Triangle.Entropy.Limit.Panel.g P) (Piles.Triangle.Entropy.Limit.Panel.u P)
+      b →
+  LE.le (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))
+      (Piles.Triangle.Entropy.Limit.zone k) →
+  Membership.mem
+      (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P)
+        (HMul.hMul (HSub.hSub (OfNat.ofNat 1) ρ) (Piles.Triangle.Entropy.Limit.Panel.r P))) x →
+  Membership.mem (Piles.Triangle.Entropy.Limit.zone k) y → LT.lt (OfNat.ofNat 0) t → LE.le t
+      (HMul.hMul ρ (Piles.Triangle.Entropy.Limit.Panel.r P)) →
+  Not (Piles.Triangle.Entropy.Limit.Tied (Piles.Triangle.Entropy.Limit.Panel.g P) i j) → LT.lt
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HMul.hMul a (Piles.Triangle.Entropy.Limit.Panel.r P)))
+        (Piles.Triangle.Entropy.Limit.diffPair H i j x y)) (HMul.hMul t b) →
+  Piles.Triangle.Entropy.Limit.surrounds (H x) (H y) i j
+    (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (Nat.cast k)) (OfNat.ofNat 1)) t) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.inscribed :
+  forall {b ρ : Real} (k : Nat),
+  LT.lt (OfNat.ofNat 0) ρ → LT.lt (OfNat.ofNat 0) b → Exists
+    (fun (c : Real) =>
+    And (LT.lt (OfNat.ofNat 0) c) (And (LT.lt c (OfNat.ofNat 1)) (Piles.Triangle.Entropy.Limit.Inscribed k ρ b c))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Inscribed.regular :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {P : Piles.Triangle.Entropy.Limit.Panel k} {e b c ρ : Real},
+  Piles.Triangle.Entropy.Limit.Inscribed k ρ b c → LT.lt (OfNat.ofNat 0) e → Piles.Triangle.Entropy.Limit.Shape
+      H →
+  Piles.Triangle.Entropy.Limit.Margin (Piles.Triangle.Entropy.Limit.Panel.g P) (Piles.Triangle.Entropy.Limit.Panel.u P)
+      b →
+  Piles.Triangle.Entropy.Limit.Tangent (Piles.Triangle.Entropy.Limit.Panel.g P) →
+  Piles.Triangle.Entropy.Limit.AffineFit H P (Piles.Triangle.Entropy.Limit.precision c e) → LT.lt (OfNat.ofNat 0)
+      (Piles.Triangle.Entropy.Limit.Panel.r P) →
+  LE.le (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))
+      (Piles.Triangle.Entropy.Limit.zone k) →
+  Piles.Triangle.Entropy.Limit.Regular H ρ c e P :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.many_children :
+  forall {q : Piles.Triangle.Entropy.Limit.Plane} {K : Nat} {r δ : Real} (A : Set Piles.Triangle.Entropy.Limit.Plane),
+  LE.le A (Metric.closedBall q r) → LT.lt (OfNat.ofNat 0) r → LT.lt (OfNat.ofNat 0) K → LT.lt
+      (HMul.hMul (HSub.hSub (OfNat.ofNat 1) δ) (HMul.hMul (OfNat.ofNat 4) (HPow.hPow r (OfNat.ofNat 2))))
+      (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume A) →
+  Exists
+    (fun (s : Finset (Prod (Fin K) (Fin K))) =>
+    And
+      (LE.le (HMul.hMul (HSub.hSub (OfNat.ofNat 1) δ) (HPow.hPow (Nat.cast K) (OfNat.ofNat 2)))
+        (Nat.cast (Finset.card s)))
+      (forall (i : Prod (Fin K) (Fin K)),
+      Membership.mem s i → Exists
+        (fun (x : Piles.Triangle.Entropy.Limit.Plane) =>
+        And (Membership.mem A x)
+          (Membership.mem (Metric.ball (Piles.Triangle.Entropy.Limit.childCenter q r i) (HDiv.hDiv r (Nat.cast K)))
+            x)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.eventual_area :
+  forall {A : Set Piles.Triangle.Entropy.Limit.Plane},
+  Ne (DFunLike.coe MeasureTheory.MeasureSpace.volume A) Top.top → (forall {b : Real}
+    (p : LT.lt b (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume A))
+    (R : Nat → Piles.Triangle.Entropy.Limit.Plane → Sort 0),
+  (forall (x : Piles.Triangle.Entropy.Limit.Plane),
+    Membership.mem A x → Filter.Eventually (fun (m : Nat) => R m x) Filter.atTop) →
+  Filter.Eventually
+    (fun (m : Nat) =>
+    LT.lt b
+      (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume
+        (Set.ofPred (fun (x : Piles.Triangle.Entropy.Limit.Plane) => And (Membership.mem A x) (R m x)))))
+    Filter.atTop) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.FitNear.recenter :
+  forall {k : Nat} {x : Piles.Triangle.Entropy.Limit.Plane}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {P : Piles.Triangle.Entropy.Limit.Panel k} {a : Real},
+  Piles.Triangle.Entropy.Limit.FitNear H (Piles.Triangle.Entropy.Limit.Panel.g P) x a
+      (Piles.Triangle.Entropy.Limit.Panel.r P) →
+  LT.lt (OfNat.ofNat 0) a → Membership.mem
+      (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P)) x →
+  Piles.Triangle.Entropy.Limit.AffineFit H P a :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.eligible :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k} {δ : Real},
+  Piles.Triangle.Entropy.Limit.Shape H → LT.lt (OfNat.ofNat 0) δ → Exists
+    (fun (b : Real) =>
+    And (GT.gt b (OfNat.ofNat 0))
+      (LT.lt
+        (HSub.hSub (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.zone k))
+          δ)
+        (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume (Piles.Triangle.Entropy.Limit.eligible H b)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.pattern_density :
+  forall {k : Nat} {b e : Real} (H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k),
+  LT.lt (OfNat.ofNat 0) b → LT.lt (OfNat.ofNat 0) e → Filter.Eventually
+    (fun (x : Piles.Triangle.Entropy.Limit.Plane) =>
+    Membership.mem (Piles.Triangle.Entropy.Limit.eligible H b) x → Piles.Triangle.Entropy.Limit.DensityAt
+      (Piles.Triangle.Entropy.Limit.nearPattern H (fderiv Real H x) b e) x)
+    (MeasureTheory.ae MeasureTheory.MeasureSpace.volume) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.refine_panel :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {P : Piles.Triangle.Entropy.Limit.Panel k} {ρ b c e δ : Real},
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.Inscribed k ρ b c → LT.lt (OfNat.ofNat 0)
+      (Piles.Triangle.Entropy.Limit.Panel.r P) →
+  LE.le (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))
+      (Piles.Triangle.Entropy.Limit.zone k) →
+  Piles.Triangle.Entropy.Limit.Margin (Piles.Triangle.Entropy.Limit.Panel.g P) (Piles.Triangle.Entropy.Limit.Panel.u P)
+      (HMul.hMul (OfNat.ofNat 2) b) →
+  LT.lt
+      (HMul.hMul (HSub.hSub (OfNat.ofNat 1) δ)
+        (HMul.hMul (OfNat.ofNat 4) (HPow.hPow (Piles.Triangle.Entropy.Limit.Panel.r P) (OfNat.ofNat 2))))
+      (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume
+        (Min.min (Piles.Triangle.Entropy.Limit.nearPattern H (Piles.Triangle.Entropy.Limit.Panel.g P) b e)
+          (Metric.closedBall (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P)))) →
+  Piles.Triangle.Entropy.Limit.Refines H δ ρ c e P :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.atlas :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.HasAtlas H :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.compact_packing.{u_1} :
+  forall {δ : Real} {X : Type u_1} (C : Set Piles.Triangle.Entropy.Limit.Plane),
+  IsCompact C → LT.lt (OfNat.ofNat 0) δ → LE.le (MeasureTheory.Measure.real MeasureTheory.MeasureSpace.volume C)
+      δ →
+  Filter.Eventually
+    (fun (m : Nat) =>
+    forall (t : Finset X) (f : X → Piles.Triangle.Entropy.Limit.Plane),
+    (forall (x : X), Membership.mem t x → Membership.mem C (f x)) → (forall (x : X)
+        (a._@._internal._hyg.0 : Membership.mem t x) (y : X),
+      Membership.mem t y → Ne x y → LE.le (HDiv.hDiv (OfNat.ofNat 1) (Nat.cast m)) (Dist.dist (f x) (f y))) →
+    LE.le (Nat.cast (Finset.card t))
+      (HMul.hMul (HMul.hMul (OfNat.ofNat 2) δ) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))) Filter.atTop :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.point_spacing :
+  forall {k m : Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)} (p : LT.lt (OfNat.ofNat 0) m)
+    (v : Piles.Triangle.Entropy.Limit.Compatible S) {x y : Piles.Triangle.Entropy.Limit.Level k},
+  Membership.mem S x → Membership.mem S y → Ne x y → LE.le (HDiv.hDiv (OfNat.ofNat 1) (Nat.cast m))
+    (Dist.dist (Piles.Triangle.Entropy.Limit.place m x) (Piles.Triangle.Entropy.Limit.place m y)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.nat_fibers.{u_1} :
+  forall {X : Type u_1} (s : Finset X) (f g : X → Nat) {r t : Real},
+  LE.le (OfNat.ofNat 0) r → LE.le (OfNat.ofNat 0) t → (forall (x : X) (a._@._internal._hyg.0 : Membership.mem s x)
+      (y : X),
+    Membership.mem s y → LE.le (HSub.hSub (Nat.cast (f x)) (Nat.cast (f y))) r) →
+  (forall (x : X) (a._@._internal._hyg.0 : Membership.mem s x) (y : X),
+    Membership.mem s y → Eq (f x) (f y) → LE.le (HSub.hSub (Nat.cast (g x)) (Nat.cast (g y))) t) →
+  (forall (x : X),
+    Membership.mem s x → (forall (y : X),
+    Membership.mem s y → Eq (f x) (f y) → Eq (g x) (g y) → Eq x y)) →
+  LE.le (Nat.cast (Finset.card s)) (HMul.hMul (HAdd.hAdd r (OfNat.ofNat 1)) (HAdd.hAdd t (OfNat.ofNat 1))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Regular.tied_count :
+  forall {k m : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {S : Set (Piles.Triangle.Entropy.Limit.Level k)} {P : Piles.Triangle.Entropy.Limit.Panel k} {ρ c e : Real}
+    {i j : Fin k},
+  Piles.Triangle.Entropy.Limit.Regular H ρ c e P → LT.lt (OfNat.ofNat 0) ρ → LT.lt (OfNat.ofNat 0) c → LT.lt
+      (OfNat.ofNat 0) e →
+  LE.le e (OfNat.ofNat 1) → LE.le (OfNat.ofNat 1)
+      (HMul.hMul (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P)) (Nat.cast m)) →
+  LT.lt (OfNat.ofNat 0) m → Piles.Triangle.Entropy.Limit.Accurate H m S
+      (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P)) →
+  Piles.Triangle.Entropy.Limit.Compatible S → Piles.Triangle.Entropy.Limit.Tied
+      (Piles.Triangle.Entropy.Limit.Panel.g P) i j →
+  Ne i j → (forall (u : Finset (Piles.Triangle.Entropy.Limit.Level k)),
+  (forall (x : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem u x → And (Piles.Triangle.Entropy.Limit.Square S i j x)
+      (Membership.mem (Piles.Triangle.Entropy.Limit.Panel.core P ρ) (Piles.Triangle.Entropy.Limit.place m x))) →
+  LE.le (Nat.cast (Finset.card u))
+    (HMul.hMul
+      (HMul.hMul (HMul.hMul (Piles.Triangle.Entropy.Limit.pairFactor k) e)
+        (HPow.hPow (Piles.Triangle.Entropy.Limit.Panel.r P) (OfNat.ofNat 2)))
+      (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.count_bases :
+  forall {k m : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {S : Set (Piles.Triangle.Entropy.Limit.Level k)} {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)}
+    {ρ c e δ : Real} {i j : Fin k},
+  Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s → LT.lt (OfNat.ofNat 0) e → LE.le e (OfNat.ofNat 1) → LT.lt
+      (OfNat.ofNat 0) ρ →
+  LT.lt (OfNat.ofNat 0) c → LT.lt (OfNat.ofNat 0) m → Piles.Triangle.Entropy.Limit.Packed s ρ δ m → (forall (P :
+        Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → LE.le (OfNat.ofNat 1)
+      (HMul.hMul (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P)) (Nat.cast m))) →
+  Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S → (forall (P : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → Piles.Triangle.Entropy.Limit.Accurate H m S
+      (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P))) →
+  (forall (t : Finset (Piles.Triangle.Entropy.Limit.Level k)),
+  (forall (x : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem t x → And (Ne i j)
+      (And (Piles.Triangle.Entropy.Limit.Square S i j x)
+        (Not (Piles.Triangle.Entropy.Limit.GoodPair s ρ m i j x)))) →
+  LE.le (Nat.cast (Finset.card t))
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.rateLoss k δ e) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.keep_bad :
+  forall {k m : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {S : Set (Piles.Triangle.Entropy.Limit.Level k)} {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)}
+    {ρ c e δ : Real},
+  Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s → LT.lt (OfNat.ofNat 0) e → LE.le e (OfNat.ofNat 1) → LT.lt
+      (OfNat.ofNat 0) ρ →
+  LT.lt (OfNat.ofNat 0) c → LT.lt (OfNat.ofNat 0) m → Piles.Triangle.Entropy.Limit.Packed s ρ δ m → (forall (P :
+        Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → LE.le (OfNat.ofNat 1)
+      (HMul.hMul (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P)) (Nat.cast m))) →
+  Membership.mem (Piles.Triangle.Entropy.Limit.grids k m) S → (forall (P : Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → Piles.Triangle.Entropy.Limit.Accurate H m S
+      (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P))) →
+  Exists
+    (fun (D : Finset (Piles.Triangle.Entropy.Limit.Level k)) =>
+    And
+      (LE.le (Nat.cast (Finset.card D))
+        (HMul.hMul
+          (HMul.hMul (HPow.hPow (Nat.cast k) (OfNat.ofNat 2))
+            (HMul.hMul (OfNat.ofNat 4) (Piles.Triangle.Entropy.Limit.rateLoss k δ e)))
+          (HPow.hPow (Nat.cast m) (OfNat.ofNat 2))))
+      (Piles.Triangle.Entropy.Limit.Recorded s ρ m S (SetLike.coe D))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.few_bad :
+  forall {k : Nat} (H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k),
+  Piles.Triangle.Entropy.Limit.FewBad H :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Shape.fewBad :
+  forall {k : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k},
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.FewBad H :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.gridRate_upper (k m : Nat) (h : LT.lt (OfNat.ofNat 0) m) :
+  LE.le (Piles.Triangle.Entropy.Limit.gridRate k m)
+    (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HPow.hPow (Nat.cast k) (OfNat.ofNat 2))) (Nat.cast k))
+      (Real.log (OfNat.ofNat 3))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.grid_surface (k : Nat) :
+  Exists
+    (fun (H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k) =>
+    And (Piles.Triangle.Entropy.Limit.Shape H)
+      (Piles.Triangle.Entropy.Limit.ConcentratedGrids H (Piles.Triangle.Entropy.Limit.gridConstant k))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.grid_limit_of :
+  forall {k : Nat},
+  Piles.Triangle.Entropy.Limit.Replication k → Filter.Tendsto (Piles.Triangle.Entropy.Limit.gridRate k) Filter.atTop
+    (nhds (Piles.Triangle.Entropy.Limit.gridConstant k)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.fixed_limit_of :
+  forall {k : Nat},
+  Piles.Triangle.Entropy.Limit.Replication k → Filter.Tendsto
+    (fun (m : Nat) =>
+    HDiv.hDiv
+      (Real.log
+        (Nat.cast
+          (Piles.Triangle.Entropy.Limit.ways (Piles.Triangle.Entropy.Limit.grouped k m)
+            (List.reverse (Piles.Triangle.Entropy.Limit.grouped k m))))) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))
+    Filter.atTop (nhds (Piles.Triangle.Entropy.Limit.gridConstant k)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.NearRead.sep :
+  forall {k N : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {X Y : Piles.Triangle.Entropy.Limit.Level k} {ρ c e d z : Real}
+    {a b : Piles.Triangle.Entropy.Limit.Plane} {z' : Real},
+  Piles.Triangle.Entropy.Limit.NearRead H N θ P ρ d X a → Piles.Triangle.Entropy.Limit.NearRead H N θ Q ρ d Y
+      b →
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.Offset θ → LT.lt (OfNat.ofNat 0) N →
+  Piles.Triangle.Entropy.Limit.Window k ρ c e d → Piles.Triangle.Entropy.Limit.Regular H ρ c z P →
+  Piles.Triangle.Entropy.Limit.Regular H ρ c z' Q → LE.le z d → LE.le z' d → LE.le (OfNat.ofNat 1)
+      (HMul.hMul (HMul.hMul d (Piles.Triangle.Entropy.Limit.Panel.r P)) (Nat.cast N)) →
+  LE.le (OfNat.ofNat 1) (HMul.hMul (HMul.hMul d (Piles.Triangle.Entropy.Limit.Panel.r Q)) (Nat.cast N)) → Disjoint
+      (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))
+      (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q Q) (Piles.Triangle.Entropy.Limit.Panel.r Q)) →
+  Piles.Triangle.Entropy.Limit.Sep X Y :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Coupling.step_bound :
+  forall {k m N K : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {x : Piles.Triangle.Entropy.Limit.Level k} {ρ c e d z ξ W : Real},
+  Piles.Triangle.Entropy.Limit.Coupling H ρ c e d P Q m N K W ξ z θ → Piles.Triangle.Entropy.Limit.Template H ρ e
+      P m x →
+  (forall (i : Fin k),
+  LE.le
+    (abs
+      (HSub.hSub
+        (HAdd.hAdd (HMul.hMul (Nat.cast m) (H (Piles.Triangle.Entropy.Limit.Panel.q P) i))
+          (HMul.hMul (Nat.cast m)
+            (DFunLike.coe (Piles.Triangle.Entropy.Limit.Panel.g Q) (Piles.Triangle.Entropy.Limit.ray P m x) i)))
+        (Nat.cast (x i))))
+    (HMul.hMul (OfNat.ofNat 3) (HMul.hMul (HMul.hMul e (Piles.Triangle.Entropy.Limit.Panel.r P)) (Nat.cast m)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Interpolation.signed_ramp :
+  forall {k : Nat} {d : Real} {f b : Fin k → Real} {s : Finset (Fin k)} {n : Int},
+  LT.lt (OfNat.ofNat 0) d → LT.lt d (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)) → (forall (i : Fin k)
+      (a._@._internal._hyg.0 : Membership.mem s i) (j : Fin k),
+    Membership.mem s j → Ne i j → (forall (z w : Int),
+    Or (LE.le d (abs (HSub.hSub (f i) (Int.cast z)))) (LE.le d (abs (HSub.hSub (f j) (Int.cast w)))))) →
+  Eq
+      (Finset.sum s
+        (fun (i : Fin k) =>
+        HMul.hMul (Piles.Triangle.Entropy.Limit.Interpolation.dir (b i))
+          (Piles.Triangle.Entropy.Limit.Interpolation.ramp d (f i)))) (Int.cast n) →
+  And
+    (Eq
+      (Finset.sum s
+        (fun (i : Fin k) =>
+        HMul.hMul (Piles.Triangle.Entropy.Limit.Interpolation.dir (b i)) (Int.cast (Int.floor (f i))))) (Int.cast n))
+    (forall (i : Fin k),
+    Membership.mem s i → (forall (z : Int),
+    LE.le (HDiv.hDiv d (OfNat.ofNat 2)) (abs (HSub.hSub (f i) (Int.cast z))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.roll :
+  forall {k : Nat} (v : Fin k → Real) (b : Fin k → Real) (s : Finset (Fin k)) (A d c : Real) (n : Int),
+  Finset.Nonempty s → LT.lt (OfNat.ofNat 0) A → LT.lt (OfNat.ofNat 0) d → LT.lt d
+      (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)) →
+  LT.lt (OfNat.ofNat 0) c → (forall (i : Fin k), Membership.mem s i → LE.le c (abs (b i))) → (forall (i : Fin k)
+      (a._@._internal._hyg.0 : Membership.mem s i) (j : Fin k),
+    Membership.mem s j → Ne i j → (forall (t : Real) (a._@._internal._hyg.0 : LE.le (abs t) A) (z w : Int),
+    Or (LE.le d (abs (HSub.hSub (HAdd.hAdd (v i) (HMul.hMul (b i) t)) (Int.cast z))))
+      (LE.le d (abs (HSub.hSub (HAdd.hAdd (v j) (HMul.hMul (b j) t)) (Int.cast w)))))) →
+  LE.le
+      (HAdd.hAdd
+        (abs
+          (HSub.hSub
+            (Finset.sum s
+              (fun (i : Fin k) =>
+              HMul.hMul (ite (LT.lt (OfNat.ofNat 0) (b i)) (OfNat.ofNat 1) (Neg.neg (OfNat.ofNat 1))) (v i)))
+            (Int.cast n))) (HMul.hMul (OfNat.ofNat 2) (Nat.cast k))) (HMul.hMul A c) →
+  Exists
+    (fun (t : Real) =>
+    And (LE.le (abs t) A)
+      (And
+        (Eq
+          (Finset.sum s
+            (fun (i : Fin k) =>
+            HMul.hMul (ite (LT.lt (OfNat.ofNat 0) (b i)) (OfNat.ofNat 1) (Neg.neg (OfNat.ofNat 1)))
+              (Int.cast (Int.floor (HAdd.hAdd (v i) (HMul.hMul (b i) t)))))) (Int.cast n))
+        (forall (i : Fin k),
+        Membership.mem s i → (forall (z : Int),
+        LE.le (HDiv.hDiv d (OfNat.ofNat 2)) (abs (HSub.hSub (HAdd.hAdd (v i) (HMul.hMul (b i) t)) (Int.cast z))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Coupling.jump_time :
+  forall {k m N K : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {i : Fin k} {x : Piles.Triangle.Entropy.Limit.Level k}
+    {ρ c e d z ξ W : Real},
+  Piles.Triangle.Entropy.Limit.Coupling H ρ c e d P Q m N K W ξ z θ → Piles.Triangle.Entropy.Limit.Template H ρ e
+      P m x →
+  Piles.Triangle.Entropy.Limit.Active (Piles.Triangle.Entropy.Limit.Panel.g Q) i → Exists
+    (fun (u : Real) =>
+    And (LE.le (abs u) (HMul.hMul (HMul.hMul d (Piles.Triangle.Entropy.Limit.Panel.r Q)) (Nat.cast N)))
+      (And
+        (Eq
+          (Finset.sum (Piles.Triangle.Entropy.Limit.clan (Piles.Triangle.Entropy.Limit.Panel.g Q) i)
+            (fun (j : Fin k) =>
+            HMul.hMul (Piles.Triangle.Entropy.Limit.Panel.sign Q j)
+              (Int.cast
+                (Int.floor
+                  (HAdd.hAdd (Piles.Triangle.Entropy.Limit.affineLevels H P Q m N θ x j)
+                    (HMul.hMul (Piles.Triangle.Entropy.Limit.Panel.β Q j) u))))))
+          (Int.cast (Piles.Triangle.Entropy.Limit.demand H P Q m N θ x i)))
+        (forall (j : Fin k),
+        Membership.mem (Piles.Triangle.Entropy.Limit.clan (Piles.Triangle.Entropy.Limit.Panel.g Q) i) j → (forall (y :
+            Int),
+        LE.le (HDiv.hDiv ξ (OfNat.ofNat 2))
+          (abs
+            (HSub.hSub
+              (HAdd.hAdd (Piles.Triangle.Entropy.Limit.affineLevels H P Q m N θ x j)
+                (HMul.hMul (Piles.Triangle.Entropy.Limit.Panel.β Q j) u)) (Int.cast y))))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Coupling.jump_eq :
+  forall {k m N K : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {i : Fin k} {x : Piles.Triangle.Entropy.Limit.Level k}
+    {ρ c e d z ξ W : Real} (r : Piles.Triangle.Entropy.Limit.Coupling H ρ c e d P Q m N K W ξ z θ)
+    (h : Piles.Triangle.Entropy.Limit.Template H ρ e P m x) {t : Real},
+  LE.le (abs t) (HMul.hMul (HMul.hMul d (Piles.Triangle.Entropy.Limit.Panel.r Q)) (Nat.cast N)) → (forall (y : Int),
+    LE.le (HDiv.hDiv ξ (OfNat.ofNat 2))
+      (abs
+        (HSub.hSub
+          (HAdd.hAdd (Piles.Triangle.Entropy.Limit.affineLevels H P Q m N θ x i)
+            (HMul.hMul (Piles.Triangle.Entropy.Limit.Panel.β Q i) t)) (Int.cast y)))) →
+  Eq (Nat.cast (Piles.Triangle.Entropy.Limit.quant N H θ (Piles.Triangle.Entropy.Limit.jump P Q m N x t) i))
+    (Int.floor
+      (HAdd.hAdd (Piles.Triangle.Entropy.Limit.affineLevels H P Q m N θ x i)
+        (HMul.hMul (Piles.Triangle.Entropy.Limit.Panel.β Q i) t))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Installed.compatible :
+  forall {k m N : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {ρ c e d : Real} {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Piles.Triangle.Entropy.Limit.Installed H θ ρ c e d m N P Q → Piles.Triangle.Entropy.Limit.Compatible S →
+  Piles.Triangle.Entropy.Limit.Compatible (Piles.Triangle.Entropy.Limit.copySet H θ ρ e d m N P Q S) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Installed.detect :
+  forall {k m N : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {ρ c e d : Real} {S T : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  Piles.Triangle.Entropy.Limit.Installed H θ ρ c e d m N P Q → Piles.Triangle.Entropy.Limit.Witness H ρ e m S T
+      P →
+  Exists
+    (fun (X : Piles.Triangle.Entropy.Limit.Level k) =>
+    And (Membership.mem (Piles.Triangle.Entropy.Limit.copySet H θ ρ e d m N P Q S) X)
+      (Exists
+        (fun (Y : Piles.Triangle.Entropy.Limit.Level k) =>
+        And (Membership.mem (Piles.Triangle.Entropy.Limit.copySet H θ ρ e d m N P Q T) Y)
+          (Not (Piles.Triangle.Entropy.Limit.Sep X Y))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Installed.separate :
+  forall {k m N : Nat} {P Q : Piles.Triangle.Entropy.Limit.Panel k}
+    {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {X Y : Piles.Triangle.Entropy.Limit.Level k} {ρ c e d : Real}
+    {S T : Set (Piles.Triangle.Entropy.Limit.Level k)} {R U : Piles.Triangle.Entropy.Limit.Panel k},
+  Piles.Triangle.Entropy.Limit.Installed H θ ρ c e d m N P Q → Piles.Triangle.Entropy.Limit.Installed H θ ρ c e d
+      m N R U →
+  Disjoint (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q Q) (Piles.Triangle.Entropy.Limit.Panel.r Q))
+      (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q U) (Piles.Triangle.Entropy.Limit.Panel.r U)) →
+  Membership.mem (Piles.Triangle.Entropy.Limit.copySet H θ ρ e d m N P Q S) X → Membership.mem
+      (Piles.Triangle.Entropy.Limit.copySet H θ ρ e d m N R U T) Y →
+  Piles.Triangle.Entropy.Limit.Sep X Y :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.assembly :
+  forall {k m N J : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {θ : Piles.Triangle.Entropy.Limit.Heights k} {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)}
+    {t : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))} {ρ c e d δ : Real},
+  Piles.Triangle.Entropy.Limit.Bank H s ρ e m t → Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s → (forall (P :
+        Piles.Triangle.Entropy.Limit.Panel k),
+    Membership.mem s P → Exists
+      (fun (U : Finset (Piles.Triangle.Entropy.Limit.Panel k)) =>
+      And (LE.le J (Finset.card U))
+        (And
+          (forall (Q : Piles.Triangle.Entropy.Limit.Panel k),
+          Membership.mem U Q → And (Piles.Triangle.Entropy.Limit.Installed H θ ρ c e d m N P Q)
+            (LE.le (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q Q) (Piles.Triangle.Entropy.Limit.Panel.r Q))
+              (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q P) (Piles.Triangle.Entropy.Limit.Panel.r P))))
+          (forall (Q : Piles.Triangle.Entropy.Limit.Panel k) (a._@._internal._hyg.0 : Membership.mem U Q)
+            (R : Piles.Triangle.Entropy.Limit.Panel k),
+          Membership.mem U R → Ne Q R → Disjoint
+            (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q Q) (Piles.Triangle.Entropy.Limit.Panel.r Q))
+            (Metric.ball (Piles.Triangle.Entropy.Limit.Panel.q R) (Piles.Triangle.Entropy.Limit.Panel.r R)))))) →
+  LE.le (HPow.hPow (Finset.card t) J) (Nat.card (Set.Elem (Piles.Triangle.Entropy.Limit.grids k N))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.proliferate :
+  forall {k m : Nat} {H : Piles.Triangle.Entropy.Limit.Plane → Piles.Triangle.Entropy.Limit.Heights k}
+    {s : Finset (Piles.Triangle.Entropy.Limit.Panel k)} {t : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.grids k m))}
+    {ρ c e d δ : Real},
+  Piles.Triangle.Entropy.Limit.Shape H → Piles.Triangle.Entropy.Limit.PhaseChoice k → LT.lt (OfNat.ofNat 0) δ →
+  LT.lt δ (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 4)) → Piles.Triangle.Entropy.Limit.StrongWindow k ρ c e d →
+  Piles.Triangle.Entropy.Limit.Atlas H δ ρ c e s → Piles.Triangle.Entropy.Limit.Bank H s ρ e m t →
+  Filter.Eventually
+    (fun (N : Nat) =>
+    Exists
+      (fun (J : Nat) =>
+      And
+        (LE.le
+          (HMul.hMul (HSub.hSub (OfNat.ofNat 1) (HMul.hMul (OfNat.ofNat 3) δ))
+            (HPow.hPow (HDiv.hDiv (Nat.cast N) (Nat.cast m)) (OfNat.ofNat 2))) (Nat.cast J))
+        (LE.le (HPow.hPow (Finset.card t) J) (Nat.card (Set.Elem (Piles.Triangle.Entropy.Limit.grids k N))))))
+    Filter.atTop :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.grid_limit (k : Nat) :
+  Filter.Tendsto (Piles.Triangle.Entropy.Limit.gridRate k) Filter.atTop
+    (nhds (Piles.Triangle.Entropy.Limit.gridConstant k)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.fixed_limit (k : Nat) :
+  Filter.Tendsto
+    (fun (m : Nat) =>
+    HDiv.hDiv
+      (Real.log
+        (Nat.cast
+          (Piles.Triangle.Entropy.Limit.ways (Piles.Triangle.Entropy.Limit.grouped k m)
+            (List.reverse (Piles.Triangle.Entropy.Limit.grouped k m))))) (HPow.hPow (Nat.cast m) (OfNat.ofNat 2)))
+    Filter.atTop (nhds (Piles.Triangle.Entropy.Limit.gridConstant k)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.erase :
+  forall {A B C D : List Nat},
+  Eq (List.length A) (List.length C) → (forall (w : List Nat),
+    Piles.Triangle.Pure.Flow w A B → Exists
+      (fun (v : List Nat) => And (Piles.Triangle.Pure.Flow v C D) (List.Sublist v w))) →
+  (forall (b : Nat),
+  LE.le (HMul.hMul (Piles.Triangle.Entropy.Limit.ways A B) (HPow.hPow b (Piles.Triangle.Entropy.Limit.size C D)))
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways C D)
+      (HPow.hPow (HAdd.hAdd b (OfNat.ofNat 3)) (Piles.Triangle.Entropy.Limit.size A B)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Color.common_end :
+  forall {g : Nat → Nat} {A B R w : List Nat},
+  Piles.Triangle.Entropy.Limit.Color.Ordered g R → Eq (List.map g R) A → Piles.Triangle.Pure.Flow w A B → Exists
+    (fun (C : List Nat) =>
+    And (List.Perm R C) (forall (v : List Nat), Piles.Triangle.Pure.Flow v A B → Piles.Triangle.Pure.Flow v R C)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.size_bounds :
+  forall {A : List Nat}
+    (h :
+      List.Pairwise
+        (fun (x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+            x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12 :
+            Nat) =>
+        LE.le x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+          x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12) A) {d : Nat},
+  (forall (x : Nat), Membership.mem A x → LE.le (List.count x A) d) → And
+    (LE.le (Piles.Triangle.Entropy.Limit.size A (List.reverse A)) (HPow.hPow (List.length A) (OfNat.ofNat 2)))
+    (LE.le (HAdd.hAdd (HPow.hPow (List.length A) (OfNat.ofNat 2)) (List.length A))
+      (HAdd.hAdd (Piles.Triangle.Entropy.Limit.size A (List.reverse A)) (HMul.hMul (List.length A) d))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.full_mono : Monotone Piles.Triangle.Entropy.Limit.fullCount := _
+
+theorem Piles.Triangle.Entropy.Limit.grouped_bounds (k m b : Nat) :
+  And (LT.lt (OfNat.ofNat 0) (Piles.Triangle.Entropy.Limit.tileCount (Piles.Triangle.Entropy.Limit.grouped k m)))
+    (And
+      (LE.le (Piles.Triangle.Entropy.Limit.tileCount (Piles.Triangle.Entropy.Limit.grouped k m))
+        (Piles.Triangle.Entropy.Limit.fullCount (HMul.hMul k m)))
+      (LE.le
+        (HMul.hMul (Piles.Triangle.Entropy.Limit.fullCount (HMul.hMul k m))
+          (HPow.hPow b
+            (Piles.Triangle.Entropy.Limit.size (Piles.Triangle.Entropy.Limit.grouped k m)
+              (List.reverse (Piles.Triangle.Entropy.Limit.grouped k m)))))
+        (HMul.hMul (Piles.Triangle.Entropy.Limit.tileCount (Piles.Triangle.Entropy.Limit.grouped k m))
+          (HPow.hPow (HAdd.hAdd b (OfNat.ofNat 3)) (HPow.hPow (HMul.hMul k m) (OfNat.ofNat 2)))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.fullRate_le :
+  forall {b d : Nat} {A : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+          x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12 :
+          Nat) =>
+      LE.le x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+        x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12) A →
+  LT.lt (OfNat.ofNat 0) b → LT.lt (OfNat.ofNat 0) (List.length A) → (forall (x : Nat),
+    Membership.mem A x → LE.le (List.count x A) d) →
+  LE.le (Piles.Triangle.Entropy.Limit.fullRate (List.length A))
+    (HAdd.hAdd (Piles.Triangle.Entropy.Limit.tileRate A)
+      (HAdd.hAdd (HDiv.hDiv (OfNat.ofNat 3) (Nat.cast b))
+        (HMul.hMul (HDiv.hDiv (Nat.cast d) (Nat.cast (List.length A))) (Real.log (Nat.cast b))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.tileRate_le :
+  forall {A : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+          x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12 :
+          Nat) =>
+      LE.le x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+        x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12) A →
+  LE.le (Piles.Triangle.Entropy.Limit.tileRate A) (Piles.Triangle.Entropy.Limit.fullRate (List.length A)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.at_multiple :
+  forall {k m b : Nat},
+  LT.lt (OfNat.ofNat 0) k → LT.lt (OfNat.ofNat 0) m → LT.lt (OfNat.ofNat 0) b → And
+    (LE.le (Piles.Triangle.Entropy.Limit.tileRate (Piles.Triangle.Entropy.Limit.grouped k m))
+      (Piles.Triangle.Entropy.Limit.fullRate (HMul.hMul k m)))
+    (LE.le (Piles.Triangle.Entropy.Limit.fullRate (HMul.hMul k m))
+      (HAdd.hAdd (Piles.Triangle.Entropy.Limit.tileRate (Piles.Triangle.Entropy.Limit.grouped k m))
+        (HAdd.hAdd (HDiv.hDiv (OfNat.ofNat 3) (Nat.cast b)) (HDiv.hDiv (Real.log (Nat.cast b)) (Nat.cast k))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.ratio_high :
+  forall {k : Nat},
+  LT.lt (OfNat.ofNat 0) k → Filter.Tendsto
+    (fun (n : Nat) =>
+    HPow.hPow (HDiv.hDiv (Nat.cast (HMul.hMul k (HAdd.hAdd (HDiv.hDiv n k) (OfNat.ofNat 1)))) (Nat.cast n))
+      (OfNat.ofNat 2)) Filter.atTop (nhds (OfNat.ofNat 1)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.gamma_upper :
+  forall {k b : Nat},
+  LT.lt (OfNat.ofNat 0) k → LT.lt (OfNat.ofNat 0) b → LE.le Piles.Triangle.Entropy.Limit.gamma
+    (HAdd.hAdd (Piles.Triangle.Entropy.Limit.directionRate k)
+      (HAdd.hAdd (HDiv.hDiv (OfNat.ofNat 3) (Nat.cast b)) (HDiv.hDiv (Real.log (Nat.cast b)) (Nat.cast k)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.gamma_lower :
+  forall {k : Nat},
+  LT.lt (OfNat.ofNat 0) k → LE.le (Piles.Triangle.Entropy.Limit.directionRate k) Piles.Triangle.Entropy.Limit.gamma :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.direction_limit :
+  Filter.Tendsto Piles.Triangle.Entropy.Limit.directionRate Filter.atTop (nhds Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.full_limit :
+  Filter.Tendsto Piles.Triangle.Entropy.Limit.fullRate Filter.atTop (nhds Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.entropy_unique :
+  forall {s : Real},
+  Iff
+    (Filter.Tendsto
+      (fun (n : Nat) =>
+      HDiv.hDiv (Real.log (Nat.cast (Piles.Triangle.Entropy.Limit.fullCount n)))
+        (HPow.hPow (Nat.cast n) (OfNat.ofNat 2))) Filter.atTop (nhds s)) (Eq s Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.boundary_limit.{u_1} :
+  forall {ι : Type u_1} {l : Filter ι} {A : ι → List Nat} {d : ι → Nat},
+  Piles.Triangle.Entropy.Limit.ThinBoundary A d l → Filter.Tendsto
+    (fun (i : ι) => Piles.Triangle.Entropy.Limit.tileRate (A i)) l (nhds Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.crossing_limit.{u_1} :
+  forall {ι : Type u_1} {l : Filter ι} {A : ι → List Nat} {d : ι → Nat},
+  Piles.Triangle.Entropy.Limit.ThinBoundary A d l → Filter.Tendsto
+    (fun (i : ι) =>
+    HDiv.hDiv (Nat.cast (Piles.Wiring.Reduction.inv (List.reverse (A i))))
+      (HPow.hPow (Nat.cast (List.length (A i))) (OfNat.ofNat 2))) l
+    (nhds (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.boundary_per_crossing.{u_1} :
+  forall {ι : Type u_1} {l : Filter ι} {A : ι → List Nat} {d : ι → Nat},
+  Piles.Triangle.Entropy.Limit.ThinBoundary A d l → Filter.Tendsto
+    (fun (i : ι) =>
+    HDiv.hDiv (Real.log (Nat.cast (Piles.Triangle.Entropy.Limit.tileCount (A i))))
+      (Nat.cast (Piles.Wiring.Reduction.inv (List.reverse (A i))))) l
+    (nhds (HMul.hMul (OfNat.ofNat 2) Piles.Triangle.Entropy.Limit.gamma)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.every_multiplicity.{u_1} :
+  forall {ι : Type u_1} {l : Filter ι} {k m : ι → Nat},
+  Filter.Tendsto k l Filter.atTop → Filter.Eventually (fun (i : ι) => LT.lt (OfNat.ofNat 0) (m i)) l →
+  Filter.Tendsto
+    (fun (i : ι) =>
+    HDiv.hDiv
+      (Real.log (Nat.cast (Piles.Triangle.Entropy.Limit.tileCount (Piles.Triangle.Entropy.Limit.grouped (k i) (m i)))))
+      (Nat.cast (Piles.Wiring.Reduction.inv (List.reverse (Piles.Triangle.Entropy.Limit.grouped (k i) (m i)))))) l
+    (nhds (HMul.hMul (OfNat.ofNat 2) Piles.Triangle.Entropy.Limit.gamma)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.grid_entropy :
+  Filter.Tendsto
+    (fun (n : Nat) =>
+    HDiv.hDiv (Real.log (Nat.cast (Nat.card (Set.Elem (Piles.Triangle.Entropy.Limit.grids n (OfNat.ofNat 1))))))
+      (HPow.hPow (Nat.cast n) (OfNat.ofNat 2))) Filter.atTop (nhds Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.full_per_crossing :
+  Filter.Tendsto
+    (fun (n : Nat) =>
+    HDiv.hDiv (Real.log (Nat.cast (Piles.Triangle.Entropy.Limit.fullCount n)))
+      (HDiv.hDiv (HMul.hMul (Nat.cast n) (HSub.hSub (Nat.cast n) (OfNat.ofNat 1))) (OfNat.ofNat 2))) Filter.atTop
+    (nhds (HMul.hMul (OfNat.ofNat 2) Piles.Triangle.Entropy.Limit.gamma)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.full_eq_quotient (n : Nat) :
+  Eq (Piles.Triangle.Entropy.Limit.fullCount n) (Nat.card (Piles.Triangle.Entropy.Limit.CommutationClasses n)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.quotient_finite (n : Nat) :
+  Finite (Piles.Triangle.Entropy.Limit.CommutationClasses n) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.commutation_limit :
+  Filter.Tendsto
+    (fun (n : Nat) =>
+    HDiv.hDiv (Real.log (Nat.cast (Nat.card (Piles.Triangle.Entropy.Limit.CommutationClasses n))))
+      (HPow.hPow (Nat.cast n) (OfNat.ofNat 2))) Filter.atTop (nhds Piles.Triangle.Entropy.Limit.gamma) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.full_limit_bits :
+  Filter.Tendsto
+    (fun (n : Nat) =>
+    HDiv.hDiv (Real.logb (OfNat.ofNat 2) (Nat.cast (Piles.Triangle.Entropy.Limit.fullCount n)))
+      (HPow.hPow (Nat.cast n) (OfNat.ofNat 2))) Filter.atTop (nhds Piles.Triangle.Entropy.Limit.bitsPerSquare) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.reach_before :
+  forall {k : Nat} {A B : List Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  List.Perm A B → Piles.Triangle.Entropy.Limit.Dominates A B → Piles.Triangle.Entropy.Limit.Valid k B → LE.le S
+      (Piles.Triangle.Entropy.Limit.board (Piles.Triangle.Entropy.Limit.counts k A)) →
+  Piles.Triangle.Entropy.Limit.Compatible S → (forall (t : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem S t → Piles.Triangle.Entropy.Limit.Admits A t) →
+  (forall (t : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem S t → Piles.Triangle.Entropy.Limit.Earlier B t) →
+  Exists
+    (fun (w : List Nat) => And (Piles.Triangle.Pure.Flow w A B) (LE.le S (Piles.Triangle.Entropy.Limit.trace k A w))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.reach_front :
+  forall {k m : Nat} {B : List Nat} {S : Set (Piles.Triangle.Entropy.Limit.Level k)},
+  List.Perm (List.range k) B → LE.le S
+      (Piles.Triangle.Entropy.Limit.board (fun (x._@.GridTrace.441261700._hygCtx._hyg.63 : Fin k) => m)) →
+  Piles.Triangle.Entropy.Limit.Compatible S → (forall (x : Piles.Triangle.Entropy.Limit.Level k),
+    Membership.mem S x → Piles.Triangle.Entropy.Limit.Front B m x) →
+  Exists
+    (fun (w : List Nat) =>
+    And
+      (Piles.Triangle.Pure.Flow w (Piles.Triangle.Entropy.Limit.grouped k m) (Piles.Triangle.Entropy.Limit.blocks B m))
+      (LE.le S (Piles.Triangle.Entropy.Limit.trace k (Piles.Triangle.Entropy.Limit.grouped k m) w))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.row_reorder :
+  forall {A B w v : List Nat},
+  Piles.Triangle.Pure.Flow w A B → List.Nodup A → Piles.Triangle.Reorder w v → (forall (x : Nat),
+  Eq (Piles.Triangle.Entropy.Limit.Pattern.row A w x) (Piles.Triangle.Entropy.Limit.Pattern.row A v x)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.reorder_of_dirs :
+  forall {A B w v : List Nat},
+  List.Nodup A → Piles.Triangle.Pure.Flow w A B → Piles.Triangle.Pure.Flow v A B → (forall (x : Nat),
+    Membership.mem A x → Eq (Piles.Triangle.Entropy.Limit.Pattern.dirs A w x)
+      (Piles.Triangle.Entropy.Limit.Pattern.dirs A v x)) →
+  Piles.Triangle.Reorder w v :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.script_card :
+  forall {A : List Nat},
+  List.Nodup A → (forall (B : List Nat),
+  Eq (Piles.Triangle.Entropy.Limit.ways A B)
+    (Nat.card (Set.Elem (Piles.Triangle.Entropy.Limit.Pattern.scripts A B)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.pattern_inclusion :
+  forall {A : List Nat} (nd : List.Nodup A) (B : List Nat) (f : Nat → Bool) (b : Nat),
+  LE.le
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways A B)
+      (HPow.hPow b (Piles.Triangle.Entropy.Limit.size (List.filter f A) (List.filter f B))))
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways (List.filter f A) (List.filter f B))
+      (HPow.hPow (HAdd.hAdd b (OfNat.ofNat 3)) (Piles.Triangle.Entropy.Limit.size A B))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.pattern_upper :
+  forall {A B : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) A →
+  List.Perm A B → (forall (f : Nat → Bool) (b : Nat),
+  LE.le
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways A B)
+      (HPow.hPow b (Piles.Triangle.Entropy.Limit.size (List.filter f A) (List.filter f B))))
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways (List.filter f A) (List.filter f B))
+      (HPow.hPow (HAdd.hAdd b (OfNat.ofNat 3)) (Piles.Triangle.Entropy.Limit.size A B)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.Locked.expose :
+  forall {x y : Nat} {A L R : List Nat} {f : Nat → Bool} {g : Nat → Nat},
+  Piles.Triangle.Entropy.Limit.Pattern.Locked f g A → Eq (List.filter f A)
+      (HAppend.hAppend L (List.cons x (List.cons y R))) →
+  LT.lt (g y) (g x) → Exists
+    (fun (P : List Nat) =>
+    Exists
+      (fun (Q : List Nat) =>
+      And (Eq A (HAppend.hAppend P (List.cons x (List.cons y Q))))
+        (And (Eq (List.filter f P) L) (Eq (List.filter f Q) R)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.lift :
+  forall {A B v : List Nat} {f : Nat → Bool},
+  List.Nodup B → List.Perm A B → Piles.Triangle.Entropy.Limit.Pattern.Allowed (fun (x : Nat) => List.idxOf x B)
+      A →
+  Piles.Triangle.Pure.Flow v (List.filter f A) (List.filter f B) → Exists
+    (fun (w : List Nat) => Piles.Triangle.Entropy.Limit.Pattern.Projects f A B w v) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.pattern_size :
+  forall {A B : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) A →
+  List.Perm A B → (forall (f : Nat → Bool),
+  LE.le (Piles.Triangle.Entropy.Limit.size A B)
+    (HAdd.hAdd (Piles.Triangle.Entropy.Limit.size (List.filter f A) (List.filter f B))
+      (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (List.length A)) (OfNat.ofNat 1))
+        (HSub.hSub (List.length A) (List.length (List.filter f A)))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.pattern_lower :
+  forall {A B : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) A →
+  List.Perm A B → (forall (f : Nat → Bool),
+  LE.le (Piles.Triangle.Entropy.Limit.ways (List.filter f A) (List.filter f B))
+    (Piles.Triangle.Entropy.Limit.ways A B)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.ways_mono :
+  forall {A B C D u v : List Nat},
+  Piles.Triangle.Pure.Flow u A B → Piles.Triangle.Pure.Flow v C D → LE.le (Piles.Triangle.Entropy.Limit.ways B C)
+    (Piles.Triangle.Entropy.Limit.ways A D) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.interval_bound :
+  forall {A B C D w u v : List Nat},
+  List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) A →
+  Piles.Triangle.Pure.Flow u A B → Piles.Triangle.Pure.Flow v B C → Piles.Triangle.Pure.Flow w C D → (forall (b :
+      Nat),
+  LE.le (HMul.hMul (Piles.Triangle.Entropy.Limit.ways A D) (HPow.hPow b (Piles.Triangle.Entropy.Limit.size B C)))
+    (HMul.hMul (Piles.Triangle.Entropy.Limit.ways B C)
+      (HPow.hPow (HAdd.hAdd b (OfNat.ofNat 3)) (Piles.Triangle.Entropy.Limit.size A D)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.compress :
+  forall {A B w : List Nat} {g : Nat → Nat},
+  Piles.Triangle.Pure.Flow w A B → List.Pairwise
+      (fun (x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+          x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12 :
+          Nat) =>
+      LE.le x1._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12
+        x2._@.Init.Data.Order.Factories.819826712._hygCtx._hyg.12) (List.map g A) →
+  List.Pairwise (fun (x y : Nat) => Eq (g x) (g y) → LT.lt x y) B → And
+    (Eq (Piles.Triangle.Entropy.Limit.ways A B) (Piles.Triangle.Entropy.Limit.ways (List.map g A) (List.map g B)))
+    (Eq (Piles.Triangle.Entropy.Limit.size A B) (Piles.Triangle.Entropy.Limit.size (List.map g A) (List.map g B))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.table_colors :
+  forall {q : Nat} (w : Piles.Triangle.Entropy.Limit.Pattern.Cell q → Nat),
+  Exists
+    (fun (t : Piles.Triangle.Entropy.Limit.Pattern.Cell q → List Nat) =>
+    And
+      (Eq (List.flatMap t (Piles.Triangle.Entropy.Limit.Pattern.table q))
+        (List.range (Finset.sum Finset.univ (fun (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q) => w a))))
+      (And (forall (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q), Eq (List.length (t a)) (w a))
+        (List.Perm (List.range (Finset.sum Finset.univ (fun (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q) => w a)))
+          (List.flatMap t (Piles.Triangle.Entropy.Limit.Pattern.transposed q))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.table_compress :
+  forall {q k : Nat} {D T : Piles.Triangle.Entropy.Limit.Pattern.Cell q → List Nat} {v : List Nat} (m : Nat),
+  Eq (List.flatMap T (Piles.Triangle.Entropy.Limit.Pattern.table q)) (List.range k) → (forall (a :
+        Piles.Triangle.Entropy.Limit.Pattern.Cell q),
+    List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) (D a)) →
+  (forall (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q),
+    Eq (List.length (D a)) (HMul.hMul m (List.length (T a)))) →
+  List.Nodup (List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.table q)) → Piles.Triangle.Pure.Flow v
+      (List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.table q))
+      (List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.transposed q)) →
+  (let X : List Nat := List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.table q);
+  let Y : List Nat := List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.transposed q);
+  let Z : List Nat :=
+    Piles.Triangle.Entropy.Limit.blocks (List.flatMap T (Piles.Triangle.Entropy.Limit.Pattern.transposed q)) m;
+  And (Eq (List.length X) (HMul.hMul k m))
+    (And
+      (Eq (Piles.Triangle.Entropy.Limit.ways X Y)
+        (Piles.Triangle.Entropy.Limit.ways (Piles.Triangle.Entropy.Limit.grouped k m) Z))
+      (Eq (Piles.Triangle.Entropy.Limit.size X Y)
+        (Piles.Triangle.Entropy.Limit.size (Piles.Triangle.Entropy.Limit.grouped k m) Z)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.cols_ok :
+  forall {q : Nat} {r c : Nat → Nat} {D : Piles.Triangle.Entropy.Limit.Pattern.Cell q → List Nat},
+  Monotone r → (forall (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q),
+    List.Pairwise
+      (fun (x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20 : Nat) =>
+      LT.lt x1._@.Init.WF.1007480251._hygCtx._hyg.20 x2._@.Init.WF.1007480251._hygCtx._hyg.20) (D a)) →
+  (forall (a : Piles.Triangle.Entropy.Limit.Pattern.Cell q) (x : Nat),
+    Membership.mem (D a) x → And (Eq (r x) (Fin.val (Prod.fst a))) (Eq (c x) (Fin.val (Prod.snd a)))) →
+  List.Pairwise (fun (x y : Nat) => And (LE.le (c x) (c y)) (Or (LT.lt x y) (LT.lt (c x) (c y))))
+    (List.flatMap D (Piles.Triangle.Entropy.Limit.Pattern.transposed q)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.width :
+  forall {n q : Nat} {A B w : List Nat} {g : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) q → Piles.Triangle.Pure.Flow w A B → List.Pairwise (fun (x y : Nat) => LE.le (g x) (g y))
+      A →
+  List.Pairwise (fun (a b : Nat) => LE.le (g a) (g b)) B → List.Sublist (List.map g A)
+      (List.map (fun (x : Nat) => HDiv.hDiv (HMul.hMul q x) n) (List.range n)) →
+  LE.le (List.length w) (HMul.hMul n (HAdd.hAdd (HDiv.hDiv n q) (OfNat.ofNat 1))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Pattern.width_end :
+  forall {n q : Nat} {A B w : List Nat} {g : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) q → Piles.Triangle.Pure.Flow w A B → List.Pairwise (fun (x y : Nat) => LE.le (g x) (g y))
+      A →
+  List.Pairwise (fun (a b : Nat) => LE.le (g a) (g b)) B → List.Sublist (List.map g B)
+      (List.map (fun (x : Nat) => HDiv.hDiv (HMul.hMul q x) n) (List.range n)) →
+  LE.le (List.length w) (HMul.hMul n (HAdd.hAdd (HDiv.hDiv n q) (OfNat.ofNat 1))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.profile_iff :
+  forall {B : Nat → List Nat} {p : Piles.Triangle.Entropy.Limit.GridProfile},
+  Iff (Filter.Tendsto (fun (n : Nat) => Piles.Triangle.Entropy.Limit.profile (B n)) Filter.atTop (nhds p))
+    (forall (q : Nat) (a : Prod (Fin q) (Fin q)),
+    Filter.Tendsto (fun (n : Nat) => Piles.Triangle.Entropy.Limit.profile (B n) q a) Filter.atTop (nhds (p q a))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.cell_comparison : Piles.Triangle.Entropy.Limit.CellComparison := _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.lift :
+  forall {n l : Nat} {q d k e : Real} {p : Nat → Real},
+  LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) l) (OfNat.ofNat 2)) n → LT.lt (OfNat.ofNat 0) q → LT.lt
+      (OfNat.ofNat 0) k →
+  LE.le (HAdd.hAdd d (p (HSub.hSub n l))) k → LT.lt (OfNat.ofNat 0)
+      (HSub.hSub (OfNat.ofNat 1) (HMul.hMul (p l) k)) →
+  LE.le (HMul.hMul (HPow.hPow q (OfNat.ofNat 2)) k) (HMul.hMul e (HSub.hSub (OfNat.ofNat 1) (HMul.hMul (p l) k))) →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Segment n q p (HAdd.hAdd l (OfNat.ofNat 1)) e →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Segment n q p l d :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.Segment.weights :
+  forall {n : Nat} {q : Real} {p s : Nat → Real} {z t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Segment n q p (OfNat.ofNat 0) (OfNat.ofNat 0) → LT.lt (OfNat.ofNat 0) q →
+  LT.lt (OfNat.ofNat 0) z → (forall (i : Nat), LT.lt (OfNat.ofNat 0) (s i)) → (forall (j : Nat),
+    LE.le j n → LE.le (HMul.hMul t (HPow.hPow (HDiv.hDiv (s j) (HPow.hPow q j)) (OfNat.ofNat 2)))
+      (HMul.hMul z (p j))) →
+  LE.le (HMul.hMul z (HPow.hPow q n)) (s (HAdd.hAdd n (OfNat.ofNat 1))) →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Weights n t s :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.bank_sound :
+  forall {M Q n l : Nat} {p : Nat → Real} {a b : Nat → Nat} {done : Nat → Bool},
+  LT.lt (OfNat.ofNat 0) M → LT.lt (OfNat.ofNat 0) Q → LE.le (HMul.hMul (OfNat.ofNat 2) l) n → (forall (i : Nat),
+    LT.lt i l → LE.le (p i) (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M (a i))) →
+  (forall (i : Nat),
+    LT.lt i l → LE.le (p (HSub.hSub n i)) (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M (b i))) →
+  Eq (Piles.Triangle.Entropy.Limit.Binary.Elim.bank M Q a b l done) Bool.true → (forall (d : Nat),
+    Eq (done d) Bool.true → Piles.Triangle.Entropy.Limit.Binary.Elim.Segment n
+      (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M Q) p l (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M d)) →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Segment n (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M Q) p
+    (OfNat.ofNat 0) (OfNat.ofNat 0) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.small_sound :
+  forall {M T n : Nat} {S : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) M → (forall (i : Nat),
+    LE.le i (HAdd.hAdd n (OfNat.ofNat 1)) → LT.lt (OfNat.ofNat 0) (S i)) →
+  (forall {s : Nat → Real},
+  (forall (n : Nat), LT.lt (OfNat.ofNat 0) (s n)) → (forall (i : Nat),
+    LE.le i (HAdd.hAdd n (OfNat.ofNat 1)) → Eq (s i) (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M (S i))) →
+  Eq (Piles.Triangle.Entropy.Limit.Binary.Elim.small M T S n) Bool.true →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Weights n (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M T) s) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.long_sound :
+  forall {M T Q A N n : Nat} {S : Nat → Nat},
+  LT.lt (OfNat.ofNat 0) M → LT.lt (OfNat.ofNat 0) Q → LT.lt (OfNat.ofNat 0) A → LE.le
+      (HMul.hMul (OfNat.ofNat 2) N) n →
+  (forall (i : Nat), LT.lt (OfNat.ofNat 0) (Piles.Triangle.Entropy.Limit.Binary.Elim.majorant M Q A N S i)) →
+  (forall (j : Nat),
+    LE.le N j → LE.le j (HMul.hMul (OfNat.ofNat 2) N) → LE.le (HMul.hMul (S j) (HPow.hPow M j))
+      (HMul.hMul A (HPow.hPow Q j))) →
+  Eq (Piles.Triangle.Entropy.Limit.Binary.Elim.longTest M T Q A N S) Bool.true →
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Weights n (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M T)
+    (Piles.Triangle.Entropy.Limit.Binary.Elim.majorant M Q A N S) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.E_room :
+  forall {X : Finset Piles.Triangle.Entropy.Limit.Binary.Word} {P : Piles.Triangle.Entropy.Limit.Binary.Pred}
+    {M : Piles.Triangle.Entropy.Limit.Binary.Op} {r a d : Real},
+  LT.lt (OfNat.ofNat 0) r → LT.lt (OfNat.ofNat 0) d → LE.le (OfNat.ofNat 0) a →
+  Piles.Triangle.Entropy.Limit.Binary.NormBound X M r → Piles.Triangle.Entropy.Limit.Binary.Cut X P M a →
+  (forall (f : Piles.Triangle.Entropy.Limit.Binary.Vec),
+  LE.le (Piles.Triangle.Entropy.Limit.Binary.E X (Piles.Triangle.Entropy.Limit.Binary.act X M f))
+    (HMul.hMul (HAdd.hAdd (HPow.hPow r (OfNat.ofNat 2)) d)
+      (HSub.hSub (Piles.Triangle.Entropy.Limit.Binary.E X f)
+        (HMul.hMul (HDiv.hDiv d (HAdd.hAdd d a))
+          (Piles.Triangle.Entropy.Limit.Binary.E X (Piles.Triangle.Entropy.Limit.Binary.chop P f)))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.F_nonneg :
+  forall {t : Real} (ht : LE.le (OfNat.ofNat 0) t) (n : Nat) (B A : Piles.Triangle.Entropy.Limit.Binary.Word),
+  LE.le (OfNat.ofNat 0) (Piles.Triangle.Entropy.Limit.Binary.F t n B A) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.F_transfer :
+  forall {A : Piles.Triangle.Entropy.Limit.Binary.Word} {t r : Real} {n : Nat},
+  List.Nodup A → Eq (List.length A) n → Piles.Triangle.Entropy.Limit.Binary.NormBound
+      (Piles.Triangle.Entropy.Limit.Binary.states (List.range n)) (Piles.Triangle.Entropy.Limit.Binary.F t n) r →
+  Piles.Triangle.Entropy.Limit.Binary.NormBound (Piles.Triangle.Entropy.Limit.Binary.states A)
+    (Piles.Triangle.Entropy.Limit.Binary.F t n) r :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.E_back :
+  forall {A L : Piles.Triangle.Entropy.Limit.Binary.Word} {y : Nat},
+  List.Perm A (List.cons y L) → (forall (M : Piles.Triangle.Entropy.Limit.Binary.Op)
+    (f : Piles.Triangle.Entropy.Limit.Binary.Vec),
+  Eq
+    (Piles.Triangle.Entropy.Limit.Binary.E
+      (Finset.filter (fun (B : Piles.Triangle.Entropy.Limit.Binary.Word) => Eq (List.head? B) (Option.some y))
+        (Piles.Triangle.Entropy.Limit.Binary.states A))
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.states A)
+        (Piles.Triangle.Entropy.Limit.Binary.back M) f))
+    (Piles.Triangle.Entropy.Limit.Binary.E (Piles.Triangle.Entropy.Limit.Binary.states L)
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.states L) M
+        (Function.comp f (Piles.Triangle.Entropy.Limit.Binary.push y))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.E_front :
+  forall {A L : Piles.Triangle.Entropy.Limit.Binary.Word} {y : Nat},
+  List.Perm A (HAppend.hAppend L (List.cons y List.nil)) → (forall (M : Piles.Triangle.Entropy.Limit.Binary.Op)
+    (f : Piles.Triangle.Entropy.Limit.Binary.Vec),
+  Eq
+    (Piles.Triangle.Entropy.Limit.Binary.E
+      (Finset.filter (fun (B : Piles.Triangle.Entropy.Limit.Binary.Word) => Eq (List.getLast? B) (Option.some y))
+        (Piles.Triangle.Entropy.Limit.Binary.states A))
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.states A)
+        (Piles.Triangle.Entropy.Limit.Binary.front M) f))
+    (Piles.Triangle.Entropy.Limit.Binary.E (Piles.Triangle.Entropy.Limit.Binary.states L)
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.states L) M
+        (Function.comp f (Piles.Triangle.Entropy.Limit.Binary.snoc y))))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Uniform.back :
+  forall {M : Piles.Triangle.Entropy.Limit.Binary.Op} {r : Real} {n : Nat},
+  Piles.Triangle.Entropy.Limit.Binary.Uniform n M r → Piles.Triangle.Entropy.Limit.Binary.Uniform
+    (HAdd.hAdd n (OfNat.ofNat 1)) (Piles.Triangle.Entropy.Limit.Binary.back M) r :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Uniform.front :
+  forall {M : Piles.Triangle.Entropy.Limit.Binary.Op} {r : Real} {n : Nat},
+  Piles.Triangle.Entropy.Limit.Binary.Uniform n M r → Piles.Triangle.Entropy.Limit.Binary.Uniform
+    (HAdd.hAdd n (OfNat.ofNat 1)) (Piles.Triangle.Entropy.Limit.Binary.front M) r :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.OnLast.back :
+  forall {M : Piles.Triangle.Entropy.Limit.Binary.Op} {a : Real} {n : Nat},
+  LE.le (OfNat.ofNat 1) n → Piles.Triangle.Entropy.Limit.Binary.OnLast n M a →
+  Piles.Triangle.Entropy.Limit.Binary.OnLast (HAdd.hAdd n (OfNat.ofNat 1)) (Piles.Triangle.Entropy.Limit.Binary.back M)
+    a :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.S_succ (t : Real) (n : Nat) :
+  Eq (Piles.Triangle.Entropy.Limit.Binary.S t (HAdd.hAdd n (OfNat.ofNat 1)))
+    (Piles.Triangle.Entropy.Limit.Binary.scale t
+      (Piles.Triangle.Entropy.Limit.Binary.mul (Piles.Triangle.Entropy.Limit.Binary.R t (HAdd.hAdd n (OfNat.ofNat 1)))
+        (Piles.Triangle.Entropy.Limit.Binary.front (Piles.Triangle.Entropy.Limit.Binary.S t n)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.MaxFactor.majorize :
+  forall {t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.MaxFactor t → LT.lt (OfNat.ofNat 0) t → (forall (s : Nat → Real),
+  (forall (n : Nat), LT.lt (OfNat.ofNat 0) (s n)) → (forall (n : Nat),
+    Exists
+      (fun (x : Nat → Real) =>
+      And (forall (i : Nat), LE.le i n → LT.lt (OfNat.ofNat 0) (x i))
+        (forall (i : Nat),
+        LE.le i n → LE.le
+          (HMul.hMul (HMul.hMul t (s i))
+            (Finset.sum (Finset.Icc (HSub.hSub n i) n) (fun (j : Nat) => HMul.hMul (s j) (x j))))
+          (HMul.hMul (s (HAdd.hAdd n (OfNat.ofNat 1))) (x i))))) →
+  LE.le (OfNat.ofNat 1) (s (OfNat.ofNat 0)) → (forall (n : Nat),
+  Piles.Triangle.Entropy.Limit.Binary.Uniform n (Piles.Triangle.Entropy.Limit.Binary.S t n) (s n))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.maxFactor (t : Real) : Piles.Triangle.Entropy.Limit.Binary.MaxFactor t := _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.S_schur :
+  forall {t : Real} (ht : LT.lt (OfNat.ofNat 0) t) (s : Nat → Real),
+  (forall (n : Nat), LT.lt (OfNat.ofNat 0) (s n)) → (forall (n : Nat),
+    Exists
+      (fun (x : Nat → Real) =>
+      And (forall (i : Nat), LE.le i n → LT.lt (OfNat.ofNat 0) (x i))
+        (forall (i : Nat),
+        LE.le i n → LE.le
+          (HMul.hMul (HMul.hMul t (s i))
+            (Finset.sum (Finset.Icc (HSub.hSub n i) n) (fun (j : Nat) => HMul.hMul (s j) (x j))))
+          (HMul.hMul (s (HAdd.hAdd n (OfNat.ofNat 1))) (x i))))) →
+  LE.le (OfNat.ofNat 1) (s (OfNat.ofNat 0)) → (forall (n : Nat),
+  Piles.Triangle.Entropy.Limit.Binary.Uniform n (Piles.Triangle.Entropy.Limit.Binary.S t n) (s n)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.uniform :
+  forall {M T Q A N : Nat} {S : Nat → Nat},
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Valid M T Q A N S → (forall (n : Nat),
+  Piles.Triangle.Entropy.Limit.Binary.Uniform n
+    (Piles.Triangle.Entropy.Limit.Binary.S (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M T) n)
+    (Piles.Triangle.Entropy.Limit.Binary.Elim.majorant M Q A N S n)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Elim.Valid.simple :
+  forall {M T Q A N : Nat} {S : Nat → Nat},
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Valid M T Q A N S → (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Piles.Triangle.Entropy.Limit.Binary.Uniform n
+    (Piles.Triangle.Entropy.Limit.Binary.S (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M T) n)
+    (Piles.Triangle.Entropy.Limit.Binary.Elim.unit M T)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.factor :
+  forall {L H B w : Piles.Triangle.Entropy.Limit.Binary.Word} {y : Nat},
+  Piles.Triangle.Entropy.Limit.Binary.Small y H → Piles.Triangle.Pure.Flow w (HAppend.hAppend L (List.cons y H)) B →
+  Piles.Triangle.Entropy.Limit.Binary.Factored w L H B y :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Piece.determine :
+  forall {L B : Piles.Triangle.Entropy.Limit.Binary.Word} {y : Nat}
+    {a b : Set.Elem (Piles.Triangle.Entropy.Limit.language (HAppend.hAppend L (List.cons y List.nil)) B)}
+    (p : Piles.Triangle.Entropy.Limit.Binary.Piece L y B a) (q : Piles.Triangle.Entropy.Limit.Binary.Piece L y B b),
+  Eq (Piles.Triangle.Entropy.Limit.Binary.Piece.mid p) (Piles.Triangle.Entropy.Limit.Binary.Piece.mid q) → Eq
+      (Piles.Triangle.Entropy.Limit.code (List.length L) (Piles.Triangle.Entropy.Limit.Binary.Piece.u p))
+      (Piles.Triangle.Entropy.Limit.code (List.length L) (Piles.Triangle.Entropy.Limit.Binary.Piece.u q)) →
+  Eq
+      (Piles.Triangle.Entropy.Limit.code (List.length (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p))
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.v p))
+      (Piles.Triangle.Entropy.Limit.code (List.length (Piles.Triangle.Entropy.Limit.Binary.Piece.Z q))
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.v q)) →
+  Eq a b :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.contribution :
+  forall {L B : Piles.Triangle.Entropy.Limit.Binary.Word} {y : Nat} {t : Real} (ht : LE.le (OfNat.ofNat 0) t)
+    (S : Finset (Set.Elem (Piles.Triangle.Entropy.Limit.language (HAppend.hAppend L (List.cons y List.nil)) B)))
+    {a : Set.Elem (Piles.Triangle.Entropy.Limit.language (HAppend.hAppend L (List.cons y List.nil)) B)}
+    (p : Piles.Triangle.Entropy.Limit.Binary.Piece L y B a),
+  (forall (b : Set.Elem (Piles.Triangle.Entropy.Limit.language (HAppend.hAppend L (List.cons y List.nil)) B)),
+    Membership.mem S b → Eq
+      (Piles.Triangle.Entropy.Limit.Binary.Piece.mid (Piles.Triangle.Entropy.Limit.Binary.piece b))
+      (Piles.Triangle.Entropy.Limit.Binary.Piece.mid p)) →
+  LE.le
+      (Piles.Triangle.Entropy.Limit.Binary.Weighted t L
+        (HAppend.hAppend (Piles.Triangle.Entropy.Limit.Binary.Piece.X p)
+          (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p)))
+      (Piles.Triangle.Entropy.Limit.Binary.F t (List.length L)
+        (HAppend.hAppend (Piles.Triangle.Entropy.Limit.Binary.Piece.X p)
+          (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p)) L) →
+  LE.le
+      (Piles.Triangle.Entropy.Limit.Binary.Weighted t (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p)
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.T p))
+      (Piles.Triangle.Entropy.Limit.Binary.F t (List.length (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p))
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.T p) (Piles.Triangle.Entropy.Limit.Binary.Piece.Z p)) →
+  LE.le
+    (HMul.hMul (Nat.cast (Finset.card S))
+      (HPow.hPow t
+        (HSub.hSub (Piles.Wiring.Reduction.inv B)
+          (Piles.Wiring.Reduction.inv (HAppend.hAppend L (List.cons y List.nil))))))
+    (HMul.hMul
+      (Piles.Triangle.Entropy.Limit.Binary.R t (HAdd.hAdd (List.length L) (OfNat.ofNat 1)) B
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.mid p))
+      (Piles.Triangle.Entropy.Limit.Binary.front (Piles.Triangle.Entropy.Limit.Binary.F t (List.length L))
+        (Piles.Triangle.Entropy.Limit.Binary.Piece.mid p) (HAppend.hAppend L (List.cons y List.nil)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.count_general :
+  forall {t : Real} (ht : LE.le (OfNat.ofNat 0) t) (A B : Piles.Triangle.Entropy.Limit.Binary.Word),
+  LE.le
+    (HMul.hMul (Nat.cast (Piles.Triangle.Entropy.Limit.ways A B))
+      (HPow.hPow t (HSub.hSub (Piles.Wiring.Reduction.inv B) (Piles.Wiring.Reduction.inv A))))
+    (Piles.Triangle.Entropy.Limit.Binary.F t (List.length A) B A) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.count_bound :
+  forall {t : Real},
+  LT.lt (OfNat.ofNat 0) t → (forall (n : Nat),
+  LE.le
+    (HMul.hMul (Nat.cast (Piles.Triangle.Entropy.Limit.ways (List.range n) (List.reverse (List.range n))))
+      (HPow.hPow t (HDiv.hDiv (HMul.hMul n (HSub.hSub n (OfNat.ofNat 1))) (OfNat.ofNat 2))))
+    (Piles.Triangle.Entropy.Limit.Binary.F t n (List.reverse (List.range n)) (List.range n))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Budget.general :
+  forall {A : Piles.Triangle.Entropy.Limit.Binary.Word} {t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.Budget t → LT.lt (OfNat.ofNat 0) (List.length A) → List.Nodup A →
+  (forall {B : Piles.Triangle.Entropy.Limit.Binary.Word},
+  List.Perm A B → LE.le
+    (HMul.hMul (Nat.cast (Piles.Triangle.Entropy.Limit.ways A B))
+      (HPow.hPow t
+        (HSub.hSub (HAdd.hAdd (HSub.hSub (Piles.Wiring.Reduction.inv B) (Piles.Wiring.Reduction.inv A)) (List.length A))
+          (OfNat.ofNat 1)))) (OfNat.ofNat 1)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Budget.full :
+  forall {t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.Budget t → (forall (n : Nat),
+  LE.le
+    (HMul.hMul (Nat.cast (Piles.Triangle.Entropy.Limit.fullCount n))
+      (HPow.hPow t
+        (HSub.hSub (HAdd.hAdd (HDiv.hDiv (HMul.hMul n (HSub.hSub n (OfNat.ofNat 1))) (OfNat.ofNat 2)) n)
+          (OfNat.ofNat 1)))) (OfNat.ofNat 1)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Budget.upper :
+  forall {t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.Budget t → LE.le Piles.Triangle.Entropy.Limit.gamma
+    (HDiv.hDiv (Real.log (Inv.inv t)) (OfNat.ofNat 2)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Budget.bits :
+  forall {t : Real},
+  Piles.Triangle.Entropy.Limit.Binary.Budget t → LE.le Piles.Triangle.Entropy.Limit.bitsPerSquare
+    (HDiv.hDiv (Real.logb (OfNat.ofNat 2) (Inv.inv t)) (OfNat.ofNat 2)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.Price520.valid :
+  Piles.Triangle.Entropy.Limit.Binary.Elim.Valid Piles.Triangle.Entropy.Limit.Binary.Price520.M
+    Piles.Triangle.Entropy.Limit.Binary.Price520.T Piles.Triangle.Entropy.Limit.Binary.Price520.Q
+    Piles.Triangle.Entropy.Limit.Binary.Price520.A Piles.Triangle.Entropy.Limit.Binary.Price520.N
+    Piles.Triangle.Entropy.Limit.Binary.Price520.table :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.budget :
+  Piles.Triangle.Entropy.Limit.Binary.Budget (HDiv.hDiv (OfNat.ofNat 13) (OfNat.ofNat 25)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.finite (n : Nat) :
+  LE.le
+    (HMul.hMul (Nat.cast (Piles.Triangle.Entropy.Limit.fullCount n))
+      (HPow.hPow (HDiv.hDiv (OfNat.ofNat 13) (OfNat.ofNat 25))
+        (HSub.hSub (HAdd.hAdd (HDiv.hDiv (HMul.hMul n (HSub.hSub n (OfNat.ofNat 1))) (OfNat.ofNat 2)) n)
+          (OfNat.ofNat 1)))) (OfNat.ofNat 1) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.upper :
+  LE.le Piles.Triangle.Entropy.Limit.bitsPerSquare
+    (HDiv.hDiv (Real.logb (OfNat.ofNat 2) (HDiv.hDiv (OfNat.ofNat 25) (OfNat.ofNat 13))) (OfNat.ofNat 2)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.log_bound :
+  LT.lt (HDiv.hDiv (Real.logb (OfNat.ofNat 2) (HDiv.hDiv (OfNat.ofNat 25) (OfNat.ofNat 13))) (OfNat.ofNat 2))
+    (HDiv.hDiv (OfNat.ofNat 842) (OfNat.ofNat 1785)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.bound :
+  LT.lt Piles.Triangle.Entropy.Limit.bitsPerSquare (OfScientific.ofScientific 471709 Bool.true 6) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.At520.below_half :
+  LT.lt Piles.Triangle.Entropy.Limit.bitsPerSquare (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.NormBound.tr :
+  forall {X : Finset Piles.Triangle.Entropy.Limit.Binary.Word} {M : Piles.Triangle.Entropy.Limit.Binary.Op} {r : Real},
+  Piles.Triangle.Entropy.Limit.Binary.NormBound X M r → Piles.Triangle.Entropy.Limit.Binary.NormBound X
+    (Piles.Triangle.Entropy.Limit.Binary.tr M) r :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.col_slice :
+  forall {t : Real} {n i : Nat},
+  LE.le i n → (forall {Y : Piles.Triangle.Entropy.Limit.Binary.Word},
+  Membership.mem (Piles.Triangle.Entropy.Limit.Binary.orb n) Y → Eq
+    (Piles.Triangle.Entropy.Limit.Binary.col t (HAdd.hAdd n (OfNat.ofNat 1))
+      (Piles.Triangle.Entropy.Limit.Binary.place n (HSub.hSub n i) Y))
+    (HMul.hMul t
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.orb n)
+        (Piles.Triangle.Entropy.Limit.Binary.backN (HSub.hSub n i) (Piles.Triangle.Entropy.Limit.Binary.S t i))
+        (Piles.Triangle.Entropy.Limit.Binary.col t n) Y))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.row_slice :
+  forall {t : Real} {n i : Nat},
+  LE.le i n → (forall {Y : Piles.Triangle.Entropy.Limit.Binary.Word},
+  Membership.mem (Piles.Triangle.Entropy.Limit.Binary.orb n) Y → Eq
+    (Piles.Triangle.Entropy.Limit.Binary.row t (HAdd.hAdd n (OfNat.ofNat 1))
+      (Piles.Triangle.Entropy.Limit.Binary.place n i Y))
+    (HMul.hMul t
+      (Piles.Triangle.Entropy.Limit.Binary.act (Piles.Triangle.Entropy.Limit.Binary.orb n)
+        (Piles.Triangle.Entropy.Limit.Binary.tr
+          (Piles.Triangle.Entropy.Limit.Binary.frontN (HSub.hSub n i) (Piles.Triangle.Entropy.Limit.Binary.S t i)))
+        (Piles.Triangle.Entropy.Limit.Binary.row t n) Y))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.ends_meet (t : Real) (n : Nat) :
+  Eq
+    (Piles.Triangle.Entropy.Limit.Binary.S t (HAdd.hAdd n (OfNat.ofNat 1))
+      (List.reverse (List.range (HAdd.hAdd n (OfNat.ofNat 1)))) (List.range (HAdd.hAdd n (OfNat.ofNat 1))))
+    (HMul.hMul t
+      (Finset.sum (Piles.Triangle.Entropy.Limit.Binary.orb n)
+        (fun (A : Piles.Triangle.Entropy.Limit.Binary.Word) =>
+        HMul.hMul (Piles.Triangle.Entropy.Limit.Binary.row t n A) (Piles.Triangle.Entropy.Limit.Binary.col t n A)))) :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.mass_bound :
+  forall {t a s d : Real} {n : Nat},
+  LE.le (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 0) a → LE.le (OfNat.ofNat 0) d → LE.le
+      (HAdd.hAdd (HPow.hPow a (OfNat.ofNat 2)) (HPow.hPow d (OfNat.ofNat 2))) (OfNat.ofNat 1) →
+  LE.le (OfNat.ofNat 0) s → Piles.Triangle.Entropy.Limit.Binary.NormBound (Piles.Triangle.Entropy.Limit.Binary.pool n)
+      (Piles.Triangle.Entropy.Limit.Binary.S t n) s →
+  LE.le (HMul.hMul (Piles.Triangle.Entropy.Limit.Binary.mass n (HMul.hMul a t)) (HPow.hPow (HMul.hMul d t) n)) s :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.classes_bound :
+  forall {t a s d : Real} (A : Piles.Triangle.Entropy.Limit.Binary.Word) (m : Nat),
+  LE.le (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 0) a → LE.le (OfNat.ofNat 0) d → LE.le
+      (HAdd.hAdd (HPow.hPow a (OfNat.ofNat 2)) (HPow.hPow d (OfNat.ofNat 2))) (OfNat.ofNat 1) →
+  LE.le (OfNat.ofNat 0) s → Piles.Triangle.Entropy.Limit.Binary.NormBound
+      (Piles.Triangle.Entropy.Limit.Binary.pool (List.length A))
+      (Piles.Triangle.Entropy.Limit.Binary.S t (List.length A)) s →
+  LE.le
+    (HMul.hMul
+      (HMul.hMul (Nat.cast (Nat.card (Piles.Triangle.Entropy.Limit.Binary.Classes A m))) (HPow.hPow (HMul.hMul a t) m))
+      (HPow.hPow (HMul.hMul d t) (List.length A))) s :=
+  _
+
+theorem Piles.Triangle.Entropy.Limit.Binary.tuples_bound :
+  forall {k : Nat} {t a d : Real} (A : Fin k → Piles.Triangle.Entropy.Limit.Binary.Word) (m : Nat),
+  LE.le (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 0) a → LE.le (OfNat.ofNat 0) d → LE.le
+      (HAdd.hAdd (HPow.hPow a (OfNat.ofNat 2)) (HPow.hPow d (OfNat.ofNat 2))) (OfNat.ofNat 1) →
+  (forall (i : Fin k),
+    Piles.Triangle.Entropy.Limit.Binary.NormBound (Piles.Triangle.Entropy.Limit.Binary.pool (List.length (A i)))
+      (Piles.Triangle.Entropy.Limit.Binary.S t (List.length (A i))) (OfNat.ofNat 1)) →
+  LE.le
+    (HMul.hMul
+      (HMul.hMul (Nat.cast (Nat.card (Piles.Triangle.Entropy.Limit.Binary.Tuples A m))) (HPow.hPow (HMul.hMul a t) m))
+      (HPow.hPow (HMul.hMul d t) (Finset.sum Finset.univ (fun (i : Fin k) => List.length (A i))))) (OfNat.ofNat 1) :=
+  _
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 53911 declarations with no errors
+All exports replayed. Independent type checking passed.
+142 modules and 163 targets checked in 1272.6 seconds.
+PASS

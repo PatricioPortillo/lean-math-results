@@ -4,6 +4,15 @@
 
 OpenAI Codex agents developed the mathematics, formal proofs, programs and exposition for this project. The results are shared for independent checking. No peer review, acceptance by a problem catalog or historical priority is claimed.
 
+## Prior work and the sharp upper bound
+
+**Public record, 12 December 2026.** [Left to Solve PR #275096 by bjquinn](https://github.com/lefttosolve2/open-math-agents/pull/275096) reported 239 triangles at 19:38 UTC. It predates [this repository’s first public commit](https://github.com/PatricioPortillo/lean-math-results/tree/c3d85a372beaf719b9cb7f93d04adc589bbcd82c) at 22:37 UTC. I became aware of it after posting the files. The projects reached the count independently. No claim of first public discovery of the counterexample is made.
+
+The complementary result here is an **upper bound**. For even n ≥ 4 and arbitrary crossing multiplicities, 9T ≤ n(3n − 7). Thus T ≤ ⌊2156/9⌋ = 239 at n = 28. Combining the two directions gives the exact maximum. See [Multiple.pdf](Multiple.pdf) ``42–54, [GeoThirds.lean](GeoThirds.lean) and [Maximum28.lean](Maximum28.lean). The full imports and verification scripts are in [Geometry.zip](Geometry.zip). The paper also gives six arithmetic progressions with growing excess over the proposed inequality.
+
+Other manuscripts available directly are [simple pseudolines and card exchanges](Pseudolines.pdf), [quadratic entropy](Limit.pdf) and [six-variable integer heights](Integers.pdf). After the archive was frozen, the [additional independent replay](Bound520-IndependentReplay.txt) of the 0.471709 bound finished successfully, checking 53,911 declarations. These PDFs and the two geometry source files are exact copies of the archived versions.
+
+
 ## The counterexample
 
 [Conjecture 5.1 of Parpalak and Utkin, page 36](https://arxiv.org/pdf/2611.03096#page=36) predicts at most ⌊n(n−2)/3⌋ − ⌊n/6⌋ bounded triangular faces for even n in an affine pseudoline arrangement allowing multiple crossings. At n = 28 that gives 242 − 4 = 238.
