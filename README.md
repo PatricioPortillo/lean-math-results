@@ -1,0 +1,50 @@
+# Twenty-eight pseudolines with 239 bounded triangles
+
+**Patricio Portillo** · Project requester and repository owner · 12 December 2026
+
+OpenAI Codex agents developed the mathematics, formal proofs, programs and exposition for this project. The results are shared for independent checking. No peer review, acceptance by a problem catalog or historical priority is claimed.
+
+## The counterexample
+
+[Conjecture 5.1 of Parpalak and Utkin, page 36](https://arxiv.org/pdf/2611.03096#page=36) predicts at most ⌊n(n−2)/3⌋ − ⌊n/6⌋ bounded triangular faces for even n in an affine pseudoline arrangement allowing multiple crossings. At n = 28 that gives 242 − 4 = 238.
+
+The [366-event word](counter-28.txt) produces **239**. It has 360 ordinary crossings and six triple points. These account for 360 + 6 × 3 = 378 pairs, exactly 28 choose 2. The sweep checks every pair, its order and the bounded-face count. An independent count uses 710 bounded segments, 12 shared and five unused, giving (710 + 12 − 5) / 3 = 239. This concerns pseudolines. Straight lines are a separate question.
+
+**[Read the eight-page paper](Counterexample28.pdf)** · [Download the illustrated checker](Inspect.html) · [Full certificate and logs](Sweep28.zip) · [Left to Solve statement](https://lefttosolve.com/p/arxiv-2611.03096)
+
+Download the HTML file and open it locally to inspect the triangles by their indices. A star in the word means a width-three reversal. Other entries have width two. Slots start at zero.
+
+## Reproduce the result
+
+With Lean 4.36.0 and its standard library, run from this repository
+
+```sh
+lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true QuickCheck.lean
+```
+
+The full declaration `OMA.disproof` and the exact census are in [AllInOne.lean](AllInOne.lean). It uses [Mathlib at fc4f59e5](https://github.com/leanprover-community/mathlib4/commit/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). [Main.lean](Main.lean) and [Step.lean](Step.lean) are distinct adapters against the [original catalog imports](https://github.com/lefttosolve2/open-math-agents/tree/d6cff144a6b94d4597f7bb5ed285b2d043590e1f) on Lean 4.33.1. Check them in separate environments. The step concerns the proposed reduction R1.H3. Neither negation uses the upstream placeholder as a premise.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+unzip Sweep28.zip
+cd Sweep28
+python3 -B audit.py
+```
+
+Python checks the finite data and their correspondence with the recorded transcripts. The archive README gives exact commands for fresh Lean and independent proof-term checks. The full modular counterexample passed the 16-target audit and independent Nanoda check of 7,821 declarations.
+
+## Companion research
+
+Each archive contains detailed manuscripts, a README, Lean sources, instructions, SHA-256 hashes and the verification logs for its particular version.
+
+| Download | Contents |
+| --- | --- |
+| [Geometry.zip](Geometry.zip) | Sharp triangle maxima for simple pseudolines, the exact maximum at 28 with multiple crossings, pair reversals, checkerboards and an offline atlas. See `Multiple.pdf` and `Multi.Geo.maximum_28` for the upper bound at 28. |
+| [Entropy.zip](Entropy.zip) | Convergence of log₂ Bₙ / n² for commutation classes of reduced reversals and a separate certified upper bound below 0.471709. The exact limit remains unknown. |
+| [Arithmetic.zip](Arithmetic.zip) | Sharp six-variable bounds for successor and product systems, integer solution counts and computability. Includes arithmetic certificates and a solver. |
+
+The archives preserve local working dates and descriptions from before this upload. Lean checks the stated formal propositions. Humans should also review the definitions, their correspondence with the original questions and possible earlier work.
+
+## Sources and reuse
+
+[Left to Solve](https://github.com/lefttosolve2/open-math-agents) supplied the catalog definitions used in the combined proof. The upstream Apache 2.0 license and notice are included in `Sweep28/Lean` and reproduced here as [LICENSE-LeftToSolve.txt](LICENSE-LeftToSolve.txt) and [NOTICE-LeftToSolve.txt](NOTICE-LeftToSolve.txt). See `Sweep28/Lean/README.md` for exact source and change credits. The arithmetic growth supplement credits the earlier OpenAI single-fold theorem and includes its license. These licenses cover the identified upstream materials. No blanket license is declared here for other material.

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Inspect the 28-pseudoline counterexample</title>
+<style>*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#fffefa;--ink:#152e37;--muted:#455e65;--line:#d4dfdb;--pale:#edf6f3;--accent:#006853;--wash:#9fdacf;--light:#f8fbfa;--strong:#a1360c;--hot:#ffb457;--shade:#ebe6da;--hl:#803918;--faint:#d6e0df}
+@media(prefers-color-scheme:dark){:root{--paper:#101d20;--ink:#e7f0ef;--muted:#b4c6c8;--line:#385156;--pale:#183237;--light:#13282c;--accent:#95e7d9;--wash:#1b746a;--strong:#ffbd85;--hot:#b15512;--shade:#473c32;--hl:#ffdab2;--faint:#345058}}
+html{background:var(--paper);color:var(--ink);font:16px/1.44 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+body{margin:0}
+main{width:min(1170px,94%);margin:auto;padding:28px 0 16px}
+header,footer,summary{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:13px}
+h1,h2,h3,p,dl{margin:0}
+h1,h2,.answer{font-family:Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(1.8rem,3.8vw,3.05rem);letter-spacing:-.035em}
+h2{font-size:1.55rem}
+h3{font-size:1rem;font-weight:600}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.13em;text-transform:uppercase;font-size:.73rem;margin-bottom:8px}
+.answer{font-size:2.05rem;display:grid;grid-template-columns:auto auto;align-items:baseline;gap:0 8px;justify-content:end;text-align:right}
+.answer b{color:var(--accent);font-weight:500}
+.answer small{display:block;font: .82rem/1.3 -apple-system,BlinkMacSystemFont,sans-serif;grid-column:1/-1;color:var(--muted)}
+svg{display:block;width:100%;height:auto;overflow:hidden;touch-action:manipulation}
+#diagram{margin-top:8px}
+#diagram .pick{cursor:crosshair}
+#diagram .pick:hover{fill:var(--hot)}
+#legend{display:flex;gap:7px 20px;flex-wrap:wrap;padding:4px 0 14px;font-size:.83rem;align-items:center;color:var(--muted)}
+#legend span{display:flex;gap:6px;align-items:center}
+#legend i{display:inline-block;width:14px;height:11px}
+#legend .ring{width:11px;height:11px;border:2px solid var(--strong);border-radius:50%}
+#legend .wire{height:2px;background:var(--strong)}
+#legend .teal{background:var(--wash)}
+#legend .chosen{background:var(--hot)}
+.hint{margin-left:auto}
+.controls{display:grid;grid-template-columns:minmax(145px,205px) max-content 1fr;align-items:end;gap:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0 17px}
+label{display:grid;gap:5px;font-size:.82rem;color:var(--muted);font-weight:500}
+.step label{display:block;margin:0 0 5px}
+#maximum{font-weight:400}
+input,button,select{background:var(--paper);color:var(--ink);font:inherit;font-size:1rem;line-height:1.15;min-width:0;min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:6px}
+button,select,input[type=range]{cursor:pointer}
+button{background:var(--light);min-width:40px}
+button:hover{background:var(--pale);color:var(--accent)}
+button:disabled{cursor:default;opacity:.45}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pair{display:flex;gap:6px;align-items:center}
+.pair input{width:76px;text-align:center}
+.pair button{font-size:1.26rem;color:var(--accent)}
+input[type=range]{width:100%;margin:0;accent-color:var(--accent);padding:0}
+.readout,.columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.readout{padding:20px 0}
+.crop{background:var(--light);border-radius:6px;overflow:hidden}
+.details{display:flex;flex-direction:column;gap:9px}
+.details p{font-size:.94rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 22px;font-size:.91rem}
+dt,.muted{color:var(--muted)}
+dd{margin:0;overflow-wrap:anywhere}
+.links{display:flex;gap:7px;flex-wrap:wrap}
+.links button{min-height:32px;font-size:.84rem;color:var(--accent)}
+details{border-block:1px solid var(--line)}
+summary{font-size:.9rem;font-weight:500;color:var(--accent);cursor:pointer;padding:14px 0;gap:4px 20px}
+summary span:first-of-type::before{content:"+  "}
+details[open] summary span:first-of-type::before{content:"−  "}
+.columns{align-items:start;font-size:.94rem;padding-bottom:18px}
+.columns p{margin-top:9px}
+footer{color:var(--muted);padding:16px 0;font-size:.82rem;gap:4px 14px}
+#problem{padding:16px;color:var(--strong);border:1px solid var(--strong)}
+@media(pointer:coarse){button,select,input,.links button{min-height:44px}.pair button{min-width:44px}}
+@media(max-width:850px){.readout,.columns{gap:16px}.hint{margin-left:0}.controls{gap:14px}.readout{grid-template-columns:45% 1fr}.answer{font-size:1.6rem}}
+@media(max-width:710px){main{padding-top:16px}.readout,.columns{grid-template-columns:1fr}.controls{grid-template-columns:1fr max-content;gap:9px 14px}.seek{grid-column:1/-1;gap:0}.seek span{position:absolute;clip:rect(0,0,0,0);overflow:hidden;width:1px;height:1px}.controls{padding-bottom:4px}header{gap:8px}.answer{display:flex;align-items:baseline;text-align:left;flex-wrap:wrap}.answer small{font-size:.77rem}.details{gap:9px}#legend{gap:6px 12px;padding-bottom:9px;font-size:.8rem}#legend .hint{display:none}summary{display:grid}.step .pair{gap:3px}.step input{width:65px}}
+@media(max-width:405px){.controls{grid-template-columns:auto}.step{display:flex;align-items:center;justify-content:space-between;gap:5px}.step label{margin:0}.controls label{font-size:.8rem}dl{gap:4px 12px}h2{font-size:1.35rem}}
+</style>
+</head>
+<body>
+<main id="sweep28">
+<header>
+<div><div class="eyebrow">Geometry &nbsp; / &nbsp; A finite counterexample</div>
+<h1>Twenty-eight pseudolines</h1></div>
+<div class="answer"><b>239</b> &gt; 238<small>Bounded triangles vs. conjectured limit</small></div>
+</header>
+<noscript>Enable JavaScript to inspect the example offline. The paper and CSV tables work without JavaScript.</noscript>
+<div role="alert" id="problem" hidden></div>
+<section aria-label="The complete arrangement">
+<svg id="diagram" role="img" aria-label="28 pseudolines with 239 triangular faces, each shown with a shaded interior" viewBox="0 0 1120 406"></svg>
+<div id="legend">
+<span><i class="teal"></i>Triangle</span><span><i class="wire"></i>Support 27</span>
+<span><i class="ring"></i>Triple point</span><span><i class="chosen"></i>Selection</span>
+<span class="hint">Select a shaded region or use the controls.</span>
+</div>
+</section>
+<section class="controls" aria-label="Explore the certificate">
+<label>Inspect<select id="kind">
+<option value="face">Triangle</option><option value="both">Shared segment</option><option value="none">Unused segment</option><option value="triple">Triple crossing</option><option value="event">Any crossing</option>
+</select></label>
+<div class="step"><label for="index">Index <span id="maximum"></span></label>
+<div class="pair"><button type="button" id="back" aria-label="Previous item">−</button><input type="number" id="index" min="0" step="1" value="0" aria-label="Selected index"><button type="button" id="next" aria-label="Next item">+</button></div></div>
+<label class="seek"><span id="rangeLabel">Triangle index</span>
+<input id="slider" type="range" min="0" step="1" value="0" aria-label="Move through the selected list"></label>
+</section>
+<section class="readout">
+<div class="crop"><svg id="detail" role="img" aria-label="Magnification of the selected object" viewBox="0 0 500 216"></svg></div>
+<div aria-live="polite" aria-atomic="true" class="details"><h2 id="object"></h2>
+<p id="what"></p>
+<dl id="facts"></dl>
+<div class="links" id="related"></div></div>
+</section>
+<section class="audit">
+<details><summary><span>How the count works</span><span class="muted" id="check">Checking the data…</span></summary>
+<div class="columns">
+<div><h3>Read one gap at a time</h3>
+<p>Gap <i>g</i> lies between slots <i>g</i> and <i>g</i> + 1, counting from the bottom. A reversal covering both slots pinches that gap. A reversal meeting exactly one of them gives an exterior corner.</p>
+<p>Between consecutive pinches there is one bounded face. It is triangular precisely when it has one exterior corner. The three crossings are its only vertices, even if the sides bend.</p>
+<p>All indices here start at zero, as in Lean. For the one-based event list in the paper’s construction and the polygon CSV, add one to each event number. The horizontal axis compacts disjoint events into 104 layers. Original event indices are preserved.</p></div>
+<div><h3>Verify the counts</h3>
+<p id="totals"></p>
+<p id="byGap"></p>
+<p>The page recomputes the sweep, face witnesses, shared sides and coverage references from the word. It checks the four packed constants embedded from the Lean sources. The separate Lean project proves the claims.</p>
+<p class="muted">No network access is used. The classification compares consecutive contacts on each support, so bends have no effect on the count.</p></div>
+</div>
+</details>
+</section>
+<footer><span>Prepared for Patricio Portillo</span><span>Mathematics and software generated by OpenAI Codex</span></footer>
+</main>
+<script type="application/json" id="records">{"word":"3 1 2 3 4 1 0 15 13 14 15 16 13 12 23 21 22 23 24 21 20 26 25 23* 21* 20 19 18 17 15* 13* 12 11 10 9 8 7 6 5 3* 1* 0 6 8 10 12 18 20 26 3 2 4 15 14 16 23 22 24 7 6 8 5 4 6 9 8 10 11 10 12 13 12 14 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 5 4 6 3 2 4 9 8 10 7 6 8 11 10 12 13 12 14 17 16 18 21 20 22 19 18 20 21 20 22 23 22 24 25 24 26 23 22 24 21 20 22 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 5 4 6 3 2 4 1 2 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 5 4 6 3 2 4 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 5 4 6 15 14 16 17 16 18 21 20 22 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 5 4 6 13 12 14 11 10 12 9 8 10 15 14 16 23 22 24 21 20 22 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 25 24 26 23 22 24 21 20 22 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 7 6 8 21 20 22 19 18 20 17 16 18 15 14 16 13 12 14 11 10 12 9 8 10 13 12 14 19 18 20 17 16 18 15 14 16 23 22 24 21 20 22 19 18 20 17 16 18 15 14 16 21 20 22","events":"0x59455038f49045449359455859740e3d24115124ce30d28824c28b38c35038f49045449359454818728824c28b38c35038f49045449359455859769864818728824c28b38c35038f49045449359455859740e3ca20930a2ce30d18414818728824c28b38c35038f49045449359455241140e3c61052061ca20930a2ce30d40e3d24115124c408318414818728824c28b38c35038f49044204408318414818728824c28b38c35038f49045449359455859769865859759455449359455241138c34c28b2061ca2091020c61052061ca20930a2ce30d40e3d24115124ce30d30a2ca2091841481876165d038f1020da51230a2060218c518720928b32dbd1493535dd96945585d655730d40f38d3c00440c2043","faces":"0x8ec7d03a3fa0461a0b0c02baae57a4589048a3d88ec7a09881411098412110183fa00fd83e1f87381b8e42f80b05c2580c0dc2f70905c237080441d7b5db6c36afd86bb6ae5767b69dcf64b691c96436904860f682c1e0768140dbb66db750f642a1d0764120cfb63e1f4f763c9eceb6399d47161b8e03160a0602750804c1f5b5db2c94b1592c14afd82ab4a9d568149f5027949dcf2514934a249491c921548442a0d482c19c146f381b946db717f45eafd154442290d442a18f543c9e8f143b1e0e94399d09742492c5f40d0bc3340c064294b2d9ec72b158eb12ab562a92a9d52872a0d0e7f29f4fe57294cae4f29349e1b285c3613284425c7270b8dbf26f37db526c369852603097d25eaf94f252a9d1b245a3513244224ef23b1dce52381c89d226138952249285d20e0b8372b45aacd0b2d9ab70acd6eaf0ab55e8d0a251a850a0d0a5d0964ba55094caa2108744219085c320307fc05cd072399c5070b89b306c365af06ab5d8b061b1583060305550542a94d052a992104724119045a30e30381c4a30279449b0261346d01a0d83b00e0741700f0d03af0587414f048280efb45a6b4eacd6aa4ea854a92ea3d268aea251662e97cc65ae964b626e88c4e1ee8743e00e7fc01f0e7b3e1d2e73ba5cae72395ace6ab5990e6332188e61b115ae55ab552e542a526e48a4d1ee4723cdee369bca8e29150a0e2794090e231206ae1a0d43ce0687818d0483010da854698ca553290ca3d2268c994d260c97cc22cc8a45a24c88c49f6c7cbedeec7b3ddd8c753b1d0c73ba196c64b2d8ec6331d60c572c158c55ab12cc4a25924c48a48dcc369b8d8c351b0aec2a95ca6c2914c8ec2311c8ac219145ac100b43ec0f07c1aca6d3e96aa552e6ea9acde66a994ce32a8bc662aa8a455fca7e3f9f4a7cbe9dea76bbdd6a753ad9ca6633994a64b2966a58acd5ea572bd32a4ba652aa4a254d6a351accca32198b4a2c168aca2a95888a2191084a2010858a110b042aa6d3a7489c4ea6c89acda3888d4723088bc61fa87e3f5e48783c9dc876bb9a2867b459a8663356c85a2d964858ac93884d2713084ba60d28339a4ca832194ba82d974b282c164828201047881d0f0568120ac4689c4e63668d46dea679bd5e26783c5a8669351a0667b417265bae56a65a2d53e64ea7d3664d26cd06339a0c062f180b862d9707e61e8fc7661d0ec546130a84a679bd1a646934d7845d2f17045bae1444502893c44ea78c643098cbe42f17c7c41e8f8664188cc4e41309c084140c44e30209c0630100c0035d2ed48251a9142250284c4230988642188c8502030a00a101014021140a40c0","references":"0xffffffffffffffdfceffffffffffffffa285ffffffffa2a2ffb9a1ffceceffb9b9ffcdb8ffdfdfffcdcdffdeccffffffffdedeffebddffa1a1ff8585ffa084ffb8b8ffa0a0ffb79fffccccffb7b7ffcbb6ff8484ffffffff836affffffffffffff513aff6a6aff5151ff6950ff8383ff6969ff8268ff9f9fff8282ff9e81ffb6b6ff9e9effb59dffcbcbffb5b5ffcab4ffddddffcacaffdcc9ff3a3affffffff3925ff5050ff3939ff4f38ff6868ff4f4fff674eff8181ff6767ff8066ff9d9dff8080ff9c7fffb4b4ff9c9cffb39bffc9c9ffb3b3ffc8b2ffdcdcffc8c8ffdbc7ffebebffdbdbffeadaffffffffeaeaffeee9ff3838ff2525ff3724ff4e4eff3737ff4d36ff6666ff4d4dff654cff7f7fff6565ff7e64ff9b9bff7e7eff9a7dffb2b2ff9a9affb199ffc7c7ffb1b1ffc6b0ffdadaffc6c6ffd9c5ffe9e9ffd9d9ffe8d8ff9999ff7d7dff987cff4c4cff3636ff4b35ff6464ff4b4bff634aff7c7cff6363ff7b62ff2424ffffffff2315ff3535ff2323ff3422ff4a4aff3434ff4933ff6262ff4949ff6148ff7b7bff6161ff7a60ff9898ff7a7aff9779ffb0b0ff9797ffaf96ffc5c5ffafafffc4aeffd8d8ffc4c4ffd7c3ffaeaeff9696ffad95ff9595ff7979ff9478ff2222ff1515ff2114ff3333ff2121ff3220ff4848ff3232ff4731ff6060ff4747ff5f46ff7878ff5f5fff775eff9494ff7777ff9376ffadadff9393ffac92ffc3c3ffacacffc2abff1414ffffffff1307ff2020ff1313ff1f12ff3131ff1f1fff301eff4646ff3030ff452fff5e5eff4545ff5d44ff7676ff5d5dff755cff9292ff7575ff9174ffababff9191ffaa90ff0707ff06ffff1212ff0606ff1105ff1e1eff1111ff1d10ff2f2fff1d1dff2e1cff4444ff2e2eff432dff5c5cff4343ff5b42ff7474ff5b5bff735aff9090ff7373ff8f72ffaaaaff8f8fffa98effc2c2ffa9a9ffc1a8ffd7d7ffc1c1ffd6c0ffe8e8ffd6d6ffe7d5ffeeeeffe7e7ffede6ffe6e6ffd5d5ffe5d4ffd4d4ffc0c0ffd3bfffbfbfffa8a8ffbea7ffd3d3ffbebeffd2bdffa7a7ff8e8effa68dff7272ff5a5aff7159ff5959ff4242ff5841ff2d2dff1c1cff2c1bff4141ff2c2cff402bff1010ff0505ff0f04ff1b1bff0f0fff1a0eff2b2bff1a1aff2a19ff4040ff2a2aff3f29ff5858ff3f3fff573eff7171ff5757ff7056ff8d8dff7070ff8c6fffa6a6ff8c8cffa58bffbdbdffa5a5ffbca4ff6f6fff5656ff6e55ff5555ff3e3eff543dff3d3dff2929ff3c28ff1919ff0e0eff180dff2828ff1818ff2717ffe5e5ffd2d2ffe4d1ff8b8bff6e6eff8a6dff0d0dff0404ff0c03ffededffbcbcffa4a4ff5454ff3c3cff2727ff1717fffeff0303000c0a0aff160bff1616ff26feff2626ff3bfeff3b3bff53feff53536d6d528a8888ffa389ffa3a3ffbbfeffbbbbd1d1bae4e2e2ffece3ffececffbabaffd0d0ffe3e1ffe1e1ffe0cfffcfcfffe0e0ff5252ff6c6cff8987ff8787ff866bff6b6bff8686ff0000ff0202ff0b09ff0909ff0801ff0101ff0808","shared":"0xe4e21b85f1c7c21709638b446e18be85d0602958a881a0761130e1d05c221b4681e7b6290781ad0c0a1889c81612270210280c6228181000a00c1"}</script>
+<script>/* Offline viewer and independent finite recount. Prepared for Patricio Portillo.
+   Mathematics and code generated by OpenAI Codex. No external resources. */
+"use strict";
+function readSweep28(record) {
+  function must(test, message) {if (!test) throw Error(message)}
+  const range=n=>Array.from({length:n},(_,i)=>i), n=28, slots=range(n), order=slots.slice();
+  const events=[], paths=slots.map(i=>[[-1,i]]), next=slots.map(()=>0);
+  const hits=slots.map(()=>[]), gaps=slots.slice(1).map(()=>[]), triangles=[], parts=[], triples=[];
+  const byGap=gaps.map(()=>0), census={}, seen=new Set();
+  const tokens=record.word.trim().split(/\s+/);
+  const value=key=>BigInt(record[key]);
+  const eventsData=value("events"), faceData=value("faces"), usesData=value("references"), sharedData=value("shared");
+  const field=(x,offset,bits)=>Number((x>>BigInt(offset))&((1n<<BigInt(bits))-1n));
+  let charge=0, occurrences=0;
+  tokens.forEach((str,j)=>{
+    must(/^[0-9]+\*?$/.test(str),"Invalid event");
+    const a=parseInt(str,10),w=str.endsWith("*")?3:2,b=a+w-1;
+    must(a>=0 && b<n && field(eventsData,6*j,6)===a+32*(w-2),"Slot or packed event mismatch "+j);
+    const labels=order.slice(a,b+1),taken=slots.slice(a,b+1);
+    for(let r=0;r<w;r++)for(let s=r+1;s<w;s++){
+      const id=labels[r]*n+labels[s];
+      must(labels[r]<labels[s]&&!seen.has(id),"Pair repeated");
+      seen.add(id);
+    }
+    charge+=w*(w-2);occurrences+=w;
+    const t=Math.max(...next.slice(a,b+1));
+    const v={a,b,w,t,labels,j,xy:[t+0.5,(a+b)/2],token:str};
+    events.push(v);
+    if(w===3) triples.push(v);
+    for (const i of taken) {
+      paths[order[i]].push([t,i],[t+1,a+b-i]);
+      next[i]=t+1;
+      hits[i].push(j);
+    }
+    order.splice(a,w,...labels.slice().reverse());
+    for(let g=a;g<b;g++)gaps[g].push({j,pinch:true});
+    for(const g of [a-1,b])if(g>=0&&g<n-1)gaps[g].push({j,pinch:false});
+  });
+  must(seen.size===378 && events.length===366 && triples.length===6 && triples.every(v=>v.labels.includes(27))&&charge===18,"Invalid census");
+  must(order.every((v,i)=>v===n-1-i),"Wrong end permutation");
+  const length=Math.max(...next);
+  paths.forEach((p,i)=>p.push([length+1,n-1-i]));
+  const pinched=(j,g)=>events[j].a<=g&&g<events[j].b;
+  const touched=(j,g)=>events[j].a-1===g||g===events[j].b;
+  const labelAt=(f,s)=>events[f].labels[events[f].b-s];
+  const side=(s,f,l)=>[events[f].xy,[events[f].t+1,s],[events[l].t,s],events[l].xy];
+  let bounded=0;
+  gaps.forEach((gs,g)=>{
+    let f=null, corners=[];
+    for(const {j:l,pinch} of gs){
+      if(!pinch){corners.push(l);continue}
+      if(f!==null){
+        bounded++;
+        const size=corners.length+2;
+        census[size]=(census[size]||0)+1;
+        if(size===3){
+          const m=corners[0], id=triangles.length;
+          const fields=[[g,0,5],[f,5,9],[l,14,9],[m,23,9]];
+          must(fields.every(([x,p,q])=>field(faceData,32*id+p,q)===x),"Lean face disagreement "+id);
+          must(pinched(f,g)&&pinched(l,g)&&touched(m,g)&&f<m&&m<l,"Bad face");
+          const bent=events[m].b===g?g:g+1, other=g+g+1-bent;
+          const supports=[labelAt(f,bent),labelAt(m,bent),labelAt(f,other)].sort((a,b)=>a-b);
+          const poly=[...side(bent,f,m),...side(bent,m,l).slice(1),...side(other,f,l).reverse().slice(1)];
+          const key=366*g+f;
+          must(!triangles.length||triangles[id-1].key<key,"Repeated face");
+          triangles.push({id,g,f,m,l,key,poly,supports,parts:[]});byGap[g]++;
+        }
+      }
+      f=l;corners=[];
+    }
+  });
+  must(bounded===345&&triangles.length===239&&census[5]===27&&census[6]===67&&census[7]===11&&census[8]===1,"Invalid bounded face census");
+  const both=[],none=[];
+  hits.forEach((hh,s)=>{
+    hh.forEach((f,i)=>{
+      const a=events[f].a, tag=field(usesData,8*(3*f+s-a),8);
+      if(i+1===hh.length){must(tag===255,"Bad last event");return}
+      const l=hh[i+1], faces=triangles.filter(v=>(v.g===s||v.g===s-1)&&v.f<=f&&l<=v.l);
+      must(faces.length<=2&&tag===(faces.length?faces[0].id:254),"Coverage index differs on slot "+s);
+      const q={s,f,l,label:labelAt(f,s),ids:faces.map(v=>v.id),poly:side(s,f,l)};
+      for(const v of faces){
+        must(v.supports.includes(q.label),"Mismatched label");
+        v.parts.push(q);
+      }
+      parts.push(q);
+      if(faces.length===2){
+        const j=both.length;
+        const fields=[[s,0,5],[f,5,9],[l,14,9],[q.ids[0],23,8],[q.ids[1],31,8]];
+        must(fields.every(([x,p,b])=>field(sharedData,39*j+p,b)===x),"Double certificate differs");
+        q.id=j;both.push(q);
+      } else if(!faces.length){q.id=none.length;none.push(q)}
+    });
+  });
+  must(both.length===12&&none.length===5&&parts.length===710&&occurrences===738,"Segment census failed");
+  must(triangles.every(x=>x.parts.length===3&&new Set(x.parts.map(p=>p.label)).size===3),"Side match failed");
+  must([[eventsData,366*6],[faceData,239*32],[usesData,3*366*8],[sharedData,12*39]].every(([x,b])=>x>>BigInt(b)===0n),"Unexpected high bits");
+  for(const e of events)if(e.w===2)must(field(usesData,8*(3*e.j+2),8)===255,"Out-of-range tag");
+  return {events,paths,triangles,both,none,parts,triples,census,byGap,length};
+}
+
+function mountSweep28(root) {
+ const get=id=>root.querySelector("#"+id);
+ const data=readSweep28(JSON.parse(document.getElementById("records").textContent));
+ const {triangles,events,both,none,triples,paths,byGap,length}=data;
+ const sets={face:triangles,both,none,triple:triples,event:events};
+ const names={face:"Triangle",both:"Shared segment",none:"Unused segment",triple:"Triple crossing",event:"Crossing"};
+ const kind=get("kind"),index=get("index"),slider=get("slider");
+ const source=get("diagram"),detail=get("detail");
+ const ns="http://www.w3.org/2000/svg", selected={face:0,both:0,none:0,triple:0,event:0};
+ const setattrs=(e,props)=>{for(const [k,v] of Object.entries(props))e.setAttribute(k,String(v));return e};
+ const make=(g,tag,props,text)=>{
+   const e=document.createElementNS(ns,tag);setattrs(e,props);g.appendChild(e);
+   if(text!=null)e.textContent=text;
+   return e;
+ };
+ const color=name=>`var(--${name})`;
+ function paint(p,v,local) {
+   p.replaceChildren();
+   const {mode,d,ids,verts,labels,focus}=v;
+   let sx,sy,x0,y0;
+   if(local){
+     const x=focus.map(a=>a[0]), y=focus.map(a=>a[1]);
+     const l=Math.min(...x),r=Math.max(...x),u=Math.max(...y),b=Math.min(...y);
+     sx=396/Math.max(6,r-l); sy=122/Math.max(3,u-b);
+     x0=250-sx*(l+r)/2; y0=108+sy*(u+b)/2;
+   } else { sx=1064/(length+2);sy=13.75;x0=28+sx;y0=388 }
+   const pos=([x,y])=>[+(x0+sx*x).toFixed(2),+(y0-sy*y).toFixed(2)];
+   const str=pts=>pts.map(pt=>pos(pt).join(",")).join(" ");
+   const draw=(path,c,w,attrs={})=>make(p,"polyline",{points:str(path),fill:"none",stroke:color(c),"stroke-width":w,"stroke-linecap":"round","stroke-linejoin":"round",...attrs});
+   const pin=(j,c,r,w=1.75,fill="paper")=>{
+      const [cx,cy]=pos(events[j].xy);
+      make(p,"circle",{cx,cy,r,stroke:color(c),"stroke-width":w,fill:color(fill)});
+   };
+   const centerText=(x,y,t,c="ink",sz=14)=>make(p,"text",{x,y,fill:color(c),"font-size":sz,"text-anchor":"middle"},t);
+   const hits=local?null:make(p,"g",{"aria-hidden":"true"});
+   for(const t of triangles){
+     const sel=ids.includes(t.id),a=str(t.poly);
+     if(local){
+       const bounds=t.poly.map(pos);
+       if(bounds.every(b=>b[0]<0)||bounds.every(b=>b[0]>500)||bounds.every(b=>b[1]<0)||bounds.every(b=>b[1]>216))continue;
+     }
+     const e=make(local?p:hits,"polygon",{points:a,fill:color(sel?"hot":local?"pale":"wash")});
+     if(!local)setattrs(e,{class:"pick","data-triangle":t.id});
+   }
+   const above=make(p,"g",{"pointer-events":"none"});
+   for(const [i,path] of paths.entries()){
+     const line=make(above,"polyline",{points:str(path),stroke:color(local?"faint":"ink"),fill:"none","stroke-width":local?1.45:1.05,"stroke-linecap":"round","stroke-linejoin":"round"});
+     if(!local&&i===27)setattrs(line,{stroke:color("strong"),"stroke-width":2.4});
+   }
+   if(local){
+     for(const i of labels)draw(paths[i],i===27?"strong":"ink",2.2);
+   } else {
+     for(let i=0;i<28;i++){
+       const y=pos([0,i])[1]+4;
+       centerText(14,y,i,i===27?"strong":"muted",12);
+       centerText(1106,y,27-i,i===0?"strong":"muted",12);
+     }
+     for(const t of triples) pin(t.j,"strong",3.8,1.85);
+   }
+   if(mode==="face"){
+     draw(d.poly,"strong",local?3.3:2.35,{"pointer-events":"none"});
+   } else if(mode==="both"||mode==="none"){
+     draw(d.poly,"paper",local?9:5.5);
+     draw(d.poly,"strong",local?5:3.8);
+   } else {
+     if(!local) for(const i of labels)draw(paths[i],"strong",1.95,{"pointer-events":"none"});
+     for(const i of d.labels.keys())draw([[d.t,d.a+i],[d.t+1,d.b-i]],"strong",local?4:2.5);
+   }
+   for(const [k,j] of verts.entries()){
+     pin(j,"strong",local?5.5:3.45,local?2.6:1.8,"paper");
+     if(local){
+       const [x,y]=pos(events[j].xy);
+       let cy=y>=108?y+24:y-23;
+       if(verts.length===3&&k===1)cy=y>=108?y+26:y-26;
+       cy=Math.max(14,Math.min(202,cy));
+       const cx=Math.min(469,Math.max(31,x+(!k&&verts.length>1?-15:k===verts.length-1&&k?15:0)));
+       make(p,"rect",{x:cx-23,y:cy-12,width:46,height:24,rx:5,fill:color("paper")});
+       centerText(cx,cy+5,`#${j}`,"hl",16);
+     }
+   }
+ }
+ function goto(mode,i){
+   kind.value=mode;
+   const list=sets[mode],max=list.length-1;
+   const k=Math.max(0,Math.min(max,Math.trunc(i)||0)),d=list[k];
+   selected[mode]=k;
+   index.max=slider.max=String(max);
+   index.value=slider.value=String(k);
+   get("back").disabled=k===0;get("next").disabled=k===max;
+   get("maximum").textContent=`(0–${max})`;
+   get("rangeLabel").textContent=names[mode]+" index";
+   const facts=get("facts"),links=get("related");
+   facts.replaceChildren();links.replaceChildren();
+   const fact=(l,t)=>{
+     const dt=document.createElement("dt"),dd=document.createElement("dd");
+     dt.textContent=l;dd.textContent=t;facts.append(dt,dd);
+   };
+   const related=(m,j,label)=>{
+     const b=document.createElement("button");b.type="button";b.textContent=label;
+     b.addEventListener("click",()=>{goto(m,j);kind.focus({preventScroll:true})});
+     links.appendChild(b);
+   };
+   let ids,labels,focus,verts,desc;
+   if(mode==="face") {
+     ids=[k];labels=d.supports;focus=d.poly;verts=[d.f,d.m,d.l];
+     desc=`Gap ${d.g} opens at event ${d.f} and closes at ${d.l}. Its only intervening corner is event ${d.m}.`;
+     fact("Supports",labels.join(", "));
+     fact("Certificate key",`366 × ${d.g} + ${d.f} = ${d.key}`);
+     fact("Segment use",`${d.parts.filter(q=>q.ids.length===2).length} of 3 sides shared`);
+     for(const a of d.parts)if(a.ids.length===2)related("both",a.id,`Shared side ${a.id}`);
+     for(const j of verts)if(events[j].w===3)related("event",j,`Triple at ${j}`);
+   } else if(mode==="both"||mode==="none") {
+     ids=d.ids;labels=[d.label];verts=[d.f,d.l];focus=d.poly;
+     desc=`Slot ${d.s} has consecutive hits ${d.f} and ${d.l}. ${ids.length?"The segment borders triangles on both sides.":"No certified triangle borders this segment."}`;
+     fact("Support",d.label);
+     fact("Adjacent gaps",`${d.s-1} and ${d.s}`);
+     fact("Triangles",ids.length?ids.join(" and "):"None");
+     for(const j of ids)related("face",j,`Triangle ${j}`);
+   } else {
+     ids=triangles.filter(t=>[t.f,t.m,t.l].includes(d.j)).map(t=>t.id);
+     labels=d.labels;verts=[d.j];focus=[[d.t,d.a],[d.t+1,d.b]];
+     desc=`Event ${d.j} reverses slots ${d.a} through ${d.b} in one ${d.w===3?"triple":"ordinary"} crossing.`;
+     fact("Word",d.token);fact("Before",labels.join("   "));fact("After",labels.slice().reverse().join("   "));
+     for(const j of ids)related("face",j,`Triangle ${j}`);
+   }
+   const title=`${names[mode]} ${k}`;
+   get("object").textContent=title;get("what").textContent=desc;
+   detail.setAttribute("aria-label",title+". "+desc);
+   const v={mode,d,ids,verts,labels,focus};
+   paint(source,v,false);paint(detail,v,true);
+ }
+ source.addEventListener("click",e=>{
+   const t=e.target.closest("[data-triangle]");
+   if(t)goto("face",Number(t.dataset.triangle));
+ });
+ kind.addEventListener("change",()=>goto(kind.value,selected[kind.value]));
+ index.addEventListener("change",()=>goto(kind.value,index.value));
+ index.addEventListener("keydown",e=>{if(e.key==="Enter")goto(kind.value,index.value)});
+ slider.addEventListener("input",()=>goto(kind.value,slider.value));
+ get("back").addEventListener("click",()=>goto(kind.value,selected[kind.value]-1));
+ get("next").addEventListener("click",()=>goto(kind.value,selected[kind.value]+1));
+ get("check").textContent="All four Lean data constants match";
+ get("byGap").textContent="Triangles by gap, in order from 0 to 26 — "+byGap.join(", ")+".";
+ get("totals").textContent="The 366 events give 345 bounded faces. Of the 710 segments, 5 are unused, 693 are covered once and 12 are covered twice. The resulting 717 triangle sides give 239 triangles.";
+ goto("face",0);
+}
+if(typeof document!=="undefined"){
+ try {mountSweep28(document.getElementById("sweep28"))}
+ catch(e){const m=document.getElementById("problem");m.hidden=false;m.textContent="Verification failed. "+e.message;document.getElementById("check").textContent="Review interrupted";throw e}
+}
+if(typeof module!=="undefined")module.exports=readSweep28;
+</script>
+</body>
+</html>
