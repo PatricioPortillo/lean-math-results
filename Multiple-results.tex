@@ -1,0 +1,120 @@
+\TitleBlock{Triangles in affine arrangements of pseudolines with multiple crossings}
+
+\textbf{Abstract.} We prove that 28 affine pseudolines can form at most 239 bounded triangles and exhibit an arrangement attaining this number, one above Conjecture 5.1 of Parpalak and Utkin [1]. All six triple points lie on one pseudoline. Substitution into larger arrangements gives a linear excess in six arithmetic progressions. For even $n\ge4$ we prove $9T\le n(3n-7)$ at arbitrary multiplicity. We also determine the unrestricted maximum at every odd order.
+
+\Fig{counter}{All 239 triangles.}{The circles mark the six triple points on support 27, shown in copper. We draw the 366 events in 104 layers by advancing each block at the earliest opportunity after its slots are free. The crossings on each wire retain their order. A bend along a side contributes no vertex.}
+
+\Heading{The disputed inequality}
+Let $T$ count bounded triangular faces. The conjecture [1, p.\ 36] says that for even $n$ pseudolines, with multiple crossings allowed,
+\[
+       T\ \le\ B(n):=\left\lfloor\frac{n(n-2)}{3}\right\rfloor-
+                    \left\lfloor\frac n6\right\rfloor .
+\]
+The diagram gives $239>242-4=238$. Its combinatorics cannot be realized by straight lines, even after changing the affine chart. That assertion has its own certificate in \Range{stretch28}{stretchcheck}. The straight-line version of the inequality is a separate question.
+
+\panel{\textbf{Shortest route to the refutation.} Read \Range{word28}{gaps28}. The instructions there specify the entire example and include a count by elementary list operations. The rest of the paper proves the extensions and connects those operations with the geometry checked in Lean.}
+
+
+\Page{results}{Bounds, conventions and ranges}
+We read ``unbounded'' in [1, \S3] in the usual two-ended sense. An affine pseudoline is a proper embedding of the real line in the plane, identified with its image. Both ends eventually leave every bounded set. Compactifying one support at a time and applying Schoenflies [7] lets us straighten each support separately. Every pair crosses exactly once, including at multiple points. Triangles are bounded components of the complement with three vertices on their closures. We prove that each has three sides between consecutive crossings.
+
+Write $M(n)$ for the unrestricted maximum and $w=n(n-2)-3T$ for the waste in [1]. Thus $w=0$ means equality in the unrounded incidence bound. A support is singular here if it contains a point on at least three supports.
+
+\Lead{1. Lower bounds in even order.}
+The example at 28 has $w=11$. In each of the following rows there is an arrangement with all multiple points triple, on a single common support. The column $t_3$ gives their number.
+\begin{center}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Residues & Starting at & $t_3$ & $w$ at most & $T-B(n)$ at least\\
+\midrule
+$34,56\bmod66$ &166&$(n-12)/11$&$(5n+50)/11$&$\lfloor n/66\rfloor-1$\\
+$42,68\bmod78$ &1056&$(n-16)/13$&$(6n+489)/13$&$\lfloor n/78\rfloor-12$\\
+$46,76\bmod90$ &226&$(n-6)/5$&$(2n+83)/5$&$\lfloor n/30\rfloor-5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Their union covers $965$ residues modulo $12870$. See \Range{famorders}{ftcalc}.
+
+\Lead{2. Upper bounds.}
+For even $n\ge4$ we first get $4w\ge n$ in \Range{mgupper}{mgfinal}, then $3w\ge n$ in \Range{thstart}{thfinish}. Thus $M(28)=239$. For every $n\ge3$ at most $4w$ supports are singular. In particular, equality $w=0$ implies simplicity. Using the companion paper [2], for every odd $n\ge3$ we get
+\[
+        M(n)=\begin{cases}
+          32 & n=11,\\
+          \lfloor n(n-2)/3\rfloor & \text{otherwise}.
+        \end{cases}
+\]
+The only orders $n\ge3$ admitting $w=0$ are $3,5\bmod6$ with $11$ removed.
+
+\Lead{3. A finite criterion.}
+For $n\ge3$ we give a finite test for the attainment of any proposed count, either allowing arbitrary multiplicity or imposing a cap of three. A table has $n^2$ entries between zero and $\binom n2$. Its validity and its count use only comparisons. The equivalence concerns arbitrary plane arrangements, including those given without coordinates. See \Go{spectrum}.
+\Where{Multi.Geo.negative, six\_classes, third\_family, thirds, maximum\_28, stability, odd\_maximum, perfect\_iff and spectrum. These declarations are in the Real part of the Lean project.}
+
+
+\Page{word28}{The entire word on twenty-eight supports}
+Begin with labels $0,1,\ldots,27$ in increasing order from bottom to top. A letter $i$ exchanges the occupants of slots $i,i+1$, numbered from zero. A letter $i^*$ reverses the occupants of $i,i+1,i+2$ through a single point. The following four instructions specify the word. Write $j+L$ to add $j$ to every entry of a list $L$.
+
+\Lead{1. Prepare.} For $j=0,12,20$, in this order, use the seven swaps
+\[
+                   j+(3,1,2,3,4,1,0).
+\]
+These act on three disjoint sets of six slots.
+
+\Lead{2. Sweep.} Move label 27 to slot zero. At slot $r>0$ use $(r-2)^*$ if $r-2\in\{1,3,13,15,21,23\}$, and otherwise use $r-1$. The new slot is $r-2$ or $r-1$, respectively.
+
+\Lead{3. Join.} Append swaps $6,8,10,12,18,20,26$. At each of the same three offsets $j$, append $j+(3,2,4)$. As a checkpoint the order now reads
+\begin{center}\small\ttfamily
+27 4 5 2 3 0 6 1 8 7 10 9 16 11 17 14 15 12 18 13 24 19 25 22 23 20 26 21.
+\end{center}
+
+\Lead{4. Finish.} Read these 103 hexadecimal digits consecutively. A nonzero digit $d$ means three ordinary swaps $2d+1,2d,2d+2$. The unique zero means $1,2$.
+\begin{center}\ttfamily
+3245698765432143568a9abcba9876543210\\
+876543219876543278a987654326547ba9876543\\
+cba9876543a9876546987ba987a
+\end{center}
+
+\Lead{Pair check.} Reversing the indicated sublists gives $27,26,\ldots,0$. The $21+15+16+308=360$ ordinary swaps and six triple reversals use $360+3\cdot6=\binom{28}{2}$ pairs. Since every pair changes order, each changes exactly once. The triples, with event times starting at one, are
+\[
+\begin{array}{c|rrrrrr}
+t&24&25&30&31&40&41\\\hline
+\text{labels besides 27}&23,25&20,22&15,17&12,14&3,5&0,2 .
+\end{array}
+\]
+
+\Lead{Drawing.} Give each event one unit of horizontal length, joining the initial slot heights linearly to the final ones. At a triple the middle strand stays level. Use horizontal rays beyond the word. This gives the required proper curves. Pairwise crossing is transverse, and subtracting a given graph from the vertical coordinate straightens that graph globally.
+\Where{Schedule, Example28, Multiplicity28, Ties28 and Combined28. The independent program construct.py produces counter-28.txt from these steps.}
+
+
+\Page{gaps28}{Counting faces by the gaps they occupy}
+Gap $i$ lies between slots $i$ and $i+1$. For each gap start a separate empty record. If an event reverses slots $s,\ldots,t$, append
+\[
+       \begin{cases}
+         P & s\le i<t,\\
+         E & i=s-1\text{ or }i=t,\\
+         \text{nothing} & \text{otherwise}.
+       \end{cases}
+\]
+At a pinch $P$ the gap closes and reopens. At an exterior corner $E$ one boundary changes support while the gap stays open. Every pair of consecutive pinches encloses one bounded face. With $j$ exterior corners in between it has $2+j$ vertices. Thus each occurrence of $PEP$ contributes one triangle, including overlapping occurrences.
+
+\Fig{four}{The word $0^*,2,1,0$.}{One triple point supplies the left ends of two triangular faces, in gaps 0 and 1. Dashes are omitted when reading the records.}
+
+\Lead{Why the rule counts components.}
+The number of supports below a point is locally constant off the wires. At a fixed gap the region between consecutive pinches is open and connected, by linear interpolation between its boundary graphs. It cannot continue past either pinch because the vertical section at this rank is empty there. The spans before the first and after the last pinch, as well as the regions above or below all wires, are unbounded. Between pinches only exterior corners can introduce further vertices. A change of slope of an individual wire alone has no effect.
+
+\Lead{The count at 28.}
+In order from gap 0 to gap 26 the numbers of occurrences are
+\[
+\begin{gathered}
+1,\ 2,\ 5,\ 3,\ 11,\ 0,\ 16,\ 0,\ 21,\ 0,\ 23,\ 0,\ 25,\ 2,\\
+25,\ 3,\ 26,\ 0,\ 23,\ 0,\ 21,\ 2,\ 15,\ 3,\ 9,\ 0,\ 3 .
+\end{gathered}
+\]
+They sum to 239. The full bounded census is
+\[
+\begin{array}{c|rrrrrr|r}
+\text{vertices}&3&4&5&6&7&8&\text{total}\\\hline
+\text{faces}&239&0&27&67&11&1&345.
+\end{array}
+\]
+Indeed the 372 pinches give $372-27=345$ bounded spans. This finishes the refutation. The next sections verify the transfer to actual complementary components and give independent checks on the count.
+\Where{Multi.Example28.all\_faces, exact\_triangle\_count, carrier\_28 and Multi.Geo.explicit\_failure. The short file check.py counts the records without using Lean.}

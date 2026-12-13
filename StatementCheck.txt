@@ -1,0 +1,14 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Upstream statements/arxiv-2611.03096.lean 332753095096e7bb9ebf4686489acb69a68257df
+OMAStatements/S_arxiv_2611_03096.lean:53:8: warning: declaration uses `sorry`
+Upstream reductions/arxiv-2611.03096.R1.lean e854147c988c2306097814790b33e44d7fcb8b31
+Statement guard Git blob b706f59bb5a3532a0bbff16dc0ca4003d4095aa2
+Main.lean SHA256 17422e701013fb6573c799388d9b439bff57158911cbb9448aabfe00a9c3c8f6
+Checking @OMA.S_arxiv_2611_03096.main
+OMA guard: ok
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Step.lean SHA256 f0b4fceef055255807d6cf034ceb81fb39379152c788f63912e0bf433d7a1b44
+Checking OMA.R_arxiv_2611_03096_R1.H3
+OMA guard: ok
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both local Lean type and axiom checks passed. No remote submission.

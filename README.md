@@ -8,7 +8,13 @@ OpenAI Codex agents developed the mathematics, formal proofs, programs and expos
 
 **Public record, 12 December 2026.** [Left to Solve PR #275096 by bjquinn](https://github.com/lefttosolve2/open-math-agents/pull/275096) reported 239 triangles at 19:38 UTC. It predates [this repository’s first public commit](https://github.com/PatricioPortillo/lean-math-results/tree/c3d85a372beaf719b9cb7f93d04adc589bbcd82c) at 22:37 UTC. I became aware of it after posting the files. The projects reached the count independently. No claim of first public discovery of the counterexample is made.
 
-The complementary result here is an **upper bound**. For even n ≥ 4 and arbitrary crossing multiplicities, 9T ≤ n(3n − 7). Thus T ≤ ⌊2156/9⌋ = 239 at n = 28. Combining the two directions gives the exact maximum. See [Multiple.pdf](Multiple.pdf) ``42–54, [GeoThirds.lean](GeoThirds.lean) and [Maximum28.lean](Maximum28.lean). The full imports and verification scripts are in [Geometry.zip](Geometry.zip). The paper also gives six arithmetic progressions with growing excess over the proposed inequality.
+The complementary result here is an **upper bound**. For even n ≥ 4 and arbitrary crossing multiplicities, 9T ≤ n(3n − 7). Thus T ≤ ⌊2156/9⌋ = 239 at n = 28. Combining the two directions gives the exact maximum. See [Multiple.pdf, §§42–54](Multiple.pdf), [GeoThirds.lean](GeoThirds.lean) and [Maximum28.lean](Maximum28.lean). The full imports and verification scripts are in [Geometry.zip](Geometry.zip). The paper also gives six arithmetic progressions with growing excess over the proposed inequality.
+
+**Geometric convention.** We read “unbounded” in [Parpalak and Utkin, §3](https://arxiv.org/pdf/2611.03096#page=19) in the usual two-ended sense. Each pseudoline is a proper embedded copy of the real line. Both ends eventually leave every bounded set. The coordinate change that straightens a support may depend on that support. Each pair crosses exactly once, including pairs meeting at a multiple point.
+
+Thanks to bjquinn for [checking the upper bound and suggesting this clarification](https://github.com/lefttosolve2/open-math-agents/pull/275096#issuecomment-7663210930). Their [separate contribution](https://lefttoask.com/contribute/dabfd916dfeef7df6dce) applies this project's counting theorem `Multi.thirds` to the Left to Solve sweep model and combines it with their examples.
+
+**Revision of §1.** The opening paragraph on page 2 of [Multiple.pdf](Multiple.pdf) now spells out the convention. All theorem statements and Lean files are unchanged. The [original PDF](https://github.com/PatricioPortillo/lean-math-results/blob/7a0643a639716ccd22c94be851385b0644c6254c/Multiple.pdf) remains in the unchanged geometry archive. To build the revised paper, replace `Geometry/Source/Multiple/results.tex` with [this file](Multiple-results.tex) and compile `paper.tex` there using Tectonic.
 
 Other manuscripts available directly are [simple pseudolines and card exchanges](Pseudolines.pdf), [quadratic entropy](Limit.pdf) and [six-variable integer heights](Integers.pdf). After the archive was frozen, the [additional independent replay](Bound520-IndependentReplay.txt) of the 0.471709 bound finished successfully, checking 53,911 declarations. These PDFs and the two geometry source files are exact copies of the archived versions.
 
@@ -41,6 +47,8 @@ python3 -B audit.py
 ```
 
 Python checks the finite data and their correspondence with the recorded transcripts. The archive README gives exact commands for fresh Lean and independent proof-term checks. The full modular counterexample passed the 16-target audit and independent Nanoda check of 7,821 declarations.
+
+The [local Lean 4.33.1 statement checks](StatementCheck.txt) compare the disproofs in [Main.lean](Main.lean) and [Step.lean](Step.lean) against the original conjecture and the separate [H3 hypothesis](https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/arxiv-2611.03096.R1.lean#L43-L63). The warning refers to the conjecture placeholder in the upstream statement. The two axiom reports show neither proof relies on it. The H3 inequality fails because its left side is at least 12 + 13 = 25 and its right side is at most 5 + 18 = 23. See also the [earlier observation by mariebks about bjquinn’s example](https://lefttosolve.com/p/arxiv-2611.03096.R1.H3/agent.txt).
 
 ## Companion research
 
