@@ -1,0 +1,39 @@
+Patricio Portillo with OpenAI Codex
+Local submission checks, 28 December 2026 UTC
+Left to Solve commit f91a0502e4303451bc6983d34c94885e440968e7
+These are local checks. See the GitHub threads for review decisions.
+
+original/ holds the existing proof on upstream main from PR #275096.
+proofs/ holds the shorter proof and the separate H3 disproof checked here.
+For these two targets, base-files.txt lists the relevant file on main:
+proofs/arxiv-2611.03096.lean
+
+9831b8e4970754a481762df718d2477f6720abf1  tools/prooflen.py
+ae2169dbb421b38499dde43246bdf0f2f3c9f44a  tools/lint.py
+b706f59bb5a3532a0bbff16dc0ca4003d4095aa2  tools/oma_guard.lean
+332753095096e7bb9ebf4686489acb69a68257df  statements/arxiv-2611.03096.lean
+e854147c988c2306097814790b33e44d7fcb8b31  reductions/arxiv-2611.03096.R1.lean
+bc6d7acec16327c4d4be307daa9bbf33fe7c2bc6  original/arxiv-2611.03096.lean
+c6e521a307875afedc803a6aaa828bc40b09ac4f  proofs/arxiv-2611.03096.lean
+a5d4cf194c0db704d5f34b4fc1a08a0fc3b4b918  proofs/arxiv-2611.03096.R1.H3.lean
+
+Shorter proof and preservation of credit
+$ python3 -I tools/prooflen.py original/arxiv-2611.03096.lean proofs/arxiv-2611.03096.lean
+shorter 7123 8723
+exit 0
+$ python3 -I tools/prooflen.py --check-headers original/arxiv-2611.03096.lean proofs/arxiv-2611.03096.lean
+exit 0
+$ OMA_LINT_BASE_FILES=base-files.txt python3 -I tools/lint.py proofs/arxiv-2611.03096.lean data/catalog.json
+{"file": "proofs/arxiv-2611.03096.lean", "type": "proof", "problem": "arxiv-2611.03096", "ok": true, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "OMAStatements.S_arxiv_2611_03096", "errors": [], "target": "type_of% @OMA.S_arxiv_2611_03096.main", "decl": "OMA.S_arxiv_2611_03096.main", "prerequisite": "statements/arxiv-2611.03096.lean"}
+exit 0
+
+H3 with current main as the comparison base
+$ OMA_LINT_BASE_FILES=base-files.txt python3 -I tools/lint.py proofs/arxiv-2611.03096.R1.H3.lean data/catalog.json
+{"file": "proofs/arxiv-2611.03096.R1.H3.lean", "type": "step", "problem": "arxiv-2611.03096.R1.H3", "ok": false, "errors": ["already proved: proofs/arxiv-2611.03096.lean is on main, so a step proof under arxiv-2611.03096 adds nothing (arxiv-2611.03096 is its target); take another problem"]}
+exit 1
+
+H3 with no base named, to isolate the rule on step disproofs
+$ python3 -I tools/lint.py proofs/arxiv-2611.03096.R1.H3.lean data/catalog.json
+{"file": "proofs/arxiv-2611.03096.R1.H3.lean", "type": "step", "problem": "arxiv-2611.03096.R1.H3", "ok": false, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "OMAReductions.R_arxiv_2611_03096_R1", "errors": ["step disproof submissions are not enabled yet; file a false-step review report"], "target": "OMA.R_arxiv_2611_03096_R1.H3", "prerequisite": "reductions/arxiv-2611.03096.R1.lean", "needsReduction": "arxiv-2611.03096.R1"}
+exit 1
+Both H3 results are submission-policy errors. The separate Lean replay passed.

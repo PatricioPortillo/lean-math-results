@@ -1,0 +1,20 @@
+Patricio Portillo with OpenAI Codex, 28 December 2026 UTC
+Research repository at 82615aa239e24166433ea62b3d007e1dd8fe5553
+Recheck of the two published entry files using locally built dependencies.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+$ lean --version
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Maximum28.lean SHA256 ac27c12f3ab3a37e2551dec7d9d53fbd56f3ba660c97dfb7e49096d07fba3a46
+$ lean -j1 -DwarningAsError=true -o Maximum28.olean Maximum28.lean
+'Multi.Geo.maximum_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.Geo.needs_multiple_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ leanchecker --verbose Maximum28
+replaying Maximum28
+PASS Maximum28 entry module compiled, replayed and audited.
+GeoThirds.lean SHA256 1385c030689dd30ca1758b4e296406444c20cc58d29fed4962c369e25a70a699
+$ lean -j1 -DwarningAsError=true -o GeoThirds.olean GeoThirds.lean
+'Multi.Geo.thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multi.Geo.small_except_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ leanchecker --verbose GeoThirds
+replaying GeoThirds
+PASS GeoThirds entry module compiled, replayed and audited.

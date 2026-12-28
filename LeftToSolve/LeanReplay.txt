@@ -1,0 +1,32 @@
+Local Lean verification for Patricio Portillo, 28 December 2026 UTC
+Left to Solve sources at f91a0502e4303451bc6983d34c94885e440968e7
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lean --version
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+statements/arxiv-2611.03096.lean SHA256 5ceb4f5f2c1445632288843c42ed031e5eeda0fe7dcf2a0d868cea8885b7f629
+reductions/arxiv-2611.03096.R1.lean SHA256 2a2cacef4009d768ee9a68a7086cc04f836c1967dacb4ad0fec48b38a52d5e64
+$ lean -j1 -o OMAStatements/S_arxiv_2611_03096.olean OMAStatements/S_arxiv_2611_03096.lean
+OMAStatements/S_arxiv_2611_03096.lean:53:8: warning: declaration uses `sorry`
+The warning above is the placeholder in the upstream conjecture.
+proofs/arxiv-2611.03096.lean SHA256 ee8f4bb3fd93c03f9e44c05bf3760c43f6e6e18000066846c06206cb8565e35c
+$ lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o Shorter239.olean Shorter239.lean
+$ leanchecker --verbose Shorter239
+replaying Shorter239
+$ lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true CheckShorter239.lean
+OMA guard: ok
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counter28.complete' depends on axioms: [propext, Quot.sound]
+'Counter28.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS arxiv-2611.03096 compiled and replayed with the expected statement and only standard axioms.
+$ lean -j1 -o OMAReductions/R_arxiv_2611_03096_R1.olean OMAReductions/R_arxiv_2611_03096_R1.lean
+proofs/arxiv-2611.03096.R1.H3.lean SHA256 f0b4fceef055255807d6cf034ceb81fb39379152c788f63912e0bf433d7a1b44
+$ lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true -o StepH3.olean StepH3.lean
+$ leanchecker --verbose StepH3
+replaying StepH3
+$ lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true CheckStepH3.lean
+OMA guard: ok
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counter28.complete' depends on axioms: [propext, Quot.sound]
+'Counter28.refute_H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS arxiv-2611.03096.R1.H3 compiled and replayed with the expected statement and only standard axioms.
+Both modules were checked separately. This log records local results only.

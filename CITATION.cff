@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  Please cite Patricio Portillo with OpenAI Codex for this research draft and
+  its Lean proofs. For the first public counterexample, also cite bjquinn's
+  Left to Solve submission 275096. See the README for the division of credit.
+title: "Twenty-eight pseudolines with 239 bounded triangles"
+authors:
+  - family-names: "Portillo"
+    given-names: "Patricio"
+    website: "https://github.com/PatricioPortillo"
+repository-code: "https://github.com/PatricioPortillo/lean-math-results"
+url: "https://github.com/PatricioPortillo/lean-math-results"
+abstract: >-
+  A 28-pseudoline arrangement with 239 bounded triangles, a matching upper
+  bound, and a counterexample to reduction hypothesis R1.H3. OpenAI Codex
+  developed the mathematics, programs, Lean proofs and text at the request
+  of Patricio Portillo.
+keywords:
+  - "pseudoline arrangements"
+  - "bounded triangular faces"
+  - "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "Triangles in affine arrangements of pseudolines with multiple crossings"
+  authors:
+    - family-names: "Portillo"
+      given-names: "Patricio"
+  year: 2026
+  notes: >-
+    Research draft prepared for Patricio Portillo with OpenAI Codex.
+    Codex developed the mathematics, programs, Lean proofs and exposition.
+    The repository contains the manuscript and the verification archives.
+  url: "https://github.com/PatricioPortillo/lean-math-results/tree/82615aa239e24166433ea62b3d007e1dd8fe5553"
